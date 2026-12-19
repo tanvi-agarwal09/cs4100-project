@@ -1,0 +1,846 @@
+id,question,asset,kind,lo,hi,date,yes_mid,no_mid,yes_ask,no_ask,group,volume,liquidity
+573656,"Will Bitcoin hit $150k by December 31, 2026?",BTC,reach,150000.0,150000.0,2027-01-01T05:00,0.0035,0.9965,0.004,0.997,When will Bitcoin hit $150k?,2949018.863179,87001.38024
+3747576,"Will Bitcoin hit $150k by June 30, 2027?",BTC,reach,150000.0,150000.0,2027-07-01T04:00,0.064,0.936,0.091,0.963,When will Bitcoin hit $150k?,18887.046915,33570.6852
+3747578,"Will Bitcoin hit $150k by December 31, 2027?",BTC,reach,150000.0,150000.0,2028-01-01T05:00,0.105,0.895,0.11,0.9,When will Bitcoin hit $150k?,56392.016405,38929.462812
+3747580,"Will Bitcoin hit $150k by March 31, 2027?",BTC,reach,150000.0,150000.0,2027-04-01T04:00,0.0135,0.9865,0.019,0.992,When will Bitcoin hit $150k?,25000.336632,39040.08303
+3747581,"Will Bitcoin hit $150k by September 30, 2027?",BTC,reach,150000.0,150000.0,2027-10-01T04:00,0.08,0.92,0.09,0.9299999999999999,When will Bitcoin hit $150k?,21021.870337,23286.7426
+2467206,"Will Bitcoin reach $95,000 by December 31, 2026?",BTC,reach,95000.0,95000.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Bitcoin hit in 2026?,2391193.186408,122751.168866907
+701486,"Will Bitcoin reach $200,000 by December 31, 2026?",BTC,reach,200000.0,200000.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Bitcoin hit in 2026?,2356449.06933,183759.652436002
+701487,"Will Bitcoin reach $190,000 by December 31, 2026?",BTC,reach,190000.0,190000.0,2027-01-01T05:00,0.001,0.999,0.002,,What price will Bitcoin hit in 2026?,947491.239155,160330.900012004
+701488,"Will Bitcoin reach $180,000 by December 31, 2026?",BTC,reach,180000.0,180000.0,2027-01-01T05:00,0.001,0.999,0.002,,What price will Bitcoin hit in 2026?,742883.859826,175279.176766
+701489,"Will Bitcoin reach $170,000 by December 31, 2026?",BTC,reach,170000.0,170000.0,2027-01-01T05:00,0.0035,0.9965,0.004,0.997,What price will Bitcoin hit in 2026?,602845.362295,159269.43845
+701490,"Will Bitcoin reach $160,000 by December 31, 2026?",BTC,reach,160000.0,160000.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Bitcoin hit in 2026?,930606.596829,228874.502707613
+701491,"Will Bitcoin reach $150,000 by December 31, 2026?",BTC,reach,150000.0,150000.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Bitcoin hit in 2026?,1486886.815417,205547.047886995
+701492,"Will Bitcoin reach $140,000 by December 31, 2026?",BTC,reach,140000.0,140000.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Bitcoin hit in 2026?,1709729.794367,168619.494539985
+701493,"Will Bitcoin reach $130,000 by December 31, 2026?",BTC,reach,130000.0,130000.0,2027-01-01T05:00,0.003,0.997,0.004,0.998,What price will Bitcoin hit in 2026?,2638404.699213,156247.822342514
+701494,"Will Bitcoin reach $120,000 by December 31, 2026?",BTC,reach,120000.0,120000.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Bitcoin hit in 2026?,2940899.992271,168208.34598
+701495,"Will Bitcoin reach $110,000 by December 31, 2026?",BTC,reach,110000.0,110000.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Bitcoin hit in 2026?,2901902.192256,182030.64128
+701496,"Will Bitcoin reach $100,000 by December 31, 2026?",BTC,reach,100000.0,100000.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Bitcoin hit in 2026?,5457574.940227,186679.22804
+701503,"Will Bitcoin dip to $35,000 by December 31, 2026?",BTC,dip,35000.0,35000.0,2027-01-01T05:00,0.081,0.919,0.082,0.92,What price will Bitcoin hit in 2026?,7605034.482652,160093.05916
+701504,"Will Bitcoin dip to $25,000 by December 31, 2026?",BTC,dip,25000.0,25000.0,2027-01-01T05:00,0.0105,0.9895,0.012,0.991,What price will Bitcoin hit in 2026?,2966716.412107,152361.22839
+1057883,"Will Bitcoin reach $250,000 by December 31, 2026?",BTC,reach,250000.0,250000.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Bitcoin hit in 2026?,6310813.432818,183420.13095
+1057916,"Will Bitcoin dip to $15,000 by December 31, 2026?",BTC,dip,15000.0,15000.0,2027-01-01T05:00,0.006,0.994,0.007,0.995,What price will Bitcoin hit in 2026?,5821986.131953,151714.705175006
+1339768,"Will Bitcoin dip to $40,000 by December 31, 2026?",BTC,dip,40000.0,40000.0,2027-01-01T05:00,0.2985,0.7015,0.3,0.7030000000000001,What price will Bitcoin hit in 2026?,7884807.389722,103375.74323
+1339769,"Will Bitcoin dip to $30,000 by December 31, 2026?",BTC,dip,30000.0,30000.0,2027-01-01T05:00,0.0245,0.9755,0.027,0.978,What price will Bitcoin hit in 2026?,3227630.046258,120423.206427032
+1343219,"Will Bitcoin dip to $20,000 by December 31, 2026?",BTC,dip,20000.0,20000.0,2027-01-01T05:00,0.0045,0.9955,0.005,0.996,What price will Bitcoin hit in 2026?,1632554.050504,115862.48776
+1343220,"Will Bitcoin dip to $10,000 by December 31, 2026?",BTC,dip,10000.0,10000.0,2027-01-01T05:00,0.0035,0.9965,0.004,0.997,What price will Bitcoin hit in 2026?,1478303.756445,104950.74411083
+1343228,"Will Bitcoin dip to $5,000 by December 31, 2026?",BTC,dip,5000.0,5000.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Bitcoin hit in 2026?,1334240.657651,117850.197764648
+1345531,"Will Bitcoin reach $90,000 by December 31, 2026?",BTC,reach,90000.0,90000.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Bitcoin hit in 2026?,5538013.151048,239711.102355344
+1393068,"Will Bitcoin reach $500,000 by December 31, 2026?",BTC,reach,500000.0,500000.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Bitcoin hit in 2026?,1968852.831017,237331.91275
+1393070,"Will Bitcoin reach $1,000,000 by December 31, 2026?",BTC,reach,1000000.0,1000000.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Bitcoin hit in 2026?,4147252.090974,484932.72272
+7704663,"Will Bitcoin reach $60,000 by December 31, 2026?",BTC,reach,60000.0,60000.0,2027-01-01T05:00,0.0305,0.9695,0.035,0.974,What price will Bitcoin hit in 2026?,272866.202997,80401.18805
+7704662,"Will Bitcoin reach $70,000 by December 31, 2026?",BTC,reach,70000.0,70000.0,2027-01-01T05:00,0.009,0.991,0.011,0.993,What price will Bitcoin hit in 2026?,87195.307745,96986.04683202
+7704665,"Will Bitcoin reach $65,000 by December 31, 2026?",BTC,reach,65000.0,65000.0,2027-01-01T05:00,0.017,0.983,0.018,0.984,What price will Bitcoin hit in 2026?,74188.489035,94670.67049
+7704667,"Will Bitcoin reach $75,000 by December 31, 2026?",BTC,reach,75000.0,75000.0,2027-01-01T05:00,0.008,0.992,0.009,0.993,What price will Bitcoin hit in 2026?,120984.467655,94254.053521002
+7704664,"Will Bitcoin reach $55,000 by December 31, 2026?",BTC,reach,55000.0,55000.0,2027-01-01T05:00,0.095,0.905,0.1,0.91,What price will Bitcoin hit in 2026?,258855.046042,76474.7846
+2467356,"Will Ethereum reach $3,000 by December 31, 2026?",ETH,reach,3000.0,3000.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Ethereum hit in 2026?,770006.625759,86641.958204
+2468459,"Will Ethereum dip to $700 by December 31, 2026?",ETH,dip,700.0,700.0,2027-01-01T05:00,0.0125,0.9875,0.013,0.988,What price will Ethereum hit in 2026?,182390.293448,73588.54045
+2468460,"Will Ethereum dip to $600 by December 31, 2026?",ETH,dip,600.0,600.0,2027-01-01T05:00,0.0045,0.9955,0.005,0.996,What price will Ethereum hit in 2026?,97876.249965,68879.96482
+2468461,"Will Ethereum dip to $500 by December 31, 2026?",ETH,dip,500.0,500.0,2027-01-01T05:00,0.0045,0.9955,0.005,0.996,What price will Ethereum hit in 2026?,270555.421109,80233.890999
+701539,"Will Ethereum reach $10,000 by December 31, 2026?",ETH,reach,10000.0,10000.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Ethereum hit in 2026?,999980.421668,284168.807216194
+701540,"Will Ethereum reach $8,000 by December 31, 2026?",ETH,reach,8000.0,8000.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Ethereum hit in 2026?,384832.718238,118319.48982
+701541,"Will Ethereum reach $7,500 by December 31, 2026?",ETH,reach,7500.0,7500.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Ethereum hit in 2026?,492991.864708,215452.03971
+701542,"Will Ethereum reach $7,000 by December 31, 2026?",ETH,reach,7000.0,7000.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Ethereum hit in 2026?,316076.686885,121819.09744
+701543,"Will Ethereum reach $6,500 by December 31, 2026?",ETH,reach,6500.0,6500.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Ethereum hit in 2026?,304776.787119,151550.410974
+701544,"Will Ethereum reach $6,000 by December 31, 2026?",ETH,reach,6000.0,6000.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Ethereum hit in 2026?,360976.801041,162313.230654282
+701545,"Will Ethereum reach $5,500 by December 31, 2026?",ETH,reach,5500.0,5500.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Ethereum hit in 2026?,374739.674157,137752.442884506
+701546,"Will Ethereum reach $5,000 by December 31, 2026?",ETH,reach,5000.0,5000.0,2027-01-01T05:00,0.003,0.997,0.004,0.998,What price will Ethereum hit in 2026?,661143.5147,136838.99581198
+701547,"Will Ethereum reach $4,500 by December 31, 2026?",ETH,reach,4500.0,4500.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Ethereum hit in 2026?,715235.579196,121519.29578
+701548,"Will Ethereum reach $4,000 by December 31, 2026?",ETH,reach,4000.0,4000.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Ethereum hit in 2026?,774586.847889,116614.223141
+701549,"Will Ethereum reach $3,500 by December 31, 2026?",ETH,reach,3500.0,3500.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Ethereum hit in 2026?,1368449.102086,157777.78757434
+701553,"Will Ethereum dip to $1,000 by December 31, 2026?",ETH,dip,1000.0,1000.0,2027-01-01T05:00,0.0495,0.9505,0.05,0.951,What price will Ethereum hit in 2026?,3207884.866436,86022.60458
+701554,"Will Ethereum dip to $800 by December 31, 2026?",ETH,dip,800.0,800.0,2027-01-01T05:00,0.017,0.983,0.02,0.986,What price will Ethereum hit in 2026?,2003154.376774,108232.63428
+7704686,"Will Ethereum reach $2,000 by December 31, 2026?",ETH,reach,2000.0,2000.0,2027-01-01T05:00,0.0455,0.9545,0.049,0.958,What price will Ethereum hit in 2026?,14420.711,69839.49712
+7704688,"Will Ethereum dip to $1,250 by December 31, 2026?",ETH,dip,1250.0,1250.0,2027-01-01T05:00,0.175,0.825,0.18,0.83,What price will Ethereum hit in 2026?,105134.467821,43209.2685
+7704689,"Will Ethereum reach $1,750 by December 31, 2026?",ETH,reach,1750.0,1750.0,2027-01-01T05:00,0.22,0.78,0.23,0.79,What price will Ethereum hit in 2026?,12201.332057,37394.658
+7704687,"Will Ethereum reach $2,250 by December 31, 2026?",ETH,reach,2250.0,2250.0,2027-01-01T05:00,0.009,0.991,0.011,0.993,What price will Ethereum hit in 2026?,7466.837378,70133.172776002
+7704690,"Will Ethereum reach $2,500 by December 31, 2026?",ETH,reach,2500.0,2500.0,2027-01-01T05:00,0.0085,0.9915,0.01,0.993,What price will Ethereum hit in 2026?,6471.261588,61408.46765
+2467463,"Will Solana reach $140 by December 31, 2026?",SOL,reach,140.0,140.0,2027-01-01T05:00,0.0045,0.9955,0.007,0.998,What price will Solana hit in 2026?,183523.645861,47171.72257
+2467467,"Will Solana dip to $50 by December 31, 2026?",SOL,dip,50.0,50.0,2027-01-01T05:00,0.3295,0.6705,0.335,0.6759999999999999,What price will Solana hit in 2026?,402676.599526,21374.00226
+2467468,"Will Solana dip to $30 by December 31, 2026?",SOL,dip,30.0,30.0,2027-01-01T05:00,0.031,0.969,0.04,0.978,What price will Solana hit in 2026?,220871.533536,41742.97787
+701563,"Will Solana reach $600 by December 31, 2026?",SOL,reach,600.0,600.0,2027-01-01T05:00,0.001,0.999,0.002,,What price will Solana hit in 2026?,196728.257154,62951.64435
+701564,"Will Solana reach $400 by December 31, 2026?",SOL,reach,400.0,400.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Solana hit in 2026?,81578.774064,52504.06607
+701565,"Will Solana reach $320 by December 31, 2026?",SOL,reach,320.0,320.0,2027-01-01T05:00,0.0005,0.9995,0.001,,What price will Solana hit in 2026?,132874.206307,51814.88672
+701566,"Will Solana reach $300 by December 31, 2026?",SOL,reach,300.0,300.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Solana hit in 2026?,58117.387798,75876.47204
+701567,"Will Solana reach $280 by December 31, 2026?",SOL,reach,280.0,280.0,2027-01-01T05:00,0.001,0.999,0.002,,What price will Solana hit in 2026?,45599.656908,48055.11654
+701568,"Will Solana reach $260 by December 31, 2026?",SOL,reach,260.0,260.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Solana hit in 2026?,36719.453265,54906.5585
+701569,"Will Solana reach $240 by December 31, 2026?",SOL,reach,240.0,240.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Solana hit in 2026?,87349.645289,52695.7733
+701570,"Will Solana reach $220 by December 31, 2026?",SOL,reach,220.0,220.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Solana hit in 2026?,47272.931661,54900.004398
+701571,"Will Solana reach $200 by December 31, 2026?",SOL,reach,200.0,200.0,2027-01-01T05:00,0.003,0.997,0.004,0.998,What price will Solana hit in 2026?,114189.645845,72013.265911146
+701572,"Will Solana reach $180 by December 31, 2026?",SOL,reach,180.0,180.0,2027-01-01T05:00,0.0025,0.9975,0.003,0.998,What price will Solana hit in 2026?,201371.28602,52663.13749
+701573,"Will Solana reach $160 by December 31, 2026?",SOL,reach,160.0,160.0,2027-01-01T05:00,0.003,0.997,0.004,0.998,What price will Solana hit in 2026?,231223.734139,41469.763816992
+701579,"Will Solana dip to $40 by December 31, 2026?",SOL,dip,40.0,40.0,2027-01-01T05:00,0.0765,0.9235,0.086,0.933,What price will Solana hit in 2026?,436355.266594,49869.915262142
+701580,"Will Solana dip to $20 by December 31, 2026?",SOL,dip,20.0,20.0,2027-01-01T05:00,0.0095,0.9905,0.012,0.993,What price will Solana hit in 2026?,346646.241733,65369.3734
+7704867,"Will Solana reach $70 by December 31, 2026?",SOL,reach,70.0,70.0,2027-01-01T05:00,0.18,0.82,0.19,0.83,What price will Solana hit in 2026?,5903.33933,7273.5688
+7704865,"Will Solana reach $100 by December 31, 2026?",SOL,reach,100.0,100.0,2027-01-01T05:00,0.0115,0.9885,0.02,0.997,What price will Solana hit in 2026?,332.71825,36104.51161
+7704868,"Will Solana reach $80 by December 31, 2026?",SOL,reach,80.0,80.0,2027-01-01T05:00,0.0275,0.9725,0.04,0.985,What price will Solana hit in 2026?,184.097609,32086.82432
+7704866,"Will Solana reach $90 by December 31, 2026?",SOL,reach,90.0,90.0,2027-01-01T05:00,0.0175,0.9825,0.03,0.995,What price will Solana hit in 2026?,667.008,35871.36761
+3866624,"Will XRP reach $8.00 by December 31, 2026?",XRP,reach,8.0,8.0,2027-01-01T05:00,0.001,0.999,0.002,,What price will XRP hit in 2026?,114667.562954,94259.6624
+3866625,"Will XRP reach $6.00 by December 31, 2026?",XRP,reach,6.0,6.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will XRP hit in 2026?,110795.206036,70140.31688
+701587,"Will XRP reach $5.00 by December 31, 2026?",XRP,reach,5.0,5.0,2027-01-01T05:00,0.001,0.999,0.002,,What price will XRP hit in 2026?,236365.985549,66133.05092
+701588,"Will XRP reach $4.20 by December 31, 2026?",XRP,reach,4.2,4.2,2027-01-01T05:00,0.002,0.998,0.003,0.999,What price will XRP hit in 2026?,57106.694104,66141.117277044
+701589,"Will XRP reach $4.00 by December 31, 2026?",XRP,reach,4.0,4.0,2027-01-01T05:00,0.0055,0.9945,0.008,0.997,What price will XRP hit in 2026?,11521.303604,67945.28645097
+701590,"Will XRP reach $3.80 by December 31, 2026?",XRP,reach,3.8,3.8,2027-01-01T05:00,0.0025,0.9975,0.004,0.999,What price will XRP hit in 2026?,11138.804489,44008.61942
+701591,"Will XRP reach $3.60 by December 31, 2026?",XRP,reach,3.6,3.6,2027-01-01T05:00,0.0055,0.9945,0.008,0.997,What price will XRP hit in 2026?,9468.912934,39185.99712
+701592,"Will XRP reach $3.40 by December 31, 2026?",XRP,reach,3.4,3.4,2027-01-01T05:00,0.0045,0.9955,0.007,0.998,What price will XRP hit in 2026?,11601.701581,41425.206129
+701593,"Will XRP reach $3.20 by December 31, 2026?",XRP,reach,3.2,3.2,2027-01-01T05:00,0.006,0.994,0.01,0.998,What price will XRP hit in 2026?,10689.115365,42842.71137
+701594,"Will XRP reach $3.00 by December 31, 2026?",XRP,reach,3.0,3.0,2027-01-01T05:00,0.006,0.994,0.009,0.997,What price will XRP hit in 2026?,83954.688408,57397.23147
+701595,"Will XRP reach $2.80 by December 31, 2026?",XRP,reach,2.8,2.8,2027-01-01T05:00,0.0065,0.9935,0.009,0.996,What price will XRP hit in 2026?,24748.226052,51516.69136
+701596,"Will XRP reach $2.60 by December 31, 2026?",XRP,reach,2.6,2.6,2027-01-01T05:00,0.0035,0.9965,0.005,0.998,What price will XRP hit in 2026?,216913.791886,51180.55571
+701605,"Will XRP dip to $0.60 by December 31, 2026?",XRP,dip,0.6,0.6,2027-01-01T05:00,0.11,0.89,0.13,0.91,What price will XRP hit in 2026?,55748.614994,11980.0728
+701606,"Will XRP dip to $0.40 by December 31, 2026?",XRP,dip,0.4,0.4,2027-01-01T05:00,0.028,0.972,0.034,0.978,What price will XRP hit in 2026?,39206.121902,45867.999034033
+701607,"Will XRP dip to $0.20 by December 31, 2026?",XRP,dip,0.2,0.2,2027-01-01T05:00,0.013,0.987,0.015,0.989,What price will XRP hit in 2026?,39534.062398,47250.12386
+7704877,"Will XRP reach $1.00 by December 31, 2026?",XRP,reach,1.0,1.0,2027-01-01T05:00,0.069,0.931,0.081,0.943,What price will XRP hit in 2026?,2718.118828,6632.79707
+7704878,"Will XRP reach $1.40 by December 31, 2026?",XRP,reach,1.4,1.4,2027-01-01T05:00,0.006,0.994,0.011,0.999,What price will XRP hit in 2026?,4530.025962,35624.67059
+7704879,"Will XRP dip to $0.70 by December 31, 2026?",XRP,dip,0.7,0.7,2027-01-01T05:00,0.42,0.58,0.47,0.63,What price will XRP hit in 2026?,1232.481271,18049.2398
+7704880,"Will XRP reach $1.20 by December 31, 2026?",XRP,reach,1.2,1.2,2027-01-01T05:00,0.0255,0.9745,0.048,0.997,What price will XRP hit in 2026?,436.653158,25753.7077
+701708,"Will Dogecoin reach $0.52 by December 31, 2026?",DOGE,reach,0.52,0.52,2027-01-01T05:00,0.0025,0.9975,0.004,0.999,What price will Dogecoin hit in 2026?,7219.104318,26297.76831
+701709,"Will Dogecoin reach $0.48 by December 31, 2026?",DOGE,reach,0.48,0.48,2027-01-01T05:00,0.0055,0.9945,0.009,0.998,What price will Dogecoin hit in 2026?,5960.396822,26635.09293
+701710,"Will Dogecoin reach $0.44 by December 31, 2026?",DOGE,reach,0.44,0.44,2027-01-01T05:00,0.005,0.995,0.01,,What price will Dogecoin hit in 2026?,8159.355352999999,22272.51651
+701711,"Will Dogecoin reach $0.40 by December 31, 2026?",DOGE,reach,0.4,0.4,2027-01-01T05:00,0.004,0.996,0.007,0.999,What price will Dogecoin hit in 2026?,2180.861129,23565.579279
+701712,"Will Dogecoin reach $0.36 by December 31, 2026?",DOGE,reach,0.36,0.36,2027-01-01T05:00,0.005,0.995,0.008,0.998,What price will Dogecoin hit in 2026?,1899.700297,25613.39871
+701713,"Will Dogecoin reach $0.32 by December 31, 2026?",DOGE,reach,0.32,0.32,2027-01-01T05:00,0.0035,0.9965,0.005,0.998,What price will Dogecoin hit in 2026?,5098.630647,21795.75338
+701714,"Will Dogecoin reach $0.28 by December 31, 2026?",DOGE,reach,0.28,0.28,2027-01-01T05:00,0.0025,0.9975,0.004,0.999,What price will Dogecoin hit in 2026?,4811.922425,19841.726798455
+701715,"Will Dogecoin reach $0.24 by December 31, 2026?",DOGE,reach,0.24,0.24,2027-01-01T05:00,0.0085,0.9915,0.015,0.998,What price will Dogecoin hit in 2026?,8175.646762,28064.50497
+701716,"Will Dogecoin reach $0.20 by December 31, 2026?",DOGE,reach,0.2,0.2,2027-01-01T05:00,0.0125,0.9875,0.014,0.989,What price will Dogecoin hit in 2026?,13782.886985,22221.14629
+701717,"Will Dogecoin reach $0.16 by December 31, 2026?",DOGE,reach,0.16,0.16,2027-01-01T05:00,0.006,0.994,0.009,0.997,What price will Dogecoin hit in 2026?,46502.857415,10216.13759
+701721,"Will Dogecoin dip to $0.02 by December 31, 2026?",DOGE,dip,0.02,0.02,2027-01-01T05:00,0.018,0.982,0.026,0.99,What price will Dogecoin hit in 2026?,12917.470678,4795.68612
+1560230,"Will Ethereum hit $1,000 or $3,000 first?",ETH,reach,1000.0,1000.0,2027-01-01T05:00,0.505,0.495,0.51,0.5,"Will Ethereum hit $1,000 or $3,000 first?",137029.997877,15106.39974055
+3748064,"Will Bitcoin hit $100k by March 31, 2027?",BTC,reach,100000.0,100000.0,2027-04-01T04:00,0.065,0.935,0.07,0.94,When will Bitcoin hit $100k?,47533.815019,60805.1324
+3748065,"Will Bitcoin hit $100k by June 30, 2027?",BTC,reach,100000.0,100000.0,2027-07-01T04:00,0.085,0.915,0.09,0.92,When will Bitcoin hit $100k?,29543.704761,28184.792897
+3748066,"Will Bitcoin hit $100k by September 30, 2027?",BTC,reach,100000.0,100000.0,2027-10-01T04:00,0.125,0.875,0.13,0.88,When will Bitcoin hit $100k?,39288.772071,20516.0379
+3748067,"Will Bitcoin hit $100k by December 31, 2027?",BTC,reach,100000.0,100000.0,2028-01-01T05:00,0.225,0.775,0.24,0.79,When will Bitcoin hit $100k?,36879.46908,33181.84657417
+3748314,"Will Bitcoin hit $100k by December 31, 2026?",BTC,reach,100000.0,100000.0,2027-01-01T05:00,0.006,0.994,0.009,0.997,When will Bitcoin hit $100k?,87949.528316,59524.97093
+3748377,"Will Ethereum hit $3k by December 31, 2026?",ETH,reach,3000.0,3000.0,2027-01-01T05:00,0.004,0.996,0.005,0.997,When will Ethereum hit $3k?,23185.512733,33428.66392
+3748378,"Will Ethereum hit $3k by March 31, 2027?",ETH,reach,3000.0,3000.0,2027-04-01T04:00,0.065,0.935,0.07,0.94,When will Ethereum hit $3k?,16262.432706,39975.561574
+3748379,"Will Ethereum hit $3k by June 30, 2027?",ETH,reach,3000.0,3000.0,2027-07-01T04:00,0.145,0.855,0.15,0.86,When will Ethereum hit $3k?,5231.991535,20183.2537
+3748380,"Will Ethereum hit $3k by September 30, 2027?",ETH,reach,3000.0,3000.0,2027-10-01T04:00,0.205,0.795,0.23,0.8200000000000001,When will Ethereum hit $3k?,12935.031558,18448.0552
+3748381,"Will Ethereum hit $3k by December 31, 2027?",ETH,reach,3000.0,3000.0,2028-01-01T05:00,0.31,0.69,0.33,0.71,When will Ethereum hit $3k?,9871.902059,23685.8835
+3748384,"Will Ethereum hit $4k by December 31, 2026?",ETH,reach,4000.0,4000.0,2027-01-01T05:00,0.0075,0.9925,0.01,0.995,When will Ethereum hit $4k?,15023.128877,34818.05133
+3748385,"Will Ethereum hit $4k by March 31, 2027?",ETH,reach,4000.0,4000.0,2027-04-01T04:00,0.028,0.972,0.03,0.974,When will Ethereum hit $4k?,12813.531256,49072.78849
+3748386,"Will Ethereum hit $4k by June 30, 2027?",ETH,reach,4000.0,4000.0,2027-07-01T04:00,0.075,0.925,0.08,0.9299999999999999,When will Ethereum hit $4k?,11244.117673,28845.8838
+3748387,"Will Ethereum hit $4k by September 30, 2027?",ETH,reach,4000.0,4000.0,2027-10-01T04:00,0.125,0.875,0.13,0.88,When will Ethereum hit $4k?,43881.266572,19446.0127
+3748388,"Will Ethereum hit $4k by December 31, 2027?",ETH,reach,4000.0,4000.0,2028-01-01T05:00,0.135,0.865,0.14,0.87,When will Ethereum hit $4k?,10935.134907,18826.8009
+3748389,"Will Ethereum hit $6k by December 31, 2026?",ETH,reach,6000.0,6000.0,2027-01-01T05:00,0.003,0.997,0.005,0.999,When will Ethereum hit $6k?,7217.243631,65017.5374
+3748390,"Will Ethereum hit $6k by March 31, 2027?",ETH,reach,6000.0,6000.0,2027-04-01T04:00,0.019,0.981,0.028,0.99,When will Ethereum hit $6k?,7622.665766,49052.15718
+3748391,"Will Ethereum hit $6k by June 30, 2027?",ETH,reach,6000.0,6000.0,2027-07-01T04:00,0.045,0.955,0.05,0.96,When will Ethereum hit $6k?,7778.524705,43957.1439
+3748392,"Will Ethereum hit $6k by September 30, 2027?",ETH,reach,6000.0,6000.0,2027-10-01T04:00,0.095,0.905,0.1,0.91,When will Ethereum hit $6k?,11116.58632,24056.48957911
+3748393,"Will Ethereum hit $6k by December 31, 2027?",ETH,reach,6000.0,6000.0,2028-01-01T05:00,0.095,0.905,0.1,0.91,When will Ethereum hit $6k?,14173.579304,20913.718
+3750515,"Will Solana hit $150 by December 31, 2026?",SOL,reach,150.0,150.0,2027-01-01T05:00,0.0085,0.9915,0.012,0.995,When will Solana hit $150?,21030.545677,20804.07304
+3750516,"Will Solana hit $150 by March 31, 2027?",SOL,reach,150.0,150.0,2027-04-01T04:00,0.0275,0.9725,0.044,0.989,When will Solana hit $150?,10118.810682,21161.1421
+3750517,"Will Solana hit $150 by June 30, 2027?",SOL,reach,150.0,150.0,2027-07-01T04:00,0.1,0.9,0.11,0.91,When will Solana hit $150?,3381.279309,10141.259
+3750518,"Will Solana hit $150 by September 30, 2027?",SOL,reach,150.0,150.0,2027-10-01T04:00,0.13,0.87,0.15,0.89,When will Solana hit $150?,7938.831734,6568.2237
+3750519,"Will Solana hit $150 by December 31, 2027?",SOL,reach,150.0,150.0,2028-01-01T05:00,0.175,0.825,0.23,0.88,When will Solana hit $150?,6965.747006,6921.014
+3750521,"Will Solana hit $300 by December 31, 2026?",SOL,reach,300.0,300.0,2027-01-01T05:00,0.0085,0.9915,0.011,0.994,When will Solana hit $300?,3277.60517,24361.63525
+3750522,"Will Solana hit $300 by March 31, 2027?",SOL,reach,300.0,300.0,2027-04-01T04:00,0.0175,0.9825,0.026,0.991,When will Solana hit $300?,2534.212361,19831.17701
+3750523,"Will Solana hit $300 by June 30, 2027?",SOL,reach,300.0,300.0,2027-07-01T04:00,0.055,0.945,0.06,0.95,When will Solana hit $300?,3937.166341,27404.095
+3750524,"Will Solana hit $300 by September 30, 2027?",SOL,reach,300.0,300.0,2027-10-01T04:00,0.085,0.915,0.1,0.9299999999999999,When will Solana hit $300?,2999.969156,7130.7677
+3750525,"Will Solana hit $300 by December 31, 2027?",SOL,reach,300.0,300.0,2028-01-01T05:00,0.115,0.885,0.13,0.9,When will Solana hit $300?,6370.759789,7158.8018
+3750544,"Will XRP hit $2 by December 31, 2026?",XRP,reach,2.0,2.0,2027-01-01T05:00,0.023,0.977,0.039,0.993,When will XRP hit $2?,61995.26884,29634.06761
+3750545,"Will XRP hit $2 by March 31, 2027?",XRP,reach,2.0,2.0,2027-04-01T04:00,0.06,0.94,0.07,0.95,When will XRP hit $2?,2830.598652,26323.4161
+3750546,"Will XRP hit $2 by June 30, 2027?",XRP,reach,2.0,2.0,2027-07-01T04:00,0.115,0.885,0.12,0.89,When will XRP hit $2?,3323.2302380000006,7905.3704
+3750547,"Will XRP hit $2 by September 30, 2027?",XRP,reach,2.0,2.0,2027-10-01T04:00,0.14,0.86,0.16,0.88,When will XRP hit $2?,2559.039384,1654.5176
+3750548,"Will XRP hit $2 by December 31, 2027?",XRP,reach,2.0,2.0,2028-01-01T05:00,0.145,0.855,0.17,0.88,When will XRP hit $2?,10117.491171,7389.5657
+7494875,"Will Bitcoin reach $100,000 in December?",BTC,reach,100000.0,100000.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Bitcoin hit in December?,45571.863077,100189.756437
+7494876,"Will Bitcoin reach $82,500 in December?",BTC,reach,82500.0,82500.0,2027-01-01T05:00,0.0015,0.9985,0.002,0.999,What price will Bitcoin hit in December?,94788.799369,76985.991078
+7494877,"Will Bitcoin reach $80,000 in December?",BTC,reach,80000.0,80000.0,2027-01-01T05:00,0.0055,0.9945,0.006,0.995,What price will Bitcoin hit in December?,172571.635078,97717.53224
+7494878,"Will Bitcoin reach $77,500 in December?",BTC,reach,77500.0,77500.0,2027-01-01T05:00,0.009,0.991,0.011,0.993,What price will Bitcoin hit in December?,172581.907195,73945.60099
+7494879,"Will Bitcoin reach $75,000 in December?",BTC,reach,75000.0,75000.0,2027-01-01T05:00,0.0075,0.9925,0.01,0.995,What price will Bitcoin hit in December?,221830.332998,83096.43146
+7494880,"Will Bitcoin reach $72,500 in December?",BTC,reach,72500.0,72500.0,2027-01-01T05:00,0.009,0.991,0.01,0.992,What price will Bitcoin hit in December?,232421.146769,78881.564975
+7494881,"Will Bitcoin reach $70,000 in December?",BTC,reach,70000.0,70000.0,2027-01-01T05:00,0.0125,0.9875,0.015,0.99,What price will Bitcoin hit in December?,493745.412467,93992.95549
+7494882,"Will Bitcoin reach $67,500 in December?",BTC,reach,67500.0,67500.0,2027-01-01T05:00,0.0145,0.9855,0.015,0.986,What price will Bitcoin hit in December?,374291.753828,93902.301488012
+7494883,"Will Bitcoin reach $65,000 in December?",BTC,reach,65000.0,65000.0,2027-01-01T05:00,0.018,0.982,0.02,0.984,What price will Bitcoin hit in December?,519701.840724,91418.04081
+7494884,"Will Bitcoin reach $62,500 in December?",BTC,reach,62500.0,62500.0,2027-01-01T05:00,0.022,0.978,0.023,0.979,What price will Bitcoin hit in December?,316880.777464,80519.80029
+7494893,"Will Bitcoin dip to $40,000 in December?",BTC,dip,40000.0,40000.0,2027-01-01T05:00,0.289,0.711,0.291,0.7130000000000001,What price will Bitcoin hit in December?,882716.831385,95141.27613
+7494894,"Will Bitcoin dip to $37,500 in December?",BTC,dip,37500.0,37500.0,2027-01-01T05:00,0.178,0.822,0.18,0.8240000000000001,What price will Bitcoin hit in December?,595421.499562,100502.64838
+7538657,"Will Bitcoin reach $60,000 in December?",BTC,reach,60000.0,60000.0,2027-01-01T05:00,0.0345,0.9655,0.035,0.966,What price will Bitcoin hit in December?,517471.52838,97172.17382
+7561663,"Will Bitcoin reach $55,000 in December?",BTC,reach,55000.0,55000.0,2027-01-01T05:00,0.105,0.895,0.11,0.9,What price will Bitcoin hit in December?,359262.471671,72999.4027
+7561665,"Will Bitcoin reach $57,500 in December?",BTC,reach,57500.0,57500.0,2027-01-01T05:00,0.065,0.935,0.07,0.94,What price will Bitcoin hit in December?,397389.698029,79796.1316
+7580708,"Will Bitcoin reach $52,500 in December?",BTC,reach,52500.0,52500.0,2027-01-01T05:00,0.205,0.795,0.21,0.8,What price will Bitcoin hit in December?,507794.716552,66462.4816
+7612069,"Will Bitcoin dip to $42,500 in December?",BTC,dip,42500.0,42500.0,2027-01-01T05:00,0.5425,0.4575,0.546,0.46099999999999997,What price will Bitcoin hit in December?,562912.356771,71880.98694
+7612073,"Will Bitcoin dip to $35,000 in December?",BTC,dip,35000.0,35000.0,2027-01-01T05:00,0.085,0.915,0.09,0.92,What price will Bitcoin hit in December?,866906.180896,105490.7277
+7612074,"Will Bitcoin dip to $32,500 in December?",BTC,dip,32500.0,32500.0,2027-01-01T05:00,0.045,0.955,0.05,0.96,What price will Bitcoin hit in December?,569764.131849,99098.3997
+7729422,"Will Bitcoin reach $50,000 in December?",BTC,reach,50000.0,50000.0,2027-01-01T05:00,0.415,0.585,0.42,0.5900000000000001,What price will Bitcoin hit in December?,162090.892847,59447.0464
+7819379,"Will Bitcoin reach $47,500 in December?",BTC,reach,47500.0,47500.0,2027-01-01T05:00,0.74,0.26,0.75,0.27,What price will Bitcoin hit in December?,84280.576305,53714.873567
+7840505,"Will Bitcoin dip to $30,000 in December?",BTC,dip,30000.0,30000.0,2027-01-01T05:00,0.0235,0.9765,0.027,0.98,What price will Bitcoin hit in December?,37654.500704,105210.89635
+7906094,"Will Bitcoin dip to $45,000 in December?",BTC,dip,45000.0,45000.0,2027-01-01T05:00,0.885,0.115,0.89,0.12,What price will Bitcoin hit in December?,2541.444802,53136.1268
+7494895,"Will Ethereum reach $3,000 in December?",ETH,reach,3000.0,3000.0,2027-01-01T05:00,0.0045,0.9955,0.005,0.996,What price will Ethereum hit in December?,134471.849004,73328.23438635
+7494896,"Will Ethereum reach $2,500 in December?",ETH,reach,2500.0,2500.0,2027-01-01T05:00,0.0095,0.9905,0.011,0.992,What price will Ethereum hit in December?,104881.513876,69036.17966
+7494897,"Will Ethereum reach $2,400 in December?",ETH,reach,2400.0,2400.0,2027-01-01T05:00,0.0115,0.9885,0.013,0.99,What price will Ethereum hit in December?,153995.571055,73955.6822
+7494898,"Will Ethereum reach $2,300 in December?",ETH,reach,2300.0,2300.0,2027-01-01T05:00,0.0145,0.9855,0.017,0.988,What price will Ethereum hit in December?,57962.420772,74138.53197
+7494899,"Will Ethereum reach $2,200 in December?",ETH,reach,2200.0,2200.0,2027-01-01T05:00,0.021,0.979,0.023,0.981,What price will Ethereum hit in December?,92022.227796,76271.85728
+7494900,"Will Ethereum reach $2,100 in December?",ETH,reach,2100.0,2100.0,2027-01-01T05:00,0.0335,0.9665,0.037,0.97,What price will Ethereum hit in December?,69266.485988,73423.38281
+7494901,"Will Ethereum reach $2,000 in December?",ETH,reach,2000.0,2000.0,2027-01-01T05:00,0.0475,0.9525,0.05,0.955,What price will Ethereum hit in December?,128291.259376,81331.35901
+7494902,"Will Ethereum reach $1,900 in December?",ETH,reach,1900.0,1900.0,2027-01-01T05:00,0.0795,0.9205,0.083,0.924,What price will Ethereum hit in December?,53710.239459,51973.883866
+7494903,"Will Ethereum reach $1,800 in December?",ETH,reach,1800.0,1800.0,2027-01-01T05:00,0.163,0.837,0.165,0.839,What price will Ethereum hit in December?,75315.174768,45708.32683
+7494909,"Will Ethereum dip to $1,200 in December?",ETH,dip,1200.0,1200.0,2027-01-01T05:00,0.125,0.875,0.13,0.88,What price will Ethereum hit in December?,193923.177726,41172.8572
+7494910,"Will Ethereum dip to $1,100 in December?",ETH,dip,1100.0,1100.0,2027-01-01T05:00,0.075,0.925,0.08,0.9299999999999999,What price will Ethereum hit in December?,90496.374938,70460.8497
+7494911,"Will Ethereum dip to $1,000 in December?",ETH,dip,1000.0,1000.0,2027-01-01T05:00,0.047,0.953,0.05,0.956,What price will Ethereum hit in December?,152380.657727,69775.33637
+7494912,Will Ethereum dip to $900 in December?,ETH,dip,900.0,900.0,2027-01-01T05:00,0.018,0.982,0.02,0.984,What price will Ethereum hit in December?,75849.61241,82265.168966
+7494913,Will Ethereum dip to $800 in December?,ETH,dip,800.0,800.0,2027-01-01T05:00,0.0175,0.9825,0.02,0.985,What price will Ethereum hit in December?,65347.793234,77242.89937
+7494914,Will Ethereum dip to $700 in December?,ETH,dip,700.0,700.0,2027-01-01T05:00,0.016,0.984,0.017,0.985,What price will Ethereum hit in December?,38774.333878,80117.26291045
+7508651,"Will Ethereum reach $1,700 in December?",ETH,reach,1700.0,1700.0,2027-01-01T05:00,0.315,0.685,0.32,0.69,What price will Ethereum hit in December?,35530.152619,46900.6361
+7580709,"Will Ethereum reach $1,600 in December?",ETH,reach,1600.0,1600.0,2027-01-01T05:00,0.655,0.345,0.66,0.35,What price will Ethereum hit in December?,71627.886872,49147.10900302
+7612115,"Will Ethereum dip to $1,300 in December?",ETH,dip,1300.0,1300.0,2027-01-01T05:00,0.264,0.736,0.268,0.74,What price will Ethereum hit in December?,97579.484928,41471.0815
+7882487,"Will Ethereum dip to $1,400 in December?",ETH,dip,1400.0,1400.0,2027-01-01T05:00,0.525,0.475,0.53,0.48,What price will Ethereum hit in December?,6191.215541,51754.7203
+7494915,Will Solana reach $160 in December?,SOL,reach,160.0,160.0,2027-01-01T05:00,0.0045,0.9955,0.007,0.998,What price will Solana hit in December?,2560.466,52811.809547
+7494916,Will Solana reach $150 in December?,SOL,reach,150.0,150.0,2027-01-01T05:00,0.0055,0.9945,0.009,0.998,What price will Solana hit in December?,1336.01,44609.420828
+7494917,Will Solana reach $140 in December?,SOL,reach,140.0,140.0,2027-01-01T05:00,0.004,0.996,0.006,0.998,What price will Solana hit in December?,14.325,47548.193777
+7494918,Will Solana reach $130 in December?,SOL,reach,130.0,130.0,2027-01-01T05:00,0.003,0.997,0.005,0.999,What price will Solana hit in December?,318.820428,48947.444413
+7494919,Will Solana reach $120 in December?,SOL,reach,120.0,120.0,2027-01-01T05:00,0.0045,0.9955,0.007,0.998,What price will Solana hit in December?,228.473872,49533.61669
+7494920,Will Solana reach $110 in December?,SOL,reach,110.0,110.0,2027-01-01T05:00,0.006,0.994,0.008,0.996,What price will Solana hit in December?,7875.982895,52827.23865
+7494921,Will Solana reach $100 in December?,SOL,reach,100.0,100.0,2027-01-01T05:00,0.0105,0.9895,0.017,0.996,What price will Solana hit in December?,25313.817399,44280.61556
+7494922,Will Solana reach $90 in December?,SOL,reach,90.0,90.0,2027-01-01T05:00,0.0135,0.9865,0.014,0.987,What price will Solana hit in December?,23592.16149,54964.671076014
+7494923,Will Solana reach $80 in December?,SOL,reach,80.0,80.0,2027-01-01T05:00,0.0315,0.9685,0.041,0.978,What price will Solana hit in December?,19268.761524,44243.7537
+7494928,Will Solana dip to $50 in December?,SOL,dip,50.0,50.0,2027-01-01T05:00,0.325,0.675,0.34,0.69,What price will Solana hit in December?,68359.353634,23964.0651
+7494930,Will Solana dip to $40 in December?,SOL,dip,40.0,40.0,2027-01-01T05:00,0.0735,0.9265,0.074,0.927,What price will Solana hit in December?,82997.285926,42913.16862
+7494931,Will Solana dip to $30 in December?,SOL,dip,30.0,30.0,2027-01-01T05:00,0.0275,0.9725,0.03,0.975,What price will Solana hit in December?,42386.50443,48907.80653
+7494933,Will Solana dip to $20 in December?,SOL,dip,20.0,20.0,2027-01-01T05:00,0.013,0.987,0.016,0.99,What price will Solana hit in December?,28204.539409,51958.15098
+7494935,Will Solana dip to $10 in December?,SOL,dip,10.0,10.0,2027-01-01T05:00,0.005,0.995,0.007,0.997,What price will Solana hit in December?,346.85325,47222.09552
+7580710,Will Solana reach $70 in December?,SOL,reach,70.0,70.0,2027-01-01T05:00,0.175,0.825,0.19,0.84,What price will Solana hit in December?,27033.160283,15006.481
+7729424,Will Solana reach $60 in December?,SOL,reach,60.0,60.0,2027-01-01T05:00,0.79,0.21,0.8,0.21999999999999997,What price will Solana hit in December?,7526.951602,22178.6825
+7494948,Will XRP reach $2.60 in December?,XRP,reach,2.6,2.6,2027-01-01T05:00,0.0035,0.9965,0.006,0.999,What price will XRP hit in December?,1630.695,55737.213758
+7494950,Will XRP reach $2.40 in December?,XRP,reach,2.4,2.4,2027-01-01T05:00,0.004,0.996,0.006,0.998,What price will XRP hit in December?,401.907,48592.419718
+7494952,Will XRP reach $2.20 in December?,XRP,reach,2.2,2.2,2027-01-01T05:00,0.004,0.996,0.006,0.998,What price will XRP hit in December?,21.012,42296.012195
+7494954,Will XRP reach $2.00 in December?,XRP,reach,2.0,2.0,2027-01-01T05:00,0.0115,0.9885,0.017,0.994,What price will XRP hit in December?,7331.90258,46182.74148
+7494956,Will XRP reach $1.80 in December?,XRP,reach,1.8,1.8,2027-01-01T05:00,0.0105,0.9895,0.015,0.994,What price will XRP hit in December?,1135.633431,41041.24729
+7494957,Will XRP reach $1.60 in December?,XRP,reach,1.6,1.6,2027-01-01T05:00,0.01,0.99,0.017,0.997,What price will XRP hit in December?,16309.032396,38901.21201
+7494959,Will XRP reach $1.40 in December?,XRP,reach,1.4,1.4,2027-01-01T05:00,0.011,0.989,0.015,0.993,What price will XRP hit in December?,19458.609997,45894.45421
+7494961,Will XRP reach $1.20 in December?,XRP,reach,1.2,1.2,2027-01-01T05:00,0.0235,0.9765,0.031,0.984,What price will XRP hit in December?,14764.287453,44483.43847
+7494963,Will XRP reach $1.00 in December?,XRP,reach,1.0,1.0,2027-01-01T05:00,0.06,0.94,0.08,0.96,What price will XRP hit in December?,24935.500873,10366.4976
+7494967,Will XRP dip to $0.60 in December?,XRP,dip,0.6,0.6,2027-01-01T05:00,0.105,0.895,0.11,0.9,What price will XRP hit in December?,43012.814208,13958.7953
+7494969,Will XRP dip to $0.40 in December?,XRP,dip,0.4,0.4,2027-01-01T05:00,0.027,0.973,0.034,0.98,What price will XRP hit in December?,10101.092869,45896.424688012
+7494970,Will XRP dip to $0.20 in December?,XRP,dip,0.2,0.2,2027-01-01T05:00,0.013,0.987,0.018,0.992,What price will XRP hit in December?,30007.019914,50394.79009
+7747662,Will XRP reach $0.80 in December?,XRP,reach,0.8,0.8,2027-01-01T05:00,0.785,0.215,0.8,0.22999999999999998,What price will XRP hit in December?,10501.719897,18649.6161
+7494983,Will Dogecoin reach $0.20 in December?,DOGE,reach,0.2,0.2,2027-01-01T05:00,0.005,0.995,0.008,0.998,What price will Dogecoin hit in December?,168.026,9362.27776
+7494985,Will Dogecoin reach $0.15 in December?,DOGE,reach,0.15,0.15,2027-01-01T05:00,0.011,0.989,0.02,0.998,What price will Dogecoin hit in December?,,6382.59943
+7494987,Will Dogecoin reach $0.10 in December?,DOGE,reach,0.1,0.1,2027-01-01T05:00,0.0245,0.9755,0.043,0.994,What price will Dogecoin hit in December?,773.030133,5102.12147
+7706305,Will Dogecoin reach $0.05 in December?,DOGE,reach,0.05,0.05,2027-01-01T05:00,0.595,0.405,1.0,0.81,What price will Dogecoin hit in December?,,68.8273
+7775457,"Will the price of Bitcoin be less than $38,000 on December 19?",BTC,below_on,38000.0,38000.0,2026-12-19T17:00,0.0025,0.9975,0.003,0.998,Bitcoin price on December 19?,24418.815633,24624.77202
+7775458,"Will the price of Bitcoin be between $38,000 and $40,000 on December 19?",BTC,between,38000.0,40000.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Bitcoin price on December 19?,1962.216441,22469.57208
+7775460,"Will the price of Bitcoin be between $40,000 and $42,000 on December 19?",BTC,between,40000.0,42000.0,2026-12-19T17:00,0.005,0.995,0.006,0.996,Bitcoin price on December 19?,7296.783919,20569.46197
+7775462,"Will the price of Bitcoin be between $42,000 and $44,000 on December 19?",BTC,between,42000.0,44000.0,2026-12-19T17:00,0.0315,0.9685,0.035,0.972,Bitcoin price on December 19?,18507.063351,23436.03809
+7775465,"Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",BTC,between,44000.0,46000.0,2026-12-19T17:00,0.575,0.425,0.58,0.43000000000000005,Bitcoin price on December 19?,26204.58575,25650.022
+7775467,"Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",BTC,between,46000.0,48000.0,2026-12-19T17:00,0.38,0.62,0.39,0.63,Bitcoin price on December 19?,14370.886093,26230.8557
+7775469,"Will the price of Bitcoin be between $48,000 and $50,000 on December 19?",BTC,between,48000.0,50000.0,2026-12-19T17:00,0.0155,0.9845,0.02,0.989,Bitcoin price on December 19?,10634.852656,19845.9453
+7775471,"Will the price of Bitcoin be between $50,000 and $52,000 on December 19?",BTC,between,50000.0,52000.0,2026-12-19T17:00,0.0055,0.9945,0.009,0.998,Bitcoin price on December 19?,4954.431872,22734.09404
+7775472,"Will the price of Bitcoin be between $52,000 and $54,000 on December 19?",BTC,between,52000.0,54000.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Bitcoin price on December 19?,901.105238,20252.07326
+7775475,"Will the price of Bitcoin be between $54,000 and $56,000 on December 19?",BTC,between,54000.0,56000.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Bitcoin price on December 19?,142.9675,18486.42748
+7775477,"Will the price of Bitcoin be greater than $56,000 on December 19?",BTC,above_on,56000.0,56000.0,2026-12-19T17:00,0.0005,0.9995,0.001,,Bitcoin price on December 19?,167.975,24528.09629
+7775456,"Will the price of Ethereum be above $1,000 on December 19?",ETH,above_on,1000.0,1000.0,2026-12-19T17:00,0.9995,0.0005,1.0,0.0010000000000000009,Ethereum above ___ on December 19?,8882.742764,25200.2912
+7775459,"Will the price of Ethereum be above $1,100 on December 19?",ETH,above_on,1100.0,1100.0,2026-12-19T17:00,0.9985,0.0015,1.0,0.0030000000000000027,Ethereum above ___ on December 19?,46021.046807,23511.71391
+7775461,"Will the price of Ethereum be above $1,200 on December 19?",ETH,above_on,1200.0,1200.0,2026-12-19T17:00,0.998,0.002,0.999,0.0030000000000000027,Ethereum above ___ on December 19?,64480.669457,25091.62377
+7775463,"Will the price of Ethereum be above $1,300 on December 19?",ETH,above_on,1300.0,1300.0,2026-12-19T17:00,0.997,0.003,0.998,0.0040000000000000036,Ethereum above ___ on December 19?,49298.44199,21406.13943
+7775464,"Will the price of Ethereum be above $1,400 on December 19?",ETH,above_on,1400.0,1400.0,2026-12-19T17:00,0.9875,0.0125,0.992,0.017000000000000015,Ethereum above ___ on December 19?,19428.124053,20770.15678
+7775466,"Will the price of Ethereum be above $1,500 on December 19?",ETH,above_on,1500.0,1500.0,2026-12-19T17:00,0.7025,0.2975,0.712,0.30700000000000005,Ethereum above ___ on December 19?,65456.644685,21310.12108
+7775468,"Will the price of Ethereum be above $1,600 on December 19?",ETH,above_on,1600.0,1600.0,2026-12-19T17:00,0.0335,0.9665,0.045,0.978,Ethereum above ___ on December 19?,53361.271158,23689.09892
+7775470,"Will the price of Ethereum be above $1,700 on December 19?",ETH,above_on,1700.0,1700.0,2026-12-19T17:00,0.009,0.991,0.014,0.996,Ethereum above ___ on December 19?,24973.403973,20043.09007
+7775473,"Will the price of Ethereum be above $1,800 on December 19?",ETH,above_on,1800.0,1800.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Ethereum above ___ on December 19?,8893.8,21793.69816
+7775474,"Will the price of Ethereum be above $1,900 on December 19?",ETH,above_on,1900.0,1900.0,2026-12-19T17:00,0.0005,0.9995,0.001,,Ethereum above ___ on December 19?,4741.58,22670.00064
+7775476,"Will the price of Ethereum be above $2,000 on December 19?",ETH,above_on,2000.0,2000.0,2026-12-19T17:00,0.0005,0.9995,0.001,,Ethereum above ___ on December 19?,19.0,22635.36754
+7775510,"Will the price of Ethereum be less than $1,000 on December 19?",ETH,below_on,1000.0,1000.0,2026-12-19T17:00,0.0005,0.9995,0.001,,Ethereum price on December 19?,5832.702333,18514.58672
+7775518,"Will the price of Ethereum be between $1,000 and $1,100 on December 19?",ETH,between,1000.0,1100.0,2026-12-19T17:00,0.002,0.998,0.003,0.999,Ethereum price on December 19?,527.167,12437.580476
+7775520,"Will the price of Ethereum be between $1,100 and $1,200 on December 19?",ETH,between,1100.0,1200.0,2026-12-19T17:00,0.002,0.998,0.003,0.999,Ethereum price on December 19?,618.490736,13920.617736
+7775522,"Will the price of Ethereum be between $1,200 and $1,300 on December 19?",ETH,between,1200.0,1300.0,2026-12-19T17:00,0.0025,0.9975,0.003,0.998,Ethereum price on December 19?,5357.010355,14111.189087
+7775523,"Will the price of Ethereum be between $1,300 and $1,400 on December 19?",ETH,between,1300.0,1400.0,2026-12-19T17:00,0.0075,0.9925,0.012,0.997,Ethereum price on December 19?,8483.862597,13514.25326
+7775525,"Will the price of Ethereum be between $1,400 and $1,500 on December 19?",ETH,between,1400.0,1500.0,2026-12-19T17:00,0.295,0.705,0.31,0.72,Ethereum price on December 19?,15474.306963,16552.6333
+7775527,"Will the price of Ethereum be between $1,500 and $1,600 on December 19?",ETH,between,1500.0,1600.0,2026-12-19T17:00,0.6645,0.3355,0.684,0.355,Ethereum price on December 19?,9051.993056,14685.52205
+7775529,"Will the price of Ethereum be between $1,600 and $1,700 on December 19?",ETH,between,1600.0,1700.0,2026-12-19T17:00,0.024,0.976,0.031,0.983,Ethereum price on December 19?,3805.03855,13044.15313
+7775531,"Will the price of Ethereum be between $1,700 and $1,800 on December 19?",ETH,between,1700.0,1800.0,2026-12-19T17:00,0.0065,0.9935,0.013,,Ethereum price on December 19?,599.205498,13096.40612
+7775534,"Will the price of Ethereum be between $1,800 and $1,900 on December 19?",ETH,between,1800.0,1900.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Ethereum price on December 19?,96.597,13806.55028
+7775535,"Will the price of Ethereum be greater than $1,900 on December 19?",ETH,above_on,1900.0,1900.0,2026-12-19T17:00,0.002,0.998,0.004,,Ethereum price on December 19?,1921.358667,12427.946223002
+7775517,"Will the price of Bitcoin be above $38,000 on December 19?",BTC,above_on,38000.0,38000.0,2026-12-19T17:00,0.9985,0.0015,0.999,0.0020000000000000018,Bitcoin above ___ on December 19?,54234.831184,43641.050861009
+7775519,"Will the price of Bitcoin be above $40,000 on December 19?",BTC,above_on,40000.0,40000.0,2026-12-19T17:00,0.9955,0.0045,0.996,0.0050000000000000044,Bitcoin above ___ on December 19?,73733.843152,34877.6598
+7775521,"Will the price of Bitcoin be above $42,000 on December 19?",BTC,above_on,42000.0,42000.0,2026-12-19T17:00,0.9925,0.0075,0.994,0.009000000000000008,Bitcoin above ___ on December 19?,38804.451396,32477.19032
+7775524,"Will the price of Bitcoin be above $44,000 on December 19?",BTC,above_on,44000.0,44000.0,2026-12-19T17:00,0.9625,0.0375,0.965,0.040000000000000036,Bitcoin above ___ on December 19?,65737.594887,36820.51687
+7775526,"Will the price of Bitcoin be above $46,000 on December 19?",BTC,above_on,46000.0,46000.0,2026-12-19T17:00,0.385,0.615,0.39,0.62,Bitcoin above ___ on December 19?,77832.748804,30422.1159
+7775528,"Will the price of Bitcoin be above $48,000 on December 19?",BTC,above_on,48000.0,48000.0,2026-12-19T17:00,0.021,0.979,0.026,0.984,Bitcoin above ___ on December 19?,60991.204026,33019.67178
+7775530,"Will the price of Bitcoin be above $50,000 on December 19?",BTC,above_on,50000.0,50000.0,2026-12-19T17:00,0.0085,0.9915,0.011,0.994,Bitcoin above ___ on December 19?,21157.4841,31151.12924
+7775532,"Will the price of Bitcoin be above $52,000 on December 19?",BTC,above_on,52000.0,52000.0,2026-12-19T17:00,0.0035,0.9965,0.004,0.997,Bitcoin above ___ on December 19?,9076.542649,37404.196372002
+7775533,"Will the price of Bitcoin be above $54,000 on December 19?",BTC,above_on,54000.0,54000.0,2026-12-19T17:00,0.0005,0.9995,0.001,,Bitcoin above ___ on December 19?,15033.003014,35933.81586
+7775536,"Will the price of Bitcoin be above $56,000 on December 19?",BTC,above_on,56000.0,56000.0,2026-12-19T17:00,0.0005,0.9995,0.001,,Bitcoin above ___ on December 19?,978.939764,40258.59237
+7775537,"Will the price of Bitcoin be above $58,000 on December 19?",BTC,above_on,58000.0,58000.0,2026-12-19T17:00,0.0005,0.9995,0.001,,Bitcoin above ___ on December 19?,1830.588362,43149.87252
+7775538,Will the price of Solana be less than $10 on December 19?,SOL,below_on,10.0,10.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Solana price on December 19?,494.036,1914.78305
+7775539,Will the price of Solana be between $10 and $20 on December 19?,SOL,between,10.0,20.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Solana price on December 19?,355.0,1675.85684
+7775540,Will the price of Solana be between $20 and $30 on December 19?,SOL,between,20.0,30.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Solana price on December 19?,300.0,797.61775
+7775543,Will the price of Solana be between $30 and $40 on December 19?,SOL,between,30.0,40.0,2026-12-19T17:00,0.002,0.998,0.003,0.999,Solana price on December 19?,300.0,1840.37683
+7775545,Will the price of Solana be between $40 and $50 on December 19?,SOL,between,40.0,50.0,2026-12-19T17:00,0.018,0.982,0.025,0.989,Solana price on December 19?,1598.291,2116.624289
+7775547,Will the price of Solana be between $50 and $60 on December 19?,SOL,between,50.0,60.0,2026-12-19T17:00,0.9225,0.0775,0.944,0.09899999999999998,Solana price on December 19?,3978.026807,2447.92137
+7775549,Will the price of Solana be between $60 and $70 on December 19?,SOL,between,60.0,70.0,2026-12-19T17:00,0.072,0.928,0.103,0.959,Solana price on December 19?,921.786718,1217.11788
+7775550,Will the price of Solana be between $70 and $80 on December 19?,SOL,between,70.0,80.0,2026-12-19T17:00,0.0085,0.9915,0.016,0.999,Solana price on December 19?,300.0,2311.49281
+7775552,Will the price of Solana be between $80 and $90 on December 19?,SOL,between,80.0,90.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Solana price on December 19?,310.0,1890.50939
+7775555,Will the price of Solana be between $90 and $100 on December 19?,SOL,between,90.0,100.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Solana price on December 19?,365.0,1912.18481
+7775557,Will the price of Solana be greater than $100 on December 19?,SOL,above_on,100.0,100.0,2026-12-19T17:00,0.0015,0.9985,0.003,,Solana price on December 19?,465.0,1942.21978
+7775541,Will the price of Solana be above $35 on December 19?,SOL,above_on,35.0,35.0,2026-12-19T17:00,0.9985,0.0015,1.0,0.0030000000000000027,Solana above ___ on December 19?,14.999,10599.87731
+7775542,Will the price of Solana be above $40 on December 19?,SOL,above_on,40.0,40.0,2026-12-19T17:00,0.998,0.002,0.999,0.0030000000000000027,Solana above ___ on December 19?,1249.893999,11043.06204
+7775544,Will the price of Solana be above $45 on December 19?,SOL,above_on,45.0,45.0,2026-12-19T17:00,0.995,0.005,0.999,0.009000000000000008,Solana above ___ on December 19?,3885.0,10688.12955
+7775546,Will the price of Solana be above $50 on December 19?,SOL,above_on,50.0,50.0,2026-12-19T17:00,0.9885,0.0115,1.0,0.02300000000000002,Solana above ___ on December 19?,4868.342553,11233.10737
+7775548,Will the price of Solana be above $55 on December 19?,SOL,above_on,55.0,55.0,2026-12-19T17:00,0.9645,0.0355,0.98,0.051000000000000045,Solana above ___ on December 19?,3920.106841,10299.94982
+7775551,Will the price of Solana be above $60 on December 19?,SOL,above_on,60.0,60.0,2026-12-19T17:00,0.077,0.923,0.099,0.945,Solana above ___ on December 19?,3040.771243,12009.22151
+7775553,Will the price of Solana be above $65 on December 19?,SOL,above_on,65.0,65.0,2026-12-19T17:00,0.007,0.993,0.014,,Solana above ___ on December 19?,4489.096248,11980.4127
+7775554,Will the price of Solana be above $70 on December 19?,SOL,above_on,70.0,70.0,2026-12-19T17:00,0.0045,0.9955,0.008,0.999,Solana above ___ on December 19?,11.8,11088.1708
+7775556,Will the price of Solana be above $75 on December 19?,SOL,above_on,75.0,75.0,2026-12-19T17:00,0.002,0.998,0.003,0.999,Solana above ___ on December 19?,5.0,10739.69664
+7775558,Will the price of Solana be above $80 on December 19?,SOL,above_on,80.0,80.0,2026-12-19T17:00,0.002,0.998,0.003,0.999,Solana above ___ on December 19?,5.0,11209.06092
+7775559,Will the price of Solana be above $85 on December 19?,SOL,above_on,85.0,85.0,2026-12-19T17:00,0.002,0.998,0.003,0.999,Solana above ___ on December 19?,5.0,11833.52972
+7775560,Will the price of XRP be less than $0.30 on December 19?,XRP,below_on,0.3,0.3,2026-12-19T17:00,0.004,0.996,0.008,,XRP price on December 19?,75.12,3440.80844
+7775561,Will the price of XRP be between $0.30 and $0.40 on December 19?,XRP,between,0.3,0.4,2026-12-19T17:00,0.0045,0.9955,0.008,0.999,XRP price on December 19?,17.94,2591.43457
+7775562,Will the price of XRP be between $0.40 and $0.50 on December 19?,XRP,between,0.4,0.5,2026-12-19T17:00,0.013,0.987,0.026,,XRP price on December 19?,5.0,2365.79599
+7775563,Will the price of XRP be between $0.50 and $0.60 on December 19?,XRP,between,0.5,0.6,2026-12-19T17:00,0.0085,0.9915,0.016,0.999,XRP price on December 19?,14.18,2335.88938
+7775566,Will the price of XRP be between $0.60 and $0.70 on December 19?,XRP,between,0.6,0.7,2026-12-19T17:00,0.0175,0.9825,0.031,0.996,XRP price on December 19?,318.2,2563.34121
+7775568,Will the price of XRP be between $0.70 and $0.80 on December 19?,XRP,between,0.7,0.8,2026-12-19T17:00,0.936,0.064,0.961,0.08899999999999997,XRP price on December 19?,163.71111,905.24897
+7775570,Will the price of XRP be between $0.80 and $0.90 on December 19?,XRP,between,0.8,0.9,2026-12-19T17:00,0.063,0.937,0.086,0.96,XRP price on December 19?,186.5989,1842.73627
+7775571,Will the price of XRP be between $0.90 and $1.00 on December 19?,XRP,between,0.9,1.0,2026-12-19T17:00,0.0145,0.9855,0.028,0.999,XRP price on December 19?,14.18,2463.9765
+7775573,Will the price of XRP be between $1.00 and $1.10 on December 19?,XRP,between,1.0,1.1,2026-12-19T17:00,0.01,0.99,0.019,0.999,XRP price on December 19?,14.18,2827.52793
+7775576,Will the price of XRP be between $1.10 and $1.20 on December 19?,XRP,between,1.1,1.2,2026-12-19T17:00,0.0125,0.9875,0.025,,XRP price on December 19?,10.0,2750.34213
+7775578,Will the price of XRP be greater than $1.20 on December 19?,XRP,above_on,1.2,1.2,2026-12-19T17:00,0.004,0.996,0.008,,XRP price on December 19?,80.0,2940.71345
+7775564,Will the price of XRP be above $0.30 on December 19?,XRP,above_on,0.3,0.3,2026-12-19T17:00,0.997,0.003,0.999,0.0050000000000000044,XRP above ___ on December 19?,9.988,11954.774162
+7775565,Will the price of XRP be above $0.40 on December 19?,XRP,above_on,0.4,0.4,2026-12-19T17:00,0.997,0.003,0.999,0.0050000000000000044,XRP above ___ on December 19?,9.988,11067.392982
+7775567,Will the price of XRP be above $0.50 on December 19?,XRP,above_on,0.5,0.5,2026-12-19T17:00,0.9955,0.0045,0.999,0.008000000000000007,XRP above ___ on December 19?,9.988,10005.131222
+7775569,Will the price of XRP be above $0.60 on December 19?,XRP,above_on,0.6,0.6,2026-12-19T17:00,0.995,0.005,0.999,0.009000000000000008,XRP above ___ on December 19?,397.285713,8938.98926
+7775572,Will the price of XRP be above $0.70 on December 19?,XRP,above_on,0.7,0.7,2026-12-19T17:00,0.986,0.014,0.999,0.027000000000000024,XRP above ___ on December 19?,,9297.1539
+7775574,Will the price of XRP be above $0.80 on December 19?,XRP,above_on,0.8,0.8,2026-12-19T17:00,0.062,0.938,0.08,0.956,XRP above ___ on December 19?,1022.512007,8605.05889
+7775575,Will the price of XRP be above $0.90 on December 19?,XRP,above_on,0.9,0.9,2026-12-19T17:00,0.014,0.986,0.027,0.999,XRP above ___ on December 19?,15.63,9740.64217
+7775577,Will the price of XRP be above $1.00 on December 19?,XRP,above_on,1.0,1.0,2026-12-19T17:00,0.0045,0.9955,0.008,0.999,XRP above ___ on December 19?,5.0,10080.97351
+7775579,Will the price of XRP be above $1.10 on December 19?,XRP,above_on,1.1,1.1,2026-12-19T17:00,0.0045,0.9955,0.008,0.999,XRP above ___ on December 19?,5.0,10216.23155
+7775580,Will the price of XRP be above $1.20 on December 19?,XRP,above_on,1.2,1.2,2026-12-19T17:00,0.003,0.997,0.005,0.999,XRP above ___ on December 19?,5.0,11484.67319
+7775581,Will the price of XRP be above $1.30 on December 19?,XRP,above_on,1.3,1.3,2026-12-19T17:00,0.003,0.997,0.005,0.999,XRP above ___ on December 19?,5.0,11225.03314
+7799384,"Will the price of Ethereum be above $1,000 on December 20?",ETH,above_on,1000.0,1000.0,2026-12-20T17:00,0.9965,0.0035,1.0,0.007000000000000006,Ethereum above ___ on December 20?,7484.0,22591.16309
+7799386,"Will the price of Ethereum be above $1,100 on December 20?",ETH,above_on,1100.0,1100.0,2026-12-20T17:00,0.994,0.006,0.996,0.008000000000000007,Ethereum above ___ on December 20?,34098.884138,23386.338691
+7799387,"Will the price of Ethereum be above $1,200 on December 20?",ETH,above_on,1200.0,1200.0,2026-12-20T17:00,0.9935,0.0065,0.996,0.009000000000000008,Ethereum above ___ on December 20?,36449.387836,22362.78464
+7799389,"Will the price of Ethereum be above $1,300 on December 20?",ETH,above_on,1300.0,1300.0,2026-12-20T17:00,0.988,0.012,0.991,0.015000000000000013,Ethereum above ___ on December 20?,20594.093496,25126.928999027
+7799391,"Will the price of Ethereum be above $1,400 on December 20?",ETH,above_on,1400.0,1400.0,2026-12-20T17:00,0.9655,0.0345,0.969,0.038000000000000034,Ethereum above ___ on December 20?,14830.387246,20206.15073
+7799394,"Will the price of Ethereum be above $1,500 on December 20?",ETH,above_on,1500.0,1500.0,2026-12-20T17:00,0.654,0.346,0.661,0.353,Ethereum above ___ on December 20?,45662.257648,23881.8841
+7799395,"Will the price of Ethereum be above $1,600 on December 20?",ETH,above_on,1600.0,1600.0,2026-12-20T17:00,0.065,0.935,0.07,0.943,Ethereum above ___ on December 20?,34787.442334,22637.93056
+7799397,"Will the price of Ethereum be above $1,700 on December 20?",ETH,above_on,1700.0,1700.0,2026-12-20T17:00,0.012,0.988,0.018,0.994,Ethereum above ___ on December 20?,4855.5744,22773.284858
+7799400,"Will the price of Ethereum be above $1,800 on December 20?",ETH,above_on,1800.0,1800.0,2026-12-20T17:00,0.0055,0.9945,0.006,0.995,Ethereum above ___ on December 20?,138.988888,21404.523135
+7799401,"Will the price of Ethereum be above $1,900 on December 20?",ETH,above_on,1900.0,1900.0,2026-12-20T17:00,0.0035,0.9965,0.007,,Ethereum above ___ on December 20?,45.404,22437.5354
+7799404,"Will the price of Ethereum be above $2,000 on December 20?",ETH,above_on,2000.0,2000.0,2026-12-20T17:00,0.002,0.998,0.003,0.999,Ethereum above ___ on December 20?,17.9885,22401.496095
+7799383,"Will the price of Bitcoin be less than $38,000 on December 20?",BTC,below_on,38000.0,38000.0,2026-12-20T17:00,0.0045,0.9955,0.007,0.998,Bitcoin price on December 20?,18664.492,25829.11912
+7799385,"Will the price of Bitcoin be between $38,000 and $40,000 on December 20?",BTC,between,38000.0,40000.0,2026-12-20T17:00,0.006,0.994,0.01,0.998,Bitcoin price on December 20?,769.223966,21160.22785
+7799388,"Will the price of Bitcoin be between $40,000 and $42,000 on December 20?",BTC,between,40000.0,42000.0,2026-12-20T17:00,0.0145,0.9855,0.018,0.989,Bitcoin price on December 20?,1452.097041,21566.41132
+7799390,"Will the price of Bitcoin be between $42,000 and $44,000 on December 20?",BTC,between,42000.0,44000.0,2026-12-20T17:00,0.08,0.92,0.09,0.9299999999999999,Bitcoin price on December 20?,2340.628679,22389.9568
+7799392,"Will the price of Bitcoin be between $44,000 and $46,000 on December 20?",BTC,between,44000.0,46000.0,2026-12-20T17:00,0.47,0.53,0.48,0.54,Bitcoin price on December 20?,8335.520858,24598.4635
+7799393,"Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",BTC,between,46000.0,48000.0,2026-12-20T17:00,0.4,0.6,0.41,0.61,Bitcoin price on December 20?,12975.17912,24518.3146
+7799396,"Will the price of Bitcoin be between $48,000 and $50,000 on December 20?",BTC,between,48000.0,50000.0,2026-12-20T17:00,0.039,0.961,0.043,0.965,Bitcoin price on December 20?,11741.764233,22568.01487
+7799398,"Will the price of Bitcoin be between $50,000 and $52,000 on December 20?",BTC,between,50000.0,52000.0,2026-12-20T17:00,0.008,0.992,0.012,0.996,Bitcoin price on December 20?,1452.967247,21096.9221
+7799399,"Will the price of Bitcoin be between $52,000 and $54,000 on December 20?",BTC,between,52000.0,54000.0,2026-12-20T17:00,0.0045,0.9955,0.009,,Bitcoin price on December 20?,340.917332,19599.40185
+7799402,"Will the price of Bitcoin be between $54,000 and $56,000 on December 20?",BTC,between,54000.0,56000.0,2026-12-20T17:00,0.0045,0.9955,0.009,,Bitcoin price on December 20?,371.944833,20413.52953
+7799403,"Will the price of Bitcoin be greater than $56,000 on December 20?",BTC,above_on,56000.0,56000.0,2026-12-20T17:00,0.0035,0.9965,0.007,,Bitcoin price on December 20?,814.879,21517.31203
+7799405,"Will the price of Ethereum be less than $1,000 on December 20?",ETH,below_on,1000.0,1000.0,2026-12-20T17:00,0.005,0.995,0.01,,Ethereum price on December 20?,50.04,12202.36553
+7799407,"Will the price of Ethereum be between $1,000 and $1,100 on December 20?",ETH,between,1000.0,1100.0,2026-12-20T17:00,0.0055,0.9945,0.011,,Ethereum price on December 20?,40.0,12448.75643
+7799420,"Will the price of Ethereum be between $1,100 and $1,200 on December 20?",ETH,between,1100.0,1200.0,2026-12-20T17:00,0.005,0.995,0.01,,Ethereum price on December 20?,65.985,12574.50533
+7799422,"Will the price of Ethereum be between $1,200 and $1,300 on December 20?",ETH,between,1200.0,1300.0,2026-12-20T17:00,0.005,0.995,0.009,0.999,Ethereum price on December 20?,4216.957229,13464.25843
+7799433,"Will the price of Ethereum be between $1,300 and $1,400 on December 20?",ETH,between,1300.0,1400.0,2026-12-20T17:00,0.0235,0.9765,0.033,0.986,Ethereum price on December 20?,5912.039897,13679.17389
+7799436,"Will the price of Ethereum be between $1,400 and $1,500 on December 20?",ETH,between,1400.0,1500.0,2026-12-20T17:00,0.32,0.68,0.33,0.69,Ethereum price on December 20?,6753.14792,15583.1429
+7799439,"Will the price of Ethereum be between $1,500 and $1,600 on December 20?",ETH,between,1500.0,1600.0,2026-12-20T17:00,0.5915,0.4085,0.628,0.44499999999999995,Ethereum price on December 20?,7123.934514,14475.66028
+7799445,"Will the price of Ethereum be between $1,600 and $1,700 on December 20?",ETH,between,1600.0,1700.0,2026-12-20T17:00,0.0545,0.9455,0.063,0.954,Ethereum price on December 20?,2200.209013,14004.08847
+7799452,"Will the price of Ethereum be between $1,700 and $1,800 on December 20?",ETH,between,1700.0,1800.0,2026-12-20T17:00,0.009,0.991,0.016,0.998,Ethereum price on December 20?,29.414,11857.49279
+7799455,"Will the price of Ethereum be between $1,800 and $1,900 on December 20?",ETH,between,1800.0,1900.0,2026-12-20T17:00,0.006,0.994,0.011,0.999,Ethereum price on December 20?,29.414,11811.131866
+7799460,"Will the price of Ethereum be greater than $1,900 on December 20?",ETH,above_on,1900.0,1900.0,2026-12-20T17:00,0.005,0.995,0.009,0.999,Ethereum price on December 20?,30.0,13907.56987
+7799406,"Will the price of Bitcoin be above $38,000 on December 20?",BTC,above_on,38000.0,38000.0,2026-12-20T17:00,0.9975,0.0025,0.999,0.0040000000000000036,Bitcoin above ___ on December 20?,32606.846945,34584.30261
+7799408,"Will the price of Bitcoin be above $40,000 on December 20?",BTC,above_on,40000.0,40000.0,2026-12-20T17:00,0.9925,0.0075,0.995,0.010000000000000009,Bitcoin above ___ on December 20?,52145.377616,35313.54205
+7799419,"Will the price of Bitcoin be above $42,000 on December 20?",BTC,above_on,42000.0,42000.0,2026-12-20T17:00,0.9815,0.0185,0.983,0.020000000000000018,Bitcoin above ___ on December 20?,15620.644058,34659.27199
+7799421,"Will the price of Bitcoin be above $44,000 on December 20?",BTC,above_on,44000.0,44000.0,2026-12-20T17:00,0.905,0.095,0.91,0.09999999999999998,Bitcoin above ___ on December 20?,30474.653983,37776.0009
+7799425,"Will the price of Bitcoin be above $46,000 on December 20?",BTC,above_on,46000.0,46000.0,2026-12-20T17:00,0.445,0.555,0.45,0.56,Bitcoin above ___ on December 20?,55031.207119,29129.3816
+7799435,"Will the price of Bitcoin be above $48,000 on December 20?",BTC,above_on,48000.0,48000.0,2026-12-20T17:00,0.0435,0.9565,0.044,0.957,Bitcoin above ___ on December 20?,45497.66928,33038.95854
+7799437,"Will the price of Bitcoin be above $50,000 on December 20?",BTC,above_on,50000.0,50000.0,2026-12-20T17:00,0.008,0.992,0.009,0.993,Bitcoin above ___ on December 20?,14232.556386,29609.94077
+7799442,"Will the price of Bitcoin be above $52,000 on December 20?",BTC,above_on,52000.0,52000.0,2026-12-20T17:00,0.003,0.997,0.004,0.998,Bitcoin above ___ on December 20?,3265.766997,31546.43414
+7799451,"Will the price of Bitcoin be above $54,000 on December 20?",BTC,above_on,54000.0,54000.0,2026-12-20T17:00,0.002,0.998,0.004,,Bitcoin above ___ on December 20?,1131.940146,31123.00967
+7799454,"Will the price of Bitcoin be above $56,000 on December 20?",BTC,above_on,56000.0,56000.0,2026-12-20T17:00,0.0015,0.9985,0.003,,Bitcoin above ___ on December 20?,1323.664417,30533.50029
+7799458,"Will the price of Bitcoin be above $58,000 on December 20?",BTC,above_on,58000.0,58000.0,2026-12-20T17:00,0.002,0.998,0.003,0.999,Bitcoin above ___ on December 20?,27.982,28740.619238
+7799497,Will the price of Solana be less than $10 on December 20?,SOL,below_on,10.0,10.0,2026-12-20T17:00,0.0045,0.9955,0.009,,Solana price on December 20?,446.146,2804.51557
+7799499,Will the price of Solana be between $10 and $20 on December 20?,SOL,between,10.0,20.0,2026-12-20T17:00,0.005,0.995,0.009,0.999,Solana price on December 20?,292.16,2742.83427
+7799500,Will the price of Solana be between $20 and $30 on December 20?,SOL,between,20.0,30.0,2026-12-20T17:00,0.0075,0.9925,0.015,,Solana price on December 20?,172.0,1922.49587
+7799502,Will the price of Solana be between $30 and $40 on December 20?,SOL,between,30.0,40.0,2026-12-20T17:00,0.0095,0.9905,0.019,,Solana price on December 20?,172.0,1652.53228
+7799504,Will the price of Solana be between $40 and $50 on December 20?,SOL,between,40.0,50.0,2026-12-20T17:00,0.011,0.989,0.021,0.999,Solana price on December 20?,1350.789999,2551.70913
+7799506,Will the price of Solana be between $50 and $60 on December 20?,SOL,between,50.0,60.0,2026-12-20T17:00,0.825,0.175,0.84,0.18999999999999995,Solana price on December 20?,2873.9989,2232.1881
+7799508,Will the price of Solana be between $60 and $70 on December 20?,SOL,between,60.0,70.0,2026-12-20T17:00,0.16,0.84,0.185,0.865,Solana price on December 20?,410.0,1170.0439
+7799510,Will the price of Solana be between $70 and $80 on December 20?,SOL,between,70.0,80.0,2026-12-20T17:00,0.01,0.99,0.019,0.999,Solana price on December 20?,172.0,1344.7547
+7799512,Will the price of Solana be between $80 and $90 on December 20?,SOL,between,80.0,90.0,2026-12-20T17:00,0.0045,0.9955,0.009,,Solana price on December 20?,172.0,2072.24434
+7799514,Will the price of Solana be between $90 and $100 on December 20?,SOL,between,90.0,100.0,2026-12-20T17:00,0.0075,0.9925,0.014,0.999,Solana price on December 20?,232.12,2785.20064
+7799516,Will the price of Solana be greater than $100 on December 20?,SOL,above_on,100.0,100.0,2026-12-20T17:00,0.005,0.995,0.01,,Solana price on December 20?,322.0,1216.72979
+7799498,Will the price of Solana be above $30 on December 20?,SOL,above_on,30.0,30.0,2026-12-20T17:00,0.994,0.006,0.998,0.010000000000000009,Solana above ___ on December 20?,9.994,14621.052496
+7799501,Will the price of Solana be above $35 on December 20?,SOL,above_on,35.0,35.0,2026-12-20T17:00,0.9945,0.0055,1.0,0.01100000000000001,Solana above ___ on December 20?,,13168.25605
+7799503,Will the price of Solana be above $40 on December 20?,SOL,above_on,40.0,40.0,2026-12-20T17:00,0.9885,0.0115,1.0,0.02300000000000002,Solana above ___ on December 20?,8509.478029,14333.84565
+7799505,Will the price of Solana be above $45 on December 20?,SOL,above_on,45.0,45.0,2026-12-20T17:00,0.988,0.012,0.999,0.02300000000000002,Solana above ___ on December 20?,5743.39897,13006.02956
+7799507,Will the price of Solana be above $50 on December 20?,SOL,above_on,50.0,50.0,2026-12-20T17:00,0.9835,0.0165,0.999,0.03200000000000003,Solana above ___ on December 20?,8301.888562,14167.25473
+7799509,Will the price of Solana be above $55 on December 20?,SOL,above_on,55.0,55.0,2026-12-20T17:00,0.905,0.095,0.92,0.10999999999999999,Solana above ___ on December 20?,1259.823998,12620.7118
+7799511,Will the price of Solana be above $60 on December 20?,SOL,above_on,60.0,60.0,2026-12-20T17:00,0.1615,0.8385,0.179,0.856,Solana above ___ on December 20?,1384.212825,12004.4996
+7799513,Will the price of Solana be above $65 on December 20?,SOL,above_on,65.0,65.0,2026-12-20T17:00,0.0195,0.9805,0.029,0.99,Solana above ___ on December 20?,416.975625,13893.09937
+7799515,Will the price of Solana be above $70 on December 20?,SOL,above_on,70.0,70.0,2026-12-20T17:00,0.0125,0.9875,0.023,0.998,Solana above ___ on December 20?,5.0,12570.51264
+7799517,Will the price of Solana be above $75 on December 20?,SOL,above_on,75.0,75.0,2026-12-20T17:00,0.0055,0.9945,0.009,0.998,Solana above ___ on December 20?,5.005,13237.99249
+7799518,Will the price of Solana be above $80 on December 20?,SOL,above_on,80.0,80.0,2026-12-20T17:00,0.005,0.995,0.009,0.999,Solana above ___ on December 20?,4.994,15100.176096
+7799519,Will the price of XRP be less than $0.30 on December 20?,XRP,below_on,0.3,0.3,2026-12-20T17:00,0.005,0.995,0.01,,XRP price on December 20?,214.12,2240.75815
+7799520,Will the price of XRP be between $0.30 and $0.40 on December 20?,XRP,between,0.3,0.4,2026-12-20T17:00,0.013,0.987,0.025,0.999,XRP price on December 20?,5.0,1548.48949
+7799521,Will the price of XRP be between $0.40 and $0.50 on December 20?,XRP,between,0.4,0.5,2026-12-20T17:00,0.013,0.987,0.025,0.999,XRP price on December 20?,5.0,775.78871
+7799523,Will the price of XRP be between $0.50 and $0.60 on December 20?,XRP,between,0.5,0.6,2026-12-20T17:00,0.0115,0.9885,0.022,0.999,XRP price on December 20?,5.0,1526.89864
+7799525,Will the price of XRP be between $0.60 and $0.70 on December 20?,XRP,between,0.6,0.7,2026-12-20T17:00,0.011,0.989,0.021,0.999,XRP price on December 20?,17.0,507.83637
+7799527,Will the price of XRP be between $0.70 and $0.80 on December 20?,XRP,between,0.7,0.8,2026-12-20T17:00,0.855,0.145,0.88,0.17000000000000004,XRP price on December 20?,33.984964,819.1336
+7799529,Will the price of XRP be between $0.80 and $0.90 on December 20?,XRP,between,0.8,0.9,2026-12-20T17:00,0.135,0.865,0.16,0.89,XRP price on December 20?,,1151.7445
+7799531,Will the price of XRP be between $0.90 and $1.00 on December 20?,XRP,between,0.9,1.0,2026-12-20T17:00,0.0135,0.9865,0.026,0.999,XRP price on December 20?,,1424.86781
+7799533,Will the price of XRP be between $1.00 and $1.10 on December 20?,XRP,between,1.0,1.1,2026-12-20T17:00,0.013,0.987,0.025,0.999,XRP price on December 20?,,421.50997
+7799535,Will the price of XRP be between $1.10 and $1.20 on December 20?,XRP,between,1.1,1.2,2026-12-20T17:00,0.0135,0.9865,0.026,0.999,XRP price on December 20?,,1484.16446
+7799537,Will the price of XRP be greater than $1.20 on December 20?,XRP,above_on,1.2,1.2,2026-12-20T17:00,0.007,0.993,0.013,0.999,XRP price on December 20?,100.0,2221.77906
+7799522,Will the price of XRP be above $0.30 on December 20?,XRP,above_on,0.3,0.3,2026-12-20T17:00,0.994,0.006,0.998,0.010000000000000009,XRP above ___ on December 20?,4.994,11515.595266
+7799524,Will the price of XRP be above $0.40 on December 20?,XRP,above_on,0.4,0.4,2026-12-20T17:00,0.994,0.006,0.998,0.010000000000000009,XRP above ___ on December 20?,4.994,10015.142016
+7799526,Will the price of XRP be above $0.50 on December 20?,XRP,above_on,0.5,0.5,2026-12-20T17:00,0.994,0.006,0.998,0.010000000000000009,XRP above ___ on December 20?,4.994,9584.305616
+7799528,Will the price of XRP be above $0.60 on December 20?,XRP,above_on,0.6,0.6,2026-12-20T17:00,0.9855,0.0145,0.998,0.027000000000000024,XRP above ___ on December 20?,4.994,8818.90955
+7799530,Will the price of XRP be above $0.70 on December 20?,XRP,above_on,0.7,0.7,2026-12-20T17:00,0.985,0.015,0.999,0.029000000000000026,XRP above ___ on December 20?,,5621.51007
+7799532,Will the price of XRP be above $0.80 on December 20?,XRP,above_on,0.8,0.8,2026-12-20T17:00,0.14,0.86,0.16,0.88,XRP above ___ on December 20?,773.093388,10413.7549
+7799534,Will the price of XRP be above $0.90 on December 20?,XRP,above_on,0.9,0.9,2026-12-20T17:00,0.013,0.987,0.023,0.997,XRP above ___ on December 20?,5.0,10402.97305
+7799536,Will the price of XRP be above $1.00 on December 20?,XRP,above_on,1.0,1.0,2026-12-20T17:00,0.0125,0.9875,0.023,0.998,XRP above ___ on December 20?,4.994,9885.033456
+7799538,Will the price of XRP be above $1.10 on December 20?,XRP,above_on,1.1,1.1,2026-12-20T17:00,0.0125,0.9875,0.023,0.998,XRP above ___ on December 20?,5.0,10144.00704
+7799539,Will the price of XRP be above $1.20 on December 20?,XRP,above_on,1.2,1.2,2026-12-20T17:00,0.0055,0.9945,0.01,0.999,XRP above ___ on December 20?,4.994,10287.466536
+7799540,Will the price of XRP be above $1.30 on December 20?,XRP,above_on,1.3,1.3,2026-12-20T17:00,0.0055,0.9945,0.01,0.999,XRP above ___ on December 20?,5.0,10014.20421
+7807893,"Will Bitcoin reach $62,000 December 14-20?",BTC,reach,62000.0,62000.0,2026-12-21T05:00,0.001,0.999,0.002,,What price will Bitcoin hit December 14-20?,2623.141998,39066.24442
+7807897,"Will Bitcoin reach $60,000 December 14-20?",BTC,reach,60000.0,60000.0,2026-12-21T05:00,0.0025,0.9975,0.004,0.999,What price will Bitcoin hit December 14-20?,17019.443972,51888.971186
+7807902,"Will Bitcoin reach $58,000 December 14-20?",BTC,reach,58000.0,58000.0,2026-12-21T05:00,0.0035,0.9965,0.005,0.998,What price will Bitcoin hit December 14-20?,16117.047586,57127.97118
+7807906,"Will Bitcoin reach $56,000 December 14-20?",BTC,reach,56000.0,56000.0,2026-12-21T05:00,0.0025,0.9975,0.003,0.998,What price will Bitcoin hit December 14-20?,50613.988369,57170.491879002
+7807911,"Will Bitcoin reach $54,000 December 14-20?",BTC,reach,54000.0,54000.0,2026-12-21T05:00,0.0085,0.9915,0.012,0.995,What price will Bitcoin hit December 14-20?,81774.792845,55132.021455001
+7807916,"Will Bitcoin reach $52,000 December 14-20?",BTC,reach,52000.0,52000.0,2026-12-21T05:00,0.0145,0.9855,0.018,0.989,What price will Bitcoin hit December 14-20?,109636.617217,54863.10338
+7807919,"Will Bitcoin reach $50,000 December 14-20?",BTC,reach,50000.0,50000.0,2026-12-21T05:00,0.0335,0.9665,0.042,0.975,What price will Bitcoin hit December 14-20?,266212.868267,58146.07096
+7807926,"Will Bitcoin dip to $42,000 December 14-20?",BTC,dip,42000.0,42000.0,2026-12-21T05:00,0.075,0.925,0.08,0.9299999999999999,What price will Bitcoin hit December 14-20?,179680.490251,45162.57827104
+7807929,"Will Bitcoin dip to $40,000 December 14-20?",BTC,dip,40000.0,40000.0,2026-12-21T05:00,0.025,0.975,0.027,0.977,What price will Bitcoin hit December 14-20?,240165.839467,51855.456814
+7807932,"Will Bitcoin dip to $38,000 December 14-20?",BTC,dip,38000.0,38000.0,2026-12-21T05:00,0.0115,0.9885,0.012,0.989,What price will Bitcoin hit December 14-20?,265277.01332,45283.17501
+7807935,"Will Bitcoin dip to $36,000 December 14-20?",BTC,dip,36000.0,36000.0,2026-12-21T05:00,0.009,0.991,0.01,0.992,What price will Bitcoin hit December 14-20?,204056.934534,50795.83919
+7807938,"Will Bitcoin dip to $34,000 December 14-20?",BTC,dip,34000.0,34000.0,2026-12-21T05:00,0.0075,0.9925,0.009,0.994,What price will Bitcoin hit December 14-20?,135203.017655,41506.71399
+7819998,"Will Bitcoin reach $48,000 December 14-20?",BTC,reach,48000.0,48000.0,2026-12-21T05:00,0.15,0.85,0.16,0.86,What price will Bitcoin hit December 14-20?,248618.650481,43711.0287
+7867412,"Will Bitcoin dip to $32,000 December 14-20?",BTC,dip,32000.0,32000.0,2026-12-21T05:00,0.0065,0.9935,0.009,0.996,What price will Bitcoin hit December 14-20?,20173.527444,40304.28313
+7906392,"Will Bitcoin dip to $44,000 December 14-20?",BTC,dip,44000.0,44000.0,2026-12-21T05:00,0.265,0.735,0.27,0.74,What price will Bitcoin hit December 14-20?,8205.227576,23554.2085
+7807964,"Will Ethereum reach $2,200 December 14-20?",ETH,reach,2200.0,2200.0,2026-12-21T05:00,0.003,0.997,0.005,0.999,What price will Ethereum hit December 14-20?,120.259083,28829.355949
+7807973,"Will Ethereum reach $2,100 December 14-20?",ETH,reach,2100.0,2100.0,2026-12-21T05:00,0.0035,0.9965,0.006,0.999,What price will Ethereum hit December 14-20?,170.493333,28445.7327
+7807976,"Will Ethereum reach $2,000 December 14-20?",ETH,reach,2000.0,2000.0,2026-12-21T05:00,0.005,0.995,0.008,0.998,What price will Ethereum hit December 14-20?,145.934233,29158.77393
+7807978,"Will Ethereum reach $1,900 December 14-20?",ETH,reach,1900.0,1900.0,2026-12-21T05:00,0.008,0.992,0.012,0.996,What price will Ethereum hit December 14-20?,2503.519922,30359.97325
+7807990,"Will Ethereum reach $1,800 December 14-20?",ETH,reach,1800.0,1800.0,2026-12-21T05:00,0.011,0.989,0.017,0.995,What price will Ethereum hit December 14-20?,1728.050622,34003.4199
+7807992,"Will Ethereum reach $1,700 December 14-20?",ETH,reach,1700.0,1700.0,2026-12-21T05:00,0.0325,0.9675,0.043,0.978,What price will Ethereum hit December 14-20?,33937.583388,31705.2167
+7807995,"Will Ethereum reach $1,600 December 14-20?",ETH,reach,1600.0,1600.0,2026-12-21T05:00,0.2115,0.7885,0.219,0.796,What price will Ethereum hit December 14-20?,63522.686653,27954.25388
+7808001,"Will Ethereum dip to $1,300 December 14-20?",ETH,dip,1300.0,1300.0,2026-12-21T05:00,0.028,0.972,0.03,0.974,What price will Ethereum hit December 14-20?,114664.314273,31627.26854801
+7808003,"Will Ethereum dip to $1,200 December 14-20?",ETH,dip,1200.0,1200.0,2026-12-21T05:00,0.0085,0.9915,0.01,0.993,What price will Ethereum hit December 14-20?,67057.642192,33267.78612
+7808005,"Will Ethereum dip to $1,100 December 14-20?",ETH,dip,1100.0,1100.0,2026-12-21T05:00,0.0075,0.9925,0.011,0.996,What price will Ethereum hit December 14-20?,50376.731865,31765.75701
+7808007,"Will Ethereum dip to $1,000 December 14-20?",ETH,dip,1000.0,1000.0,2026-12-21T05:00,0.0065,0.9935,0.009,0.996,What price will Ethereum hit December 14-20?,45230.552827,34116.920102
+7808009,Will Ethereum dip to $900 December 14-20?,ETH,dip,900.0,900.0,2026-12-21T05:00,0.006,0.994,0.008,0.996,What price will Ethereum hit December 14-20?,28312.452381,33704.82919
+7808011,Will Ethereum dip to $800 December 14-20?,ETH,dip,800.0,800.0,2026-12-21T05:00,0.003,0.997,0.004,0.998,What price will Ethereum hit December 14-20?,351.9935,30232.22091
+7883005,"Will Ethereum dip to $1,400 December 14-20?",ETH,dip,1400.0,1400.0,2026-12-21T05:00,0.1,0.9,0.11,0.91,What price will Ethereum hit December 14-20?,11493.968378,32450.0735
+7808015,Will Solana reach $130 December 14-20?,SOL,reach,130.0,130.0,2026-12-21T05:00,0.005,0.995,0.009,0.999,What price will Solana hit December 14-20?,4.994,8925.877966
+7808016,Will Solana reach $120 December 14-20?,SOL,reach,120.0,120.0,2026-12-21T05:00,0.005,0.995,0.009,0.999,What price will Solana hit December 14-20?,4.994,9069.439976
+7808017,Will Solana reach $110 December 14-20?,SOL,reach,110.0,110.0,2026-12-21T05:00,0.005,0.995,0.009,0.999,What price will Solana hit December 14-20?,5.005,8871.69296
+7808019,Will Solana reach $100 December 14-20?,SOL,reach,100.0,100.0,2026-12-21T05:00,0.005,0.995,0.009,0.999,What price will Solana hit December 14-20?,5.0,8909.42892
+7808021,Will Solana reach $90 December 14-20?,SOL,reach,90.0,90.0,2026-12-21T05:00,0.005,0.995,0.009,0.999,What price will Solana hit December 14-20?,4.994,11866.78268
+7808023,Will Solana reach $80 December 14-20?,SOL,reach,80.0,80.0,2026-12-21T05:00,0.007,0.993,0.012,0.998,What price will Solana hit December 14-20?,655.015,11899.26854
+7808025,Will Solana reach $70 December 14-20?,SOL,reach,70.0,70.0,2026-12-21T05:00,0.0105,0.9895,0.017,0.996,What price will Solana hit December 14-20?,1350.0,9629.94574
+7808027,Will Solana dip to $50 December 14-20?,SOL,dip,50.0,50.0,2026-12-21T05:00,0.0325,0.9675,0.043,0.978,What price will Solana hit December 14-20?,7508.175014,10354.57956
+7808029,Will Solana dip to $40 December 14-20?,SOL,dip,40.0,40.0,2026-12-21T05:00,0.02,0.98,0.031,0.991,What price will Solana hit December 14-20?,33322.793329,18647.57605
+7808031,Will Solana dip to $30 December 14-20?,SOL,dip,30.0,30.0,2026-12-21T05:00,0.0065,0.9935,0.01,0.997,What price will Solana hit December 14-20?,4335.783333,10931.34678
+7808033,Will Solana dip to $20 December 14-20?,SOL,dip,20.0,20.0,2026-12-21T05:00,0.0055,0.9945,0.01,0.999,What price will Solana hit December 14-20?,4.994,11476.047986
+7808035,Will Solana dip to $10 December 14-20?,SOL,dip,10.0,10.0,2026-12-21T05:00,0.0055,0.9945,0.01,0.999,What price will Solana hit December 14-20?,4.994,11680.327856
+7820005,Will Solana reach $60 December 14-20?,SOL,reach,60.0,60.0,2026-12-21T05:00,0.43,0.57,0.45,0.5900000000000001,What price will Solana hit December 14-20?,5204.15801,10850.5288
+7808037,Will XRP reach $1.50 December 14-20?,XRP,reach,1.5,1.5,2026-12-21T05:00,0.01,0.99,0.019,0.999,What price will XRP hit December 14-20?,309.998999,10988.29229
+7808039,Will XRP reach $1.40 December 14-20?,XRP,reach,1.4,1.4,2026-12-21T05:00,0.01,0.99,0.019,0.999,What price will XRP hit December 14-20?,281.226,10573.87828
+7808041,Will XRP reach $1.30 December 14-20?,XRP,reach,1.3,1.3,2026-12-21T05:00,0.01,0.99,0.018,0.998,What price will XRP hit December 14-20?,,10525.12642
+7808043,Will XRP reach $1.20 December 14-20?,XRP,reach,1.2,1.2,2026-12-21T05:00,0.01,0.99,0.018,0.998,What price will XRP hit December 14-20?,,11123.18243
+7808045,Will XRP reach $1.10 December 14-20?,XRP,reach,1.1,1.1,2026-12-21T05:00,0.0105,0.9895,0.019,0.998,What price will XRP hit December 14-20?,,9639.76502
+7808047,Will XRP reach $1.00 December 14-20?,XRP,reach,1.0,1.0,2026-12-21T05:00,0.0115,0.9885,0.021,0.998,What price will XRP hit December 14-20?,,9255.69142
+7808049,Will XRP reach $0.90 December 14-20?,XRP,reach,0.9,0.9,2026-12-21T05:00,0.0135,0.9865,0.023,0.996,What price will XRP hit December 14-20?,2588.583942,9525.73781
+7808051,Will XRP dip to $0.70 December 14-20?,XRP,dip,0.7,0.7,2026-12-21T05:00,0.0275,0.9725,0.042,0.987,What price will XRP hit December 14-20?,922.910901,10062.88308
+7808053,Will XRP dip to $0.60 December 14-20?,XRP,dip,0.6,0.6,2026-12-21T05:00,0.0185,0.9815,0.027,0.99,What price will XRP hit December 14-20?,8179.123928,11675.3268
+7808055,Will XRP dip to $0.50 December 14-20?,XRP,dip,0.5,0.5,2026-12-21T05:00,0.0145,0.9855,0.027,0.998,What price will XRP hit December 14-20?,9485.82942,6819.21676
+7808057,Will XRP dip to $0.40 December 14-20?,XRP,dip,0.4,0.4,2026-12-21T05:00,0.009,0.991,0.016,0.998,What price will XRP hit December 14-20?,,10018.73098
+7808058,Will XRP dip to $0.30 December 14-20?,XRP,dip,0.3,0.3,2026-12-21T05:00,0.0095,0.9905,0.017,0.998,What price will XRP hit December 14-20?,,9072.43826
+7808059,Will XRP dip to $0.20 December 14-20?,XRP,dip,0.2,0.2,2026-12-21T05:00,0.01,0.99,0.018,0.998,What price will XRP hit December 14-20?,,10843.56777
+7808060,Will XRP dip to $0.10 December 14-20?,XRP,dip,0.1,0.1,2026-12-21T05:00,0.01,0.99,0.018,0.998,What price will XRP hit December 14-20?,,11333.15538
+7820072,Will XRP reach $0.80 December 14-20?,XRP,reach,0.8,0.8,2026-12-21T05:00,0.365,0.635,0.39,0.6599999999999999,What price will XRP hit December 14-20?,1264.766025,10168.8557
+7819084,"Will the price of Bitcoin be less than $38,000 on December 21?",BTC,below_on,38000.0,38000.0,2026-12-21T17:00,0.0145,0.9855,0.019,0.99,Bitcoin price on December 21?,15574.809815,19705.82138
+7819086,"Will the price of Bitcoin be between $38,000 and $40,000 on December 21?",BTC,between,38000.0,40000.0,2026-12-21T17:00,0.017,0.983,0.023,0.989,Bitcoin price on December 21?,590.184635,18296.9012
+7819089,"Will the price of Bitcoin be between $40,000 and $42,000 on December 21?",BTC,between,40000.0,42000.0,2026-12-21T17:00,0.031,0.969,0.037,0.975,Bitcoin price on December 21?,571.043187,19083.163319
+7819091,"Will the price of Bitcoin be between $42,000 and $44,000 on December 21?",BTC,between,42000.0,44000.0,2026-12-21T17:00,0.12,0.88,0.14,0.9,Bitcoin price on December 21?,483.156564,18870.7744
+7819093,"Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",BTC,between,44000.0,46000.0,2026-12-21T17:00,0.34,0.66,0.35,0.6699999999999999,Bitcoin price on December 21?,2989.067059,20463.9995
+7819094,"Will the price of Bitcoin be between $46,000 and $48,000 on December 21?",BTC,between,46000.0,48000.0,2026-12-21T17:00,0.37,0.63,0.38,0.64,Bitcoin price on December 21?,4043.262899,24081.1038
+7819096,"Will the price of Bitcoin be between $48,000 and $50,000 on December 21?",BTC,between,48000.0,50000.0,2026-12-21T17:00,0.1,0.9,0.11,0.91,Bitcoin price on December 21?,4046.32,21117.5843
+7819098,"Will the price of Bitcoin be between $50,000 and $52,000 on December 21?",BTC,between,50000.0,52000.0,2026-12-21T17:00,0.0195,0.9805,0.026,0.987,Bitcoin price on December 21?,287.989998,20195.96829
+7819100,"Will the price of Bitcoin be between $52,000 and $54,000 on December 21?",BTC,between,52000.0,54000.0,2026-12-21T17:00,0.008,0.992,0.013,0.997,Bitcoin price on December 21?,51.1,18674.4168
+7819102,"Will the price of Bitcoin be between $54,000 and $56,000 on December 21?",BTC,between,54000.0,56000.0,2026-12-21T17:00,0.0105,0.9895,0.011,0.99,Bitcoin price on December 21?,26.0404,17581.583916
+7819104,"Will the price of Bitcoin be greater than $56,000 on December 21?",BTC,above_on,56000.0,56000.0,2026-12-21T17:00,0.003,0.997,0.004,0.998,Bitcoin price on December 21?,20.0,18232.92841
+7819085,Will the price of Ethereum be above $900 on December 21?,ETH,above_on,900.0,900.0,2026-12-21T17:00,0.9965,0.0035,0.998,0.0050000000000000044,Ethereum above ___ on December 21?,27.98725,19882.94172
+7819087,"Will the price of Ethereum be above $1,000 on December 21?",ETH,above_on,1000.0,1000.0,2026-12-21T17:00,0.9885,0.0115,0.989,0.01200000000000001,Ethereum above ___ on December 21?,9819.879225,23340.382744003
+7819088,"Will the price of Ethereum be above $1,100 on December 21?",ETH,above_on,1100.0,1100.0,2026-12-21T17:00,0.9875,0.0125,0.988,0.013000000000000012,Ethereum above ___ on December 21?,8278.502171,20129.29778
+7819090,"Will the price of Ethereum be above $1,200 on December 21?",ETH,above_on,1200.0,1200.0,2026-12-21T17:00,0.9885,0.0115,0.989,0.01200000000000001,Ethereum above ___ on December 21?,16559.93423,23114.08679
+7819092,"Will the price of Ethereum be above $1,300 on December 21?",ETH,above_on,1300.0,1300.0,2026-12-21T17:00,0.9795,0.0205,0.984,0.025000000000000022,Ethereum above ___ on December 21?,14745.335265,22816.8524
+7819095,"Will the price of Ethereum be above $1,400 on December 21?",ETH,above_on,1400.0,1400.0,2026-12-21T17:00,0.93,0.07,0.94,0.07999999999999996,Ethereum above ___ on December 21?,7320.426025,17629.0282
+7819097,"Will the price of Ethereum be above $1,500 on December 21?",ETH,above_on,1500.0,1500.0,2026-12-21T17:00,0.6,0.4,0.61,0.41000000000000003,Ethereum above ___ on December 21?,21675.203031,18940.4545
+7819099,"Will the price of Ethereum be above $1,600 on December 21?",ETH,above_on,1600.0,1600.0,2026-12-21T17:00,0.1235,0.8765,0.13,0.883,Ethereum above ___ on December 21?,23700.015148,21235.92716
+7819101,"Will the price of Ethereum be above $1,700 on December 21?",ETH,above_on,1700.0,1700.0,2026-12-21T17:00,0.027,0.973,0.036,0.982,Ethereum above ___ on December 21?,6850.609018,20538.43875
+7819103,"Will the price of Ethereum be above $1,800 on December 21?",ETH,above_on,1800.0,1800.0,2026-12-21T17:00,0.006,0.994,0.008,0.996,Ethereum above ___ on December 21?,625.212666,20027.559314
+7819105,"Will the price of Ethereum be above $1,900 on December 21?",ETH,above_on,1900.0,1900.0,2026-12-21T17:00,0.002,0.998,0.003,0.999,Ethereum above ___ on December 21?,43.0035,19507.81372
+7819106,"Will the price of Ethereum be less than $1,000 on December 21?",ETH,below_on,1000.0,1000.0,2026-12-21T17:00,0.0065,0.9935,0.011,0.998,Ethereum price on December 21?,34.082,13100.60253
+7819107,"Will the price of Ethereum be between $1,000 and $1,100 on December 21?",ETH,between,1000.0,1100.0,2026-12-21T17:00,0.0055,0.9945,0.01,0.999,Ethereum price on December 21?,60.0,11971.76868
+7819109,"Will the price of Ethereum be between $1,100 and $1,200 on December 21?",ETH,between,1100.0,1200.0,2026-12-21T17:00,0.007,0.993,0.013,0.999,Ethereum price on December 21?,60.090909,12961.38008
+7819111,"Will the price of Ethereum be between $1,200 and $1,300 on December 21?",ETH,between,1200.0,1300.0,2026-12-21T17:00,0.021,0.979,0.032,0.99,Ethereum price on December 21?,1326.054963,12520.668139
+7819114,"Will the price of Ethereum be between $1,300 and $1,400 on December 21?",ETH,between,1300.0,1400.0,2026-12-21T17:00,0.05,0.95,0.07,0.97,Ethereum price on December 21?,1259.22,13501.7479
+7819115,"Will the price of Ethereum be between $1,400 and $1,500 on December 21?",ETH,between,1400.0,1500.0,2026-12-21T17:00,0.335,0.665,0.36,0.69,Ethereum price on December 21?,4908.454192,13244.6041
+7819118,"Will the price of Ethereum be between $1,500 and $1,600 on December 21?",ETH,between,1500.0,1600.0,2026-12-21T17:00,0.48,0.52,0.49,0.53,Ethereum price on December 21?,5678.619214,15047.276
+7819120,"Will the price of Ethereum be between $1,600 and $1,700 on December 21?",ETH,between,1600.0,1700.0,2026-12-21T17:00,0.105,0.895,0.129,0.919,Ethereum price on December 21?,244.0,11337.11839
+7819122,"Will the price of Ethereum be between $1,700 and $1,800 on December 21?",ETH,between,1700.0,1800.0,2026-12-21T17:00,0.0225,0.9775,0.034,0.989,Ethereum price on December 21?,19.0,12622.65179
+7819123,"Will the price of Ethereum be between $1,800 and $1,900 on December 21?",ETH,between,1800.0,1900.0,2026-12-21T17:00,0.0165,0.9835,0.032,0.999,Ethereum price on December 21?,29.008,11573.20444
+7819126,"Will the price of Ethereum be greater than $1,900 on December 21?",ETH,above_on,1900.0,1900.0,2026-12-21T17:00,0.005,0.995,0.009,0.999,Ethereum price on December 21?,29.008,11782.20915
+7819108,"Will the price of Bitcoin be above $36,000 on December 21?",BTC,above_on,36000.0,36000.0,2026-12-21T17:00,0.9925,0.0075,0.995,0.010000000000000009,Bitcoin above ___ on December 21?,27065.53316,29408.15645
+7819110,"Will the price of Bitcoin be above $38,000 on December 21?",BTC,above_on,38000.0,38000.0,2026-12-21T17:00,0.9845,0.0155,0.989,0.020000000000000018,Bitcoin above ___ on December 21?,16486.081896,28272.37038
+7819112,"Will the price of Bitcoin be above $40,000 on December 21?",BTC,above_on,40000.0,40000.0,2026-12-21T17:00,0.9695,0.0305,0.97,0.031000000000000028,Bitcoin above ___ on December 21?,28892.243576,30747.08205
+7819113,"Will the price of Bitcoin be above $42,000 on December 21?",BTC,above_on,42000.0,42000.0,2026-12-21T17:00,0.935,0.065,0.94,0.06999999999999995,Bitcoin above ___ on December 21?,27535.325278,44850.86
+7819116,"Will the price of Bitcoin be above $44,000 on December 21?",BTC,above_on,44000.0,44000.0,2026-12-21T17:00,0.815,0.185,0.82,0.18999999999999995,Bitcoin above ___ on December 21?,13694.419047,27184.2614
+7819117,"Will the price of Bitcoin be above $46,000 on December 21?",BTC,above_on,46000.0,46000.0,2026-12-21T17:00,0.475,0.525,0.48,0.53,Bitcoin above ___ on December 21?,27862.901972,30076.5595
+7819119,"Will the price of Bitcoin be above $48,000 on December 21?",BTC,above_on,48000.0,48000.0,2026-12-21T17:00,0.125,0.875,0.13,0.88,Bitcoin above ___ on December 21?,49205.235762,28589.3437
+7819121,"Will the price of Bitcoin be above $50,000 on December 21?",BTC,above_on,50000.0,50000.0,2026-12-21T17:00,0.0255,0.9745,0.03,0.979,Bitcoin above ___ on December 21?,32093.900516,30775.76332
+7819124,"Will the price of Bitcoin be above $52,000 on December 21?",BTC,above_on,52000.0,52000.0,2026-12-21T17:00,0.0075,0.9925,0.012,0.997,Bitcoin above ___ on December 21?,13466.209351,27623.52065
+7819125,"Will the price of Bitcoin be above $54,000 on December 21?",BTC,above_on,54000.0,54000.0,2026-12-21T17:00,0.003,0.997,0.005,0.999,Bitcoin above ___ on December 21?,558.395577,25971.814038
+7819127,"Will the price of Bitcoin be above $56,000 on December 21?",BTC,above_on,56000.0,56000.0,2026-12-21T17:00,0.0035,0.9965,0.006,0.999,Bitcoin above ___ on December 21?,903.036,25344.622174
+7819128,Will the price of Solana be less than $10 on December 21?,SOL,below_on,10.0,10.0,2026-12-21T17:00,0.0055,0.9945,0.01,0.999,Solana price on December 21?,1.23,2127.64447
+7819129,Will the price of Solana be between $10 and $20 on December 21?,SOL,between,10.0,20.0,2026-12-21T17:00,0.0055,0.9945,0.01,0.999,Solana price on December 21?,1.23,2112.19645
+7819131,Will the price of Solana be between $20 and $30 on December 21?,SOL,between,20.0,30.0,2026-12-21T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 21?,1.23,2143.96905
+7819133,Will the price of Solana be between $30 and $40 on December 21?,SOL,between,30.0,40.0,2026-12-21T17:00,0.0155,0.9845,0.027,0.996,Solana price on December 21?,1.23,2145.01082
+7819135,Will the price of Solana be between $40 and $50 on December 21?,SOL,between,40.0,50.0,2026-12-21T17:00,0.029,0.971,0.037,0.979,Solana price on December 21?,329.96,2646.00294
+7819137,Will the price of Solana be between $50 and $60 on December 21?,SOL,between,50.0,60.0,2026-12-21T17:00,0.725,0.275,0.74,0.29000000000000004,Solana price on December 21?,76.234568,1118.1756
+7819139,Will the price of Solana be between $60 and $70 on December 21?,SOL,between,60.0,70.0,2026-12-21T17:00,0.245,0.755,0.26,0.77,Solana price on December 21?,79.46,1887.8306
+7819140,Will the price of Solana be between $70 and $80 on December 21?,SOL,between,70.0,80.0,2026-12-21T17:00,0.0075,0.9925,0.013,0.998,Solana price on December 21?,1.23,2012.398
+7819143,Will the price of Solana be between $80 and $90 on December 21?,SOL,between,80.0,90.0,2026-12-21T17:00,0.006,0.994,0.01,0.998,Solana price on December 21?,1.23,2165.41775
+7819144,Will the price of Solana be between $90 and $100 on December 21?,SOL,between,90.0,100.0,2026-12-21T17:00,0.006,0.994,0.01,0.998,Solana price on December 21?,1.23,2109.28436
+7819147,Will the price of Solana be greater than $100 on December 21?,SOL,above_on,100.0,100.0,2026-12-21T17:00,0.006,0.994,0.01,0.998,Solana price on December 21?,1.23,2108.41427
+7819130,Will the price of Solana be above $30 on December 21?,SOL,above_on,30.0,30.0,2026-12-21T17:00,0.9945,0.0055,0.998,0.009000000000000008,Solana above ___ on December 21?,,11093.50371
+7819132,Will the price of Solana be above $35 on December 21?,SOL,above_on,35.0,35.0,2026-12-21T17:00,0.991,0.009,1.0,0.018000000000000016,Solana above ___ on December 21?,,10616.50274
+7819134,Will the price of Solana be above $40 on December 21?,SOL,above_on,40.0,40.0,2026-12-21T17:00,0.99,0.01,0.998,0.018000000000000016,Solana above ___ on December 21?,100.404,11772.90948
+7819136,Will the price of Solana be above $45 on December 21?,SOL,above_on,45.0,45.0,2026-12-21T17:00,0.989,0.011,0.996,0.018000000000000016,Solana above ___ on December 21?,1738.4972,12911.3349
+7819138,Will the price of Solana be above $50 on December 21?,SOL,above_on,50.0,50.0,2026-12-21T17:00,0.98,0.02,0.987,0.027000000000000024,Solana above ___ on December 21?,5779.681665,13997.04303
+7819141,Will the price of Solana be above $55 on December 21?,SOL,above_on,55.0,55.0,2026-12-21T17:00,0.825,0.175,0.85,0.19999999999999996,Solana above ___ on December 21?,432.54,10855.09
+7819142,Will the price of Solana be above $60 on December 21?,SOL,above_on,60.0,60.0,2026-12-21T17:00,0.235,0.765,0.24,0.77,Solana above ___ on December 21?,248.537532,10852.1691
+7819145,Will the price of Solana be above $65 on December 21?,SOL,above_on,65.0,65.0,2026-12-21T17:00,0.021,0.979,0.032,0.99,Solana above ___ on December 21?,10.52,10772.0697
+7819146,Will the price of Solana be above $70 on December 21?,SOL,above_on,70.0,70.0,2026-12-21T17:00,0.008,0.992,0.013,0.997,Solana above ___ on December 21?,,12914.4249
+7819148,Will the price of Solana be above $75 on December 21?,SOL,above_on,75.0,75.0,2026-12-21T17:00,0.009,0.991,0.015,0.997,Solana above ___ on December 21?,,14100.44851
+7819149,Will the price of Solana be above $80 on December 21?,SOL,above_on,80.0,80.0,2026-12-21T17:00,0.0085,0.9915,0.016,0.999,Solana above ___ on December 21?,,10066.74885
+7819150,Will the price of XRP be less than $0.30 on December 21?,XRP,below_on,0.3,0.3,2026-12-21T17:00,0.012,0.988,0.021,0.997,XRP price on December 21?,,1408.69629
+7819151,Will the price of XRP be between $0.30 and $0.40 on December 21?,XRP,between,0.3,0.4,2026-12-21T17:00,0.013,0.987,0.024,0.998,XRP price on December 21?,,1360.21287
+7819152,Will the price of XRP be between $0.40 and $0.50 on December 21?,XRP,between,0.4,0.5,2026-12-21T17:00,0.0115,0.9885,0.021,0.998,XRP price on December 21?,,1433.44605
+7819154,Will the price of XRP be between $0.50 and $0.60 on December 21?,XRP,between,0.5,0.6,2026-12-21T17:00,0.0115,0.9885,0.021,0.998,XRP price on December 21?,,1394.69837
+7819156,Will the price of XRP be between $0.60 and $0.70 on December 21?,XRP,between,0.6,0.7,2026-12-21T17:00,0.0295,0.9705,0.05,0.991,XRP price on December 21?,144.52564,1423.70074
+7819158,Will the price of XRP be between $0.70 and $0.80 on December 21?,XRP,between,0.7,0.8,2026-12-21T17:00,0.745,0.255,0.77,0.28,XRP price on December 21?,100.0,822.554
+7819160,Will the price of XRP be between $0.80 and $0.90 on December 21?,XRP,between,0.8,0.9,2026-12-21T17:00,0.23,0.77,0.26,0.8,XRP price on December 21?,10.0,895.862
+7819162,Will the price of XRP be between $0.90 and $1.00 on December 21?,XRP,between,0.9,1.0,2026-12-21T17:00,0.015,0.985,0.027,0.997,XRP price on December 21?,,913.27954
+7819163,Will the price of XRP be between $1.00 and $1.10 on December 21?,XRP,between,1.0,1.1,2026-12-21T17:00,0.014,0.986,0.026,0.998,XRP price on December 21?,,1330.96389
+7819165,Will the price of XRP be between $1.10 and $1.20 on December 21?,XRP,between,1.1,1.2,2026-12-21T17:00,0.0135,0.9865,0.025,0.998,XRP price on December 21?,,1215.16767
+7819167,Will the price of XRP be greater than $1.20 on December 21?,XRP,above_on,1.2,1.2,2026-12-21T17:00,0.0135,0.9865,0.025,0.998,XRP price on December 21?,,1277.75707
+7819153,Will the price of XRP be above $0.30 on December 21?,XRP,above_on,0.3,0.3,2026-12-21T17:00,0.9945,0.0055,0.999,0.010000000000000009,XRP above ___ on December 21?,,10702.56072
+7819155,Will the price of XRP be above $0.40 on December 21?,XRP,above_on,0.4,0.4,2026-12-21T17:00,0.994,0.006,0.998,0.010000000000000009,XRP above ___ on December 21?,,10791.42615
+7819157,Will the price of XRP be above $0.50 on December 21?,XRP,above_on,0.5,0.5,2026-12-21T17:00,0.994,0.006,0.998,0.010000000000000009,XRP above ___ on December 21?,,10110.09599
+7819159,Will the price of XRP be above $0.60 on December 21?,XRP,above_on,0.6,0.6,2026-12-21T17:00,0.992,0.008,0.995,0.01100000000000001,XRP above ___ on December 21?,,9728.58235
+7819161,Will the price of XRP be above $0.70 on December 21?,XRP,above_on,0.7,0.7,2026-12-21T17:00,0.975,0.025,0.989,0.039000000000000035,XRP above ___ on December 21?,302.0201,11101.779329
+7819164,Will the price of XRP be above $0.80 on December 21?,XRP,above_on,0.8,0.8,2026-12-21T17:00,0.225,0.775,0.25,0.8,XRP above ___ on December 21?,20.0,10409.74
+7819166,Will the price of XRP be above $0.90 on December 21?,XRP,above_on,0.9,0.9,2026-12-21T17:00,0.01,0.99,0.017,0.997,XRP above ___ on December 21?,,10633.20465
+7819168,Will the price of XRP be above $1.00 on December 21?,XRP,above_on,1.0,1.0,2026-12-21T17:00,0.009,0.991,0.015,0.997,XRP above ___ on December 21?,,11293.11519
+7819169,Will the price of XRP be above $1.10 on December 21?,XRP,above_on,1.1,1.1,2026-12-21T17:00,0.0095,0.9905,0.016,0.997,XRP above ___ on December 21?,,9594.7906
+7819170,Will the price of XRP be above $1.20 on December 21?,XRP,above_on,1.2,1.2,2026-12-21T17:00,0.0095,0.9905,0.017,0.998,XRP above ___ on December 21?,,9028.60612
+7819171,Will the price of XRP be above $1.30 on December 21?,XRP,above_on,1.3,1.3,2026-12-21T17:00,0.0065,0.9935,0.011,0.998,XRP above ___ on December 21?,,9888.17862
+7837717,Will the price of Ethereum be above $900 on December 22?,ETH,above_on,900.0,900.0,2026-12-22T17:00,0.992,0.008,0.999,0.015000000000000013,Ethereum above ___ on December 22?,75.0,20919.59561
+7837720,"Will the price of Ethereum be above $1,000 on December 22?",ETH,above_on,1000.0,1000.0,2026-12-22T17:00,0.992,0.008,0.999,0.015000000000000013,Ethereum above ___ on December 22?,68.995928,19938.54618
+7837723,"Will the price of Ethereum be above $1,100 on December 22?",ETH,above_on,1100.0,1100.0,2026-12-22T17:00,0.9875,0.0125,0.99,0.015000000000000013,Ethereum above ___ on December 22?,6954.972292,20763.0821
+7837726,"Will the price of Ethereum be above $1,200 on December 22?",ETH,above_on,1200.0,1200.0,2026-12-22T17:00,0.9835,0.0165,0.993,0.026000000000000023,Ethereum above ___ on December 22?,549.74,20716.09272
+7837729,"Will the price of Ethereum be above $1,300 on December 22?",ETH,above_on,1300.0,1300.0,2026-12-22T17:00,0.969,0.031,0.974,0.03600000000000003,Ethereum above ___ on December 22?,7613.075912,22505.20181
+7837732,"Will the price of Ethereum be above $1,400 on December 22?",ETH,above_on,1400.0,1400.0,2026-12-22T17:00,0.89,0.11,0.9,0.12,Ethereum above ___ on December 22?,7797.78622,19774.3882
+7837735,"Will the price of Ethereum be above $1,500 on December 22?",ETH,above_on,1500.0,1500.0,2026-12-22T17:00,0.6,0.4,0.61,0.41000000000000003,Ethereum above ___ on December 22?,5665.006034,18677.5907
+7837738,"Will the price of Ethereum be above $1,600 on December 22?",ETH,above_on,1600.0,1600.0,2026-12-22T17:00,0.174,0.826,0.188,0.84,Ethereum above ___ on December 22?,877.16429,17648.37883
+7837741,"Will the price of Ethereum be above $1,700 on December 22?",ETH,above_on,1700.0,1700.0,2026-12-22T17:00,0.045,0.955,0.056,0.966,Ethereum above ___ on December 22?,2998.319334,20011.684637
+7837744,"Will the price of Ethereum be above $1,800 on December 22?",ETH,above_on,1800.0,1800.0,2026-12-22T17:00,0.0195,0.9805,0.028,0.989,Ethereum above ___ on December 22?,2563.748853,20661.490808005
+7837747,"Will the price of Ethereum be above $1,900 on December 22?",ETH,above_on,1900.0,1900.0,2026-12-22T17:00,0.007,0.993,0.012,0.998,Ethereum above ___ on December 22?,5.995,21310.545365
+7837718,"Will the price of Bitcoin be less than $36,000 on December 22?",BTC,below_on,36000.0,36000.0,2026-12-22T17:00,0.0215,0.9785,0.027,0.984,Bitcoin price on December 22?,191.080127,19017.37894
+7837719,"Will the price of Bitcoin be between $36,000 and $38,000 on December 22?",BTC,between,36000.0,38000.0,2026-12-22T17:00,0.0095,0.9905,0.016,0.997,Bitcoin price on December 22?,108.005,19465.75719
+7837722,"Will the price of Bitcoin be between $38,000 and $40,000 on December 22?",BTC,between,38000.0,40000.0,2026-12-22T17:00,0.0205,0.9795,0.03,0.989,Bitcoin price on December 22?,1433.503023,21908.09804
+7837725,"Will the price of Bitcoin be between $40,000 and $42,000 on December 22?",BTC,between,40000.0,42000.0,2026-12-22T17:00,0.045,0.955,0.06,0.97,Bitcoin price on December 22?,187.229091,21039.8878
+7837728,"Will the price of Bitcoin be between $42,000 and $44,000 on December 22?",BTC,between,42000.0,44000.0,2026-12-22T17:00,0.13,0.87,0.15,0.89,Bitcoin price on December 22?,179.0,21209.0445
+7837731,"Will the price of Bitcoin be between $44,000 and $46,000 on December 22?",BTC,between,44000.0,46000.0,2026-12-22T17:00,0.285,0.715,0.3,0.73,Bitcoin price on December 22?,1937.657533,22033.7908
+7837734,"Will the price of Bitcoin be between $46,000 and $48,000 on December 22?",BTC,between,46000.0,48000.0,2026-12-22T17:00,0.33,0.67,0.35,0.69,Bitcoin price on December 22?,343.949998,21513.514
+7837737,"Will the price of Bitcoin be between $48,000 and $50,000 on December 22?",BTC,between,48000.0,50000.0,2026-12-22T17:00,0.14,0.86,0.16,0.88,Bitcoin price on December 22?,443.469998,21140.6806
+7837740,"Will the price of Bitcoin be between $50,000 and $52,000 on December 22?",BTC,between,50000.0,52000.0,2026-12-22T17:00,0.035,0.965,0.05,0.98,Bitcoin price on December 22?,1800.006717,21334.4643
+7837742,"Will the price of Bitcoin be between $52,000 and $54,000 on December 22?",BTC,between,52000.0,54000.0,2026-12-22T17:00,0.019,0.981,0.028,0.99,Bitcoin price on December 22?,18.0,18669.76636
+7837745,"Will the price of Bitcoin be greater than $54,000 on December 22?",BTC,above_on,54000.0,54000.0,2026-12-22T17:00,0.0165,0.9835,0.023,0.99,Bitcoin price on December 22?,18.0,18740.12819
+7837758,Will the price of Ethereum be less than $900 on December 22?,ETH,below_on,900.0,900.0,2026-12-22T17:00,0.017,0.983,0.024,0.99,Ethereum price on December 22?,19.0,12866.03156
+7837760,"Will the price of Ethereum be between $900 and $1,000 on December 22?",ETH,between,900.0,1000.0,2026-12-22T17:00,0.017,0.983,0.024,0.99,Ethereum price on December 22?,19.0,12440.76215
+7837762,"Will the price of Ethereum be between $1,000 and $1,100 on December 22?",ETH,between,1000.0,1100.0,2026-12-22T17:00,0.018,0.982,0.026,0.99,Ethereum price on December 22?,19.0,12777.15909
+7837765,"Will the price of Ethereum be between $1,100 and $1,200 on December 22?",ETH,between,1100.0,1200.0,2026-12-22T17:00,0.023,0.977,0.036,0.99,Ethereum price on December 22?,19.0101,12473.703069
+7837768,"Will the price of Ethereum be between $1,200 and $1,300 on December 22?",ETH,between,1200.0,1300.0,2026-12-22T17:00,0.0285,0.9715,0.04,0.983,Ethereum price on December 22?,169.59,11845.46021
+7837771,"Will the price of Ethereum be between $1,300 and $1,400 on December 22?",ETH,between,1300.0,1400.0,2026-12-22T17:00,0.08,0.92,0.1,0.94,Ethereum price on December 22?,1247.7,12624.7109
+7837774,"Will the price of Ethereum be between $1,400 and $1,500 on December 22?",ETH,between,1400.0,1500.0,2026-12-22T17:00,0.3,0.7,0.33,0.73,Ethereum price on December 22?,353.21,12620.8096
+7837777,"Will the price of Ethereum be between $1,500 and $1,600 on December 22?",ETH,between,1500.0,1600.0,2026-12-22T17:00,0.415,0.585,0.43,0.6,Ethereum price on December 22?,841.872455,16183.7019
+7837780,"Will the price of Ethereum be between $1,600 and $1,700 on December 22?",ETH,between,1600.0,1700.0,2026-12-22T17:00,0.1355,0.8645,0.159,0.888,Ethereum price on December 22?,,12827.3823
+7837783,"Will the price of Ethereum be between $1,700 and $1,800 on December 22?",ETH,between,1700.0,1800.0,2026-12-22T17:00,0.033,0.967,0.05,0.984,Ethereum price on December 22?,,12544.96852
+7837786,"Will the price of Ethereum be greater than $1,800 on December 22?",ETH,above_on,1800.0,1800.0,2026-12-22T17:00,0.0185,0.9815,0.027,0.99,Ethereum price on December 22?,,1729.36742
+7837764,"Will the price of Bitcoin be above $36,000 on December 22?",BTC,above_on,36000.0,36000.0,2026-12-22T17:00,0.9795,0.0205,0.984,0.025000000000000022,Bitcoin above ___ on December 22?,20686.461713,27995.765482
+7837767,"Will the price of Bitcoin be above $38,000 on December 22?",BTC,above_on,38000.0,38000.0,2026-12-22T17:00,0.976,0.024,0.983,0.031000000000000028,Bitcoin above ___ on December 22?,10650.148532,28313.15621
+7837770,"Will the price of Bitcoin be above $40,000 on December 22?",BTC,above_on,40000.0,40000.0,2026-12-22T17:00,0.955,0.045,0.96,0.050000000000000044,Bitcoin above ___ on December 22?,1264.959637,26745.001
+7837773,"Will the price of Bitcoin be above $42,000 on December 22?",BTC,above_on,42000.0,42000.0,2026-12-22T17:00,0.92,0.08,0.93,0.08999999999999997,Bitcoin above ___ on December 22?,1848.24532,32712.7775
+7837776,"Will the price of Bitcoin be above $44,000 on December 22?",BTC,above_on,44000.0,44000.0,2026-12-22T17:00,0.785,0.215,0.8,0.22999999999999998,Bitcoin above ___ on December 22?,2753.920495,25445.9311
+7837779,"Will the price of Bitcoin be above $46,000 on December 22?",BTC,above_on,46000.0,46000.0,2026-12-22T17:00,0.48,0.52,0.49,0.53,Bitcoin above ___ on December 22?,9594.818581,30155.3622
+7837781,"Will the price of Bitcoin be above $48,000 on December 22?",BTC,above_on,48000.0,48000.0,2026-12-22T17:00,0.18,0.82,0.19,0.83,Bitcoin above ___ on December 22?,2289.201909,25150.3252
+7837784,"Will the price of Bitcoin be above $50,000 on December 22?",BTC,above_on,50000.0,50000.0,2026-12-22T17:00,0.049,0.951,0.053,0.955,Bitcoin above ___ on December 22?,1941.190618,27438.53881
+7837787,"Will the price of Bitcoin be above $52,000 on December 22?",BTC,above_on,52000.0,52000.0,2026-12-22T17:00,0.016,0.984,0.022,0.99,Bitcoin above ___ on December 22?,620.298718,26044.73528
+7837789,"Will the price of Bitcoin be above $54,000 on December 22?",BTC,above_on,54000.0,54000.0,2026-12-22T17:00,0.013,0.987,0.015,0.989,Bitcoin above ___ on December 22?,480.664401,23269.353420006
+7837791,"Will the price of Bitcoin be above $56,000 on December 22?",BTC,above_on,56000.0,56000.0,2026-12-22T17:00,0.006,0.994,0.011,0.999,Bitcoin above ___ on December 22?,14.982,26287.405048
+7837801,Will the price of Solana be less than $10 on December 22?,SOL,below_on,10.0,10.0,2026-12-22T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 22?,,4970.31581
+7837803,Will the price of Solana be between $10 and $20 on December 22?,SOL,between,10.0,20.0,2026-12-22T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 22?,,4911.07601
+7837805,Will the price of Solana be between $20 and $30 on December 22?,SOL,between,20.0,30.0,2026-12-22T17:00,0.0135,0.9865,0.025,0.998,Solana price on December 22?,,5147.43875
+7837807,Will the price of Solana be between $30 and $40 on December 22?,SOL,between,30.0,40.0,2026-12-22T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 22?,,5329.80484
+7837808,Will the price of Solana be between $40 and $50 on December 22?,SOL,between,40.0,50.0,2026-12-22T17:00,0.028,0.972,0.049,0.993,Solana price on December 22?,90.76,7173.6369
+7837811,Will the price of Solana be between $50 and $60 on December 22?,SOL,between,50.0,60.0,2026-12-22T17:00,0.69,0.31,0.72,0.33999999999999997,Solana price on December 22?,282.809384,5602.2585
+7837814,Will the price of Solana be between $60 and $70 on December 22?,SOL,between,60.0,70.0,2026-12-22T17:00,0.29,0.71,0.32,0.74,Solana price on December 22?,30.0,6108.567
+7837817,Will the price of Solana be between $70 and $80 on December 22?,SOL,between,70.0,80.0,2026-12-22T17:00,0.0165,0.9835,0.031,0.998,Solana price on December 22?,,5149.17331
+7837820,Will the price of Solana be between $80 and $90 on December 22?,SOL,between,80.0,90.0,2026-12-22T17:00,0.015,0.985,0.028,0.998,Solana price on December 22?,,5667.00109
+7837823,Will the price of Solana be between $90 and $100 on December 22?,SOL,between,90.0,100.0,2026-12-22T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 22?,,5097.05583
+7837826,Will the price of Solana be greater than $100 on December 22?,SOL,above_on,100.0,100.0,2026-12-22T17:00,0.015,0.985,0.028,0.998,Solana price on December 22?,,4916.40845
+7837810,Will the price of Solana be above $30 on December 22?,SOL,above_on,30.0,30.0,2026-12-22T17:00,0.991,0.009,0.998,0.016000000000000014,Solana above ___ on December 22?,,12684.78838
+7837813,Will the price of Solana be above $35 on December 22?,SOL,above_on,35.0,35.0,2026-12-22T17:00,0.9905,0.0095,0.999,0.018000000000000016,Solana above ___ on December 22?,,13036.78234
+7837816,Will the price of Solana be above $40 on December 22?,SOL,above_on,40.0,40.0,2026-12-22T17:00,0.9905,0.0095,0.999,0.018000000000000016,Solana above ___ on December 22?,1100.608427,12980.3922
+7837819,Will the price of Solana be above $45 on December 22?,SOL,above_on,45.0,45.0,2026-12-22T17:00,0.988,0.012,1.0,0.02400000000000002,Solana above ___ on December 22?,2328.0,13890.32962
+7837822,Will the price of Solana be above $50 on December 22?,SOL,above_on,50.0,50.0,2026-12-22T17:00,0.963,0.037,0.975,0.049000000000000044,Solana above ___ on December 22?,1694.201288,13336.21353
+7837824,Will the price of Solana be above $55 on December 22?,SOL,above_on,55.0,55.0,2026-12-22T17:00,0.775,0.225,0.8,0.25,Solana above ___ on December 22?,844.83748,11096.6479
+7837827,Will the price of Solana be above $60 on December 22?,SOL,above_on,60.0,60.0,2026-12-22T17:00,0.29,0.71,0.31,0.73,Solana above ___ on December 22?,496.372798,10741.6327
+7837829,Will the price of Solana be above $65 on December 22?,SOL,above_on,65.0,65.0,2026-12-22T17:00,0.04,0.96,0.055,0.975,Solana above ___ on December 22?,,10595.81737
+7837831,Will the price of Solana be above $70 on December 22?,SOL,above_on,70.0,70.0,2026-12-22T17:00,0.012,0.988,0.022,0.998,Solana above ___ on December 22?,,13606.57206
+7837833,Will the price of Solana be above $75 on December 22?,SOL,above_on,75.0,75.0,2026-12-22T17:00,0.012,0.988,0.022,0.998,Solana above ___ on December 22?,,13660.46475
+7837835,Will the price of Solana be above $80 on December 22?,SOL,above_on,80.0,80.0,2026-12-22T17:00,0.009,0.991,0.016,0.998,Solana above ___ on December 22?,,13200.10737
+7837842,Will the price of XRP be less than $0.30 on December 22?,XRP,below_on,0.3,0.3,2026-12-22T17:00,0.015,0.985,0.028,0.998,XRP price on December 22?,,1799.95362
+7837843,Will the price of XRP be between $0.30 and $0.40 on December 22?,XRP,between,0.3,0.4,2026-12-22T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 22?,,1800.75835
+7837845,Will the price of XRP be between $0.40 and $0.50 on December 22?,XRP,between,0.4,0.5,2026-12-22T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 22?,,1800.75715
+7837848,Will the price of XRP be between $0.50 and $0.60 on December 22?,XRP,between,0.5,0.6,2026-12-22T17:00,0.015,0.985,0.027,0.997,XRP price on December 22?,,1800.25793
+7837860,Will the price of XRP be between $0.60 and $0.70 on December 22?,XRP,between,0.6,0.7,2026-12-22T17:00,0.065,0.935,0.09,0.96,XRP price on December 22?,128.0,1659.1309
+7837863,Will the price of XRP be between $0.70 and $0.80 on December 22?,XRP,between,0.7,0.8,2026-12-22T17:00,0.675,0.325,0.7,0.35,XRP price on December 22?,629.0,1051.6214
+7837876,Will the price of XRP be between $0.80 and $0.90 on December 22?,XRP,between,0.8,0.9,2026-12-22T17:00,0.26,0.74,0.29,0.77,XRP price on December 22?,30.0,1600.867
+7837879,Will the price of XRP be between $0.90 and $1.00 on December 22?,XRP,between,0.9,1.0,2026-12-22T17:00,0.018,0.982,0.034,0.998,XRP price on December 22?,,1582.113
+7837886,Will the price of XRP be between $1.00 and $1.10 on December 22?,XRP,between,1.0,1.1,2026-12-22T17:00,0.015,0.985,0.028,0.998,XRP price on December 22?,,1799.95224
+7837894,Will the price of XRP be between $1.10 and $1.20 on December 22?,XRP,between,1.1,1.2,2026-12-22T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 22?,,2186.97174
+7837896,Will the price of XRP be greater than $1.20 on December 22?,XRP,above_on,1.2,1.2,2026-12-22T17:00,0.015,0.985,0.028,0.998,XRP price on December 22?,,1799.95224
+7837862,Will the price of XRP be above $0.20 on December 22?,XRP,above_on,0.2,0.2,2026-12-22T17:00,0.989,0.011,0.999,0.02100000000000002,XRP above ___ on December 22?,,9782.17957
+7837875,Will the price of XRP be above $0.30 on December 22?,XRP,above_on,0.3,0.3,2026-12-22T17:00,0.988,0.012,0.998,0.02200000000000002,XRP above ___ on December 22?,,9469.39562
+7837878,Will the price of XRP be above $0.40 on December 22?,XRP,above_on,0.4,0.4,2026-12-22T17:00,0.988,0.012,0.999,0.02300000000000002,XRP above ___ on December 22?,,9993.67961
+7837883,Will the price of XRP be above $0.50 on December 22?,XRP,above_on,0.5,0.5,2026-12-22T17:00,0.9885,0.0115,0.999,0.02200000000000002,XRP above ___ on December 22?,,9446.51801
+7837895,Will the price of XRP be above $0.60 on December 22?,XRP,above_on,0.6,0.6,2026-12-22T17:00,0.9875,0.0125,0.999,0.02400000000000002,XRP above ___ on December 22?,,10690.42487
+7837899,Will the price of XRP be above $0.70 on December 22?,XRP,above_on,0.7,0.7,2026-12-22T17:00,0.945,0.055,0.96,0.06999999999999995,XRP above ___ on December 22?,8.0,10764.8215
+7837908,Will the price of XRP be above $0.80 on December 22?,XRP,above_on,0.8,0.8,2026-12-22T17:00,0.275,0.725,0.3,0.75,XRP above ___ on December 22?,99.572762,10597.809
+7837912,Will the price of XRP be above $0.90 on December 22?,XRP,above_on,0.9,0.9,2026-12-22T17:00,0.0165,0.9835,0.03,0.997,XRP above ___ on December 22?,,10504.03385
+7837915,Will the price of XRP be above $1.00 on December 22?,XRP,above_on,1.0,1.0,2026-12-22T17:00,0.012,0.988,0.022,0.998,XRP above ___ on December 22?,,9755.56701
+7837923,Will the price of XRP be above $1.10 on December 22?,XRP,above_on,1.1,1.1,2026-12-22T17:00,0.011,0.989,0.02,0.998,XRP above ___ on December 22?,,9622.32921
+7837927,Will the price of XRP be above $1.20 on December 22?,XRP,above_on,1.2,1.2,2026-12-22T17:00,0.011,0.989,0.02,0.998,XRP above ___ on December 22?,,9993.36849
+7866357,Will the price of Ethereum be above $800 on December 23?,ETH,above_on,800.0,800.0,2026-12-23T17:00,0.993,0.007,0.999,0.013000000000000012,Ethereum above ___ on December 23?,,20879.84203
+7866359,Will the price of Ethereum be above $900 on December 23?,ETH,above_on,900.0,900.0,2026-12-23T17:00,0.992,0.008,0.999,0.015000000000000013,Ethereum above ___ on December 23?,36.0,21004.14638
+7866361,"Will the price of Ethereum be above $1,000 on December 23?",ETH,above_on,1000.0,1000.0,2026-12-23T17:00,0.992,0.008,0.999,0.015000000000000013,Ethereum above ___ on December 23?,89.987745,20674.83763
+7866363,"Will the price of Ethereum be above $1,100 on December 23?",ETH,above_on,1100.0,1100.0,2026-12-23T17:00,0.9875,0.0125,0.996,0.02100000000000002,Ethereum above ___ on December 23?,111.987797,20471.97877
+7866365,"Will the price of Ethereum be above $1,200 on December 23?",ETH,above_on,1200.0,1200.0,2026-12-23T17:00,0.974,0.026,0.984,0.03600000000000003,Ethereum above ___ on December 23?,1505.020333,22338.0856
+7866366,"Will the price of Ethereum be above $1,300 on December 23?",ETH,above_on,1300.0,1300.0,2026-12-23T17:00,0.949,0.051,0.957,0.05900000000000005,Ethereum above ___ on December 23?,322.3,21169.55272
+7866368,"Will the price of Ethereum be above $1,400 on December 23?",ETH,above_on,1400.0,1400.0,2026-12-23T17:00,0.865,0.135,0.87,0.14,Ethereum above ___ on December 23?,1008.7937,19191.672
+7866370,"Will the price of Ethereum be above $1,500 on December 23?",ETH,above_on,1500.0,1500.0,2026-12-23T17:00,0.59,0.41,0.61,0.43000000000000005,Ethereum above ___ on December 23?,2736.230309,20869.2972
+7866372,"Will the price of Ethereum be above $1,600 on December 23?",ETH,above_on,1600.0,1600.0,2026-12-23T17:00,0.209,0.791,0.226,0.808,Ethereum above ___ on December 23?,136.752356,17800.03741
+7866374,"Will the price of Ethereum be above $1,700 on December 23?",ETH,above_on,1700.0,1700.0,2026-12-23T17:00,0.062,0.938,0.072,0.948,Ethereum above ___ on December 23?,1494.045419,21514.87665
+7866377,"Will the price of Ethereum be above $1,800 on December 23?",ETH,above_on,1800.0,1800.0,2026-12-23T17:00,0.021,0.979,0.031,0.989,Ethereum above ___ on December 23?,1708.838928,20083.670510006
+7866356,"Will the price of Bitcoin be less than $34,000 on December 23?",BTC,below_on,34000.0,34000.0,2026-12-23T17:00,0.019,0.981,0.027,0.989,Bitcoin price on December 23?,350.2348,17101.00196
+7866358,"Will the price of Bitcoin be between $34,000 and $36,000 on December 23?",BTC,between,34000.0,36000.0,2026-12-23T17:00,0.018,0.982,0.033,0.997,Bitcoin price on December 23?,153.0,17491.05895
+7866360,"Will the price of Bitcoin be between $36,000 and $38,000 on December 23?",BTC,between,36000.0,38000.0,2026-12-23T17:00,0.0085,0.9915,0.013,0.996,Bitcoin price on December 23?,106.0,15618.40791
+7866362,"Will the price of Bitcoin be between $38,000 and $40,000 on December 23?",BTC,between,38000.0,40000.0,2026-12-23T17:00,0.02,0.98,0.026,0.986,Bitcoin price on December 23?,230.033545,18888.30653
+7866364,"Will the price of Bitcoin be between $40,000 and $42,000 on December 23?",BTC,between,40000.0,42000.0,2026-12-23T17:00,0.065,0.935,0.08,0.95,Bitcoin price on December 23?,141.989999,18401.6217
+7866367,"Will the price of Bitcoin be between $42,000 and $44,000 on December 23?",BTC,between,42000.0,44000.0,2026-12-23T17:00,0.14,0.86,0.16,0.88,Bitcoin price on December 23?,91.0,18268.3442
+7866369,"Will the price of Bitcoin be between $44,000 and $46,000 on December 23?",BTC,between,44000.0,46000.0,2026-12-23T17:00,0.25,0.75,0.26,0.76,Bitcoin price on December 23?,2062.169998,18839.5883
+7866371,"Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",BTC,between,46000.0,48000.0,2026-12-23T17:00,0.28,0.72,0.3,0.74,Bitcoin price on December 23?,381.378002,18145.1623
+7866373,"Will the price of Bitcoin be between $48,000 and $50,000 on December 23?",BTC,between,48000.0,50000.0,2026-12-23T17:00,0.16,0.84,0.18,0.86,Bitcoin price on December 23?,300.0,18684.9904
+7866375,"Will the price of Bitcoin be between $50,000 and $52,000 on December 23?",BTC,between,50000.0,52000.0,2026-12-23T17:00,0.055,0.945,0.062,0.952,Bitcoin price on December 23?,261.050045,18007.46605
+7866376,"Will the price of Bitcoin be greater than $52,000 on December 23?",BTC,above_on,52000.0,52000.0,2026-12-23T17:00,0.023,0.977,0.035,0.989,Bitcoin price on December 23?,215.999999,18612.39596
+7866378,Will the price of Ethereum be less than $900 on December 23?,ETH,below_on,900.0,900.0,2026-12-23T17:00,0.0125,0.9875,0.022,0.997,Ethereum price on December 23?,40.0,12586.94774
+7866379,"Will the price of Ethereum be between $900 and $1,000 on December 23?",ETH,between,900.0,1000.0,2026-12-23T17:00,0.0145,0.9855,0.026,0.997,Ethereum price on December 23?,20.0,11887.90143
+7866380,"Will the price of Ethereum be between $1,000 and $1,100 on December 23?",ETH,between,1000.0,1100.0,2026-12-23T17:00,0.022,0.978,0.034,0.99,Ethereum price on December 23?,,7380.55409
+7866382,"Will the price of Ethereum be between $1,100 and $1,200 on December 23?",ETH,between,1100.0,1200.0,2026-12-23T17:00,0.0225,0.9775,0.035,0.99,Ethereum price on December 23?,,11831.0883
+7866384,"Will the price of Ethereum be between $1,200 and $1,300 on December 23?",ETH,between,1200.0,1300.0,2026-12-23T17:00,0.0305,0.9695,0.048,0.987,Ethereum price on December 23?,,11893.56647
+7866386,"Will the price of Ethereum be between $1,300 and $1,400 on December 23?",ETH,between,1300.0,1400.0,2026-12-23T17:00,0.09,0.91,0.11,0.9299999999999999,Ethereum price on December 23?,1359.5,12680.2034
+7866388,"Will the price of Ethereum be between $1,400 and $1,500 on December 23?",ETH,between,1400.0,1500.0,2026-12-23T17:00,0.28,0.72,0.31,0.75,Ethereum price on December 23?,7.71875,14883.3182
+7866390,"Will the price of Ethereum be between $1,500 and $1,600 on December 23?",ETH,between,1500.0,1600.0,2026-12-23T17:00,0.37,0.63,0.4,0.6599999999999999,Ethereum price on December 23?,305.4225,14943.5797
+7866392,"Will the price of Ethereum be between $1,600 and $1,700 on December 23?",ETH,between,1600.0,1700.0,2026-12-23T17:00,0.1595,0.8405,0.181,0.862,Ethereum price on December 23?,30.0,14714.30924
+7866394,"Will the price of Ethereum be between $1,700 and $1,800 on December 23?",ETH,between,1700.0,1800.0,2026-12-23T17:00,0.0435,0.9565,0.06,0.973,Ethereum price on December 23?,,12060.00538
+7866396,"Will the price of Ethereum be greater than $1,800 on December 23?",ETH,above_on,1800.0,1800.0,2026-12-23T17:00,0.024,0.976,0.036,0.988,Ethereum price on December 23?,,11817.78353
+7866381,"Will the price of Bitcoin be above $32,000 on December 23?",BTC,above_on,32000.0,32000.0,2026-12-23T17:00,0.991,0.009,0.995,0.013000000000000012,Bitcoin above ___ on December 23?,680.217065,26737.78497
+7866383,"Will the price of Bitcoin be above $34,000 on December 23?",BTC,above_on,34000.0,34000.0,2026-12-23T17:00,0.9855,0.0145,0.989,0.018000000000000016,Bitcoin above ___ on December 23?,1015.97,26445.09946
+7866385,"Will the price of Bitcoin be above $36,000 on December 23?",BTC,above_on,36000.0,36000.0,2026-12-23T17:00,0.9835,0.0165,0.991,0.02400000000000002,Bitcoin above ___ on December 23?,829.685338,27375.00917
+7866387,"Will the price of Bitcoin be above $38,000 on December 23?",BTC,above_on,38000.0,38000.0,2026-12-23T17:00,0.9645,0.0355,0.978,0.049000000000000044,Bitcoin above ___ on December 23?,5082.020848,31502.72075
+7866389,"Will the price of Bitcoin be above $40,000 on December 23?",BTC,above_on,40000.0,40000.0,2026-12-23T17:00,0.945,0.055,0.95,0.06000000000000005,Bitcoin above ___ on December 23?,236.947409,27165.9844
+7866391,"Will the price of Bitcoin be above $42,000 on December 23?",BTC,above_on,42000.0,42000.0,2026-12-23T17:00,0.885,0.115,0.89,0.12,Bitcoin above ___ on December 23?,284.254739,31606.4377
+7866393,"Will the price of Bitcoin be above $44,000 on December 23?",BTC,above_on,44000.0,44000.0,2026-12-23T17:00,0.745,0.255,0.76,0.27,Bitcoin above ___ on December 23?,347.811662,25984.9955
+7866395,"Will the price of Bitcoin be above $46,000 on December 23?",BTC,above_on,46000.0,46000.0,2026-12-23T17:00,0.485,0.515,0.49,0.52,Bitcoin above ___ on December 23?,7664.474072,29200.8222
+7866397,"Will the price of Bitcoin be above $48,000 on December 23?",BTC,above_on,48000.0,48000.0,2026-12-23T17:00,0.225,0.775,0.24,0.79,Bitcoin above ___ on December 23?,377.176677,24983.3148
+7866398,"Will the price of Bitcoin be above $50,000 on December 23?",BTC,above_on,50000.0,50000.0,2026-12-23T17:00,0.075,0.925,0.08,0.9299999999999999,Bitcoin above ___ on December 23?,809.740515,27845.0692
+7866399,"Will the price of Bitcoin be above $52,000 on December 23?",BTC,above_on,52000.0,52000.0,2026-12-23T17:00,0.026,0.974,0.031,0.979,Bitcoin above ___ on December 23?,1826.658836,27837.10196
+7866400,Will the price of Solana be less than $10 on December 23?,SOL,below_on,10.0,10.0,2026-12-23T17:00,0.015,0.985,0.028,0.998,Solana price on December 23?,,4970.29927
+7866401,Will the price of Solana be between $10 and $20 on December 23?,SOL,between,10.0,20.0,2026-12-23T17:00,0.015,0.985,0.028,0.998,Solana price on December 23?,,5045.65744
+7866402,Will the price of Solana be between $20 and $30 on December 23?,SOL,between,20.0,30.0,2026-12-23T17:00,0.015,0.985,0.028,0.998,Solana price on December 23?,,5136.59603
+7866403,Will the price of Solana be between $30 and $40 on December 23?,SOL,between,30.0,40.0,2026-12-23T17:00,0.014,0.986,0.026,0.998,Solana price on December 23?,,5346.91969
+7866404,Will the price of Solana be between $40 and $50 on December 23?,SOL,between,40.0,50.0,2026-12-23T17:00,0.04,0.96,0.05,0.97,Solana price on December 23?,104.092858,6654.0731
+7866405,Will the price of Solana be between $50 and $60 on December 23?,SOL,between,50.0,60.0,2026-12-23T17:00,0.645,0.355,0.67,0.38,Solana price on December 23?,801.188135,5798.3982
+7866407,Will the price of Solana be between $60 and $70 on December 23?,SOL,between,60.0,70.0,2026-12-23T17:00,0.31,0.69,0.34,0.72,Solana price on December 23?,,6024.6309
+7866409,Will the price of Solana be between $70 and $80 on December 23?,SOL,between,70.0,80.0,2026-12-23T17:00,0.02,0.98,0.038,0.998,Solana price on December 23?,,6697.56594
+7866411,Will the price of Solana be between $80 and $90 on December 23?,SOL,between,80.0,90.0,2026-12-23T17:00,0.015,0.985,0.028,0.998,Solana price on December 23?,,4900.82536
+7866413,Will the price of Solana be between $90 and $100 on December 23?,SOL,between,90.0,100.0,2026-12-23T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 23?,,5190.08422
+7866415,Will the price of Solana be greater than $100 on December 23?,SOL,above_on,100.0,100.0,2026-12-23T17:00,0.015,0.985,0.028,0.998,Solana price on December 23?,,5047.6183
+7866406,Will the price of Solana be above $30 on December 23?,SOL,above_on,30.0,30.0,2026-12-23T17:00,0.9905,0.0095,0.999,0.018000000000000016,Solana above ___ on December 23?,,13687.4
+7866408,Will the price of Solana be above $35 on December 23?,SOL,above_on,35.0,35.0,2026-12-23T17:00,0.991,0.009,1.0,0.018000000000000016,Solana above ___ on December 23?,,12681.25
+7866410,Will the price of Solana be above $40 on December 23?,SOL,above_on,40.0,40.0,2026-12-23T17:00,0.985,0.015,0.989,0.019000000000000017,Solana above ___ on December 23?,1200.0,13330.17884
+7866412,Will the price of Solana be above $45 on December 23?,SOL,above_on,45.0,45.0,2026-12-23T17:00,0.985,0.015,0.995,0.025000000000000022,Solana above ___ on December 23?,833.0,13893.55317
+7866414,Will the price of Solana be above $50 on December 23?,SOL,above_on,50.0,50.0,2026-12-23T17:00,0.955,0.045,0.96,0.050000000000000044,Solana above ___ on December 23?,11.44,11017.5903
+7866416,Will the price of Solana be above $55 on December 23?,SOL,above_on,55.0,55.0,2026-12-23T17:00,0.735,0.265,0.76,0.29000000000000004,Solana above ___ on December 23?,892.691243,10655.0192
+7866417,Will the price of Solana be above $60 on December 23?,SOL,above_on,60.0,60.0,2026-12-23T17:00,0.31,0.69,0.33,0.71,Solana above ___ on December 23?,317.117437,10719.4808
+7866418,Will the price of Solana be above $65 on December 23?,SOL,above_on,65.0,65.0,2026-12-23T17:00,0.0655,0.9345,0.088,0.957,Solana above ___ on December 23?,,10566.53297
+7866419,Will the price of Solana be above $70 on December 23?,SOL,above_on,70.0,70.0,2026-12-23T17:00,0.015,0.985,0.027,0.997,Solana above ___ on December 23?,,12481.31327
+7866420,Will the price of Solana be above $75 on December 23?,SOL,above_on,75.0,75.0,2026-12-23T17:00,0.0105,0.9895,0.019,0.998,Solana above ___ on December 23?,,12642.32851
+7866421,Will the price of Solana be above $80 on December 23?,SOL,above_on,80.0,80.0,2026-12-23T17:00,0.0095,0.9905,0.017,0.998,Solana above ___ on December 23?,,12940.82
+7866422,Will the price of XRP be less than $0.30 on December 23?,XRP,below_on,0.3,0.3,2026-12-23T17:00,0.015,0.985,0.028,0.998,XRP price on December 23?,,1059.3538
+7866423,Will the price of XRP be between $0.30 and $0.40 on December 23?,XRP,between,0.3,0.4,2026-12-23T17:00,0.015,0.985,0.028,0.998,XRP price on December 23?,,1082.82265
+7866424,Will the price of XRP be between $0.40 and $0.50 on December 23?,XRP,between,0.4,0.5,2026-12-23T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 23?,,1060.15776
+7866425,Will the price of XRP be between $0.50 and $0.60 on December 23?,XRP,between,0.5,0.6,2026-12-23T17:00,0.015,0.985,0.028,0.998,XRP price on December 23?,,1065.05495
+7866426,Will the price of XRP be between $0.60 and $0.70 on December 23?,XRP,between,0.6,0.7,2026-12-23T17:00,0.095,0.905,0.13,0.94,XRP price on December 23?,,795.8252
+7866427,Will the price of XRP be between $0.70 and $0.80 on December 23?,XRP,between,0.7,0.8,2026-12-23T17:00,0.615,0.385,0.65,0.42000000000000004,XRP price on December 23?,834.25,795.3271
+7866428,Will the price of XRP be between $0.80 and $0.90 on December 23?,XRP,between,0.8,0.9,2026-12-23T17:00,0.29,0.71,0.32,0.74,XRP price on December 23?,,785.3969
+7866433,Will the price of XRP be between $0.90 and $1.00 on December 23?,XRP,between,0.9,1.0,2026-12-23T17:00,0.0245,0.9755,0.044,0.995,XRP price on December 23?,,780.01999
+7866441,Will the price of XRP be between $1.00 and $1.10 on December 23?,XRP,between,1.0,1.1,2026-12-23T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 23?,,1060.15724
+7866443,Will the price of XRP be between $1.10 and $1.20 on December 23?,XRP,between,1.1,1.2,2026-12-23T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 23?,,1061.42584
+7866445,Will the price of XRP be greater than $1.20 on December 23?,XRP,above_on,1.2,1.2,2026-12-23T17:00,0.015,0.985,0.028,0.998,XRP price on December 23?,,1059.35272
+7866434,Will the price of XRP be above $0.20 on December 23?,XRP,above_on,0.2,0.2,2026-12-23T17:00,0.989,0.011,0.999,0.02100000000000002,XRP above ___ on December 23?,,9711.24792
+7866442,Will the price of XRP be above $0.30 on December 23?,XRP,above_on,0.3,0.3,2026-12-23T17:00,0.989,0.011,0.999,0.02100000000000002,XRP above ___ on December 23?,,9947.22966
+7866444,Will the price of XRP be above $0.40 on December 23?,XRP,above_on,0.4,0.4,2026-12-23T17:00,0.985,0.015,0.999,0.029000000000000026,XRP above ___ on December 23?,,9520.98963
+7866446,Will the price of XRP be above $0.50 on December 23?,XRP,above_on,0.5,0.5,2026-12-23T17:00,0.9855,0.0145,0.999,0.028000000000000025,XRP above ___ on December 23?,,9837.14891
+7866457,Will the price of XRP be above $0.60 on December 23?,XRP,above_on,0.6,0.6,2026-12-23T17:00,0.9855,0.0145,0.999,0.028000000000000025,XRP above ___ on December 23?,,10637.98431
+7866458,Will the price of XRP be above $0.70 on December 23?,XRP,above_on,0.7,0.7,2026-12-23T17:00,0.91,0.09,0.93,0.10999999999999999,XRP above ___ on December 23?,,10599.7574
+7866459,Will the price of XRP be above $0.80 on December 23?,XRP,above_on,0.8,0.8,2026-12-23T17:00,0.305,0.695,0.33,0.72,XRP above ___ on December 23?,15.7074,10747.7895
+7866468,Will the price of XRP be above $0.90 on December 23?,XRP,above_on,0.9,0.9,2026-12-23T17:00,0.0185,0.9815,0.032,0.995,XRP above ___ on December 23?,,10535.32279
+7866471,Will the price of XRP be above $1.00 on December 23?,XRP,above_on,1.0,1.0,2026-12-23T17:00,0.015,0.985,0.028,0.998,XRP above ___ on December 23?,,9703.48231
+7866472,Will the price of XRP be above $1.10 on December 23?,XRP,above_on,1.1,1.1,2026-12-23T17:00,0.0115,0.9885,0.021,0.998,XRP above ___ on December 23?,,9468.04003
+7866480,Will the price of XRP be above $1.20 on December 23?,XRP,above_on,1.2,1.2,2026-12-23T17:00,0.0115,0.9885,0.021,0.998,XRP above ___ on December 23?,,10932.75888
+7882131,"Will the price of Bitcoin be less than $36,000 on December 24?",BTC,below_on,36000.0,36000.0,2026-12-24T17:00,0.012,0.988,0.017,0.993,Bitcoin price on December 24?,75.997916,18434.5962
+7882133,"Will the price of Bitcoin be between $36,000 and $38,000 on December 24?",BTC,between,36000.0,38000.0,2026-12-24T17:00,0.0155,0.9845,0.021,0.99,Bitcoin price on December 24?,543.963272,18998.90255
+7882136,"Will the price of Bitcoin be between $38,000 and $40,000 on December 24?",BTC,between,38000.0,40000.0,2026-12-24T17:00,0.037,0.963,0.039,0.965,Bitcoin price on December 24?,74.979203,17728.427307098
+7882139,"Will the price of Bitcoin be between $40,000 and $42,000 on December 24?",BTC,between,40000.0,42000.0,2026-12-24T17:00,0.08,0.92,0.09,0.9299999999999999,Bitcoin price on December 24?,60.0,19359.8161
+7882142,"Will the price of Bitcoin be between $42,000 and $44,000 on December 24?",BTC,between,42000.0,44000.0,2026-12-24T17:00,0.135,0.865,0.16,0.89,Bitcoin price on December 24?,80.0,17664.1559
+7882144,"Will the price of Bitcoin be between $44,000 and $46,000 on December 24?",BTC,between,44000.0,46000.0,2026-12-24T17:00,0.22,0.78,0.23,0.79,Bitcoin price on December 24?,1583.25,21868.2575
+7882146,"Will the price of Bitcoin be between $46,000 and $48,000 on December 24?",BTC,between,46000.0,48000.0,2026-12-24T17:00,0.255,0.745,0.27,0.76,Bitcoin price on December 24?,93.0,19850.4192
+7882148,"Will the price of Bitcoin be between $48,000 and $50,000 on December 24?",BTC,between,48000.0,50000.0,2026-12-24T17:00,0.165,0.835,0.18,0.85,Bitcoin price on December 24?,138.0,18338.8807
+7882150,"Will the price of Bitcoin be between $50,000 and $52,000 on December 24?",BTC,between,50000.0,52000.0,2026-12-24T17:00,0.0665,0.9335,0.072,0.9390000000000001,Bitcoin price on December 24?,,19319.9713
+7882152,"Will the price of Bitcoin be between $52,000 and $54,000 on December 24?",BTC,between,52000.0,54000.0,2026-12-24T17:00,0.0205,0.9795,0.031,0.99,Bitcoin price on December 24?,,18219.80858
+7882154,"Will the price of Bitcoin be greater than $54,000 on December 24?",BTC,above_on,54000.0,54000.0,2026-12-24T17:00,0.0135,0.9865,0.017,0.99,Bitcoin price on December 24?,165.882353,17495.99093
+7882130,"Will the price of Ethereum be above $1,000 on December 24?",ETH,above_on,1000.0,1000.0,2026-12-24T17:00,0.9955,0.0045,0.997,0.006000000000000005,Ethereum above ___ on December 24?,33.0,17238.06895
+7882132,"Will the price of Ethereum be above $1,100 on December 24?",ETH,above_on,1100.0,1100.0,2026-12-24T17:00,0.9915,0.0085,0.994,0.01100000000000001,Ethereum above ___ on December 24?,68.995888,20330.40711
+7882135,"Will the price of Ethereum be above $1,200 on December 24?",ETH,above_on,1200.0,1200.0,2026-12-24T17:00,0.971,0.029,0.978,0.03600000000000003,Ethereum above ___ on December 24?,75.092086,20465.44145
+7882137,"Will the price of Ethereum be above $1,300 on December 24?",ETH,above_on,1300.0,1300.0,2026-12-24T17:00,0.94,0.06,0.95,0.06999999999999995,Ethereum above ___ on December 24?,1084.15,22047.0907
+7882141,"Will the price of Ethereum be above $1,400 on December 24?",ETH,above_on,1400.0,1400.0,2026-12-24T17:00,0.845,0.155,0.86,0.17000000000000004,Ethereum above ___ on December 24?,120.5,17405.66
+7882143,"Will the price of Ethereum be above $1,500 on December 24?",ETH,above_on,1500.0,1500.0,2026-12-24T17:00,0.575,0.425,0.6,0.44999999999999996,Ethereum above ___ on December 24?,755.55,19755.91
+7882145,"Will the price of Ethereum be above $1,600 on December 24?",ETH,above_on,1600.0,1600.0,2026-12-24T17:00,0.24,0.76,0.25,0.77,Ethereum above ___ on December 24?,129.194113,17790.3978
+7882147,"Will the price of Ethereum be above $1,700 on December 24?",ETH,above_on,1700.0,1700.0,2026-12-24T17:00,0.074,0.926,0.081,0.933,Ethereum above ___ on December 24?,151.0,20972.64726
+7882149,"Will the price of Ethereum be above $1,800 on December 24?",ETH,above_on,1800.0,1800.0,2026-12-24T17:00,0.0315,0.9685,0.039,0.976,Ethereum above ___ on December 24?,176.256004,20571.191
+7882151,"Will the price of Ethereum be above $1,900 on December 24?",ETH,above_on,1900.0,1900.0,2026-12-24T17:00,0.013,0.987,0.023,0.997,Ethereum above ___ on December 24?,300.815281,20716.7299
+7882153,"Will the price of Ethereum be above $2,000 on December 24?",ETH,above_on,2000.0,2000.0,2026-12-24T17:00,0.002,0.998,0.003,0.999,Ethereum above ___ on December 24?,8.0,16447.26388
+7882158,"Will the price of Ethereum be less than $1,000 on December 24?",ETH,below_on,1000.0,1000.0,2026-12-24T17:00,0.0235,0.9765,0.037,0.99,Ethereum price on December 24?,18.0,12168.51555
+7882159,"Will the price of Ethereum be between $1,000 and $1,100 on December 24?",ETH,between,1000.0,1100.0,2026-12-24T17:00,0.0225,0.9775,0.035,0.99,Ethereum price on December 24?,5.0,8032.94977
+7882161,"Will the price of Ethereum be between $1,100 and $1,200 on December 24?",ETH,between,1100.0,1200.0,2026-12-24T17:00,0.022,0.978,0.034,0.99,Ethereum price on December 24?,,1778.32931
+7882163,"Will the price of Ethereum be between $1,200 and $1,300 on December 24?",ETH,between,1200.0,1300.0,2026-12-24T17:00,0.037,0.963,0.053,0.979,Ethereum price on December 24?,,11731.04915
+7882165,"Will the price of Ethereum be between $1,300 and $1,400 on December 24?",ETH,between,1300.0,1400.0,2026-12-24T17:00,0.105,0.895,0.13,0.92,Ethereum price on December 24?,,11543.208
+7882167,"Will the price of Ethereum be between $1,400 and $1,500 on December 24?",ETH,between,1400.0,1500.0,2026-12-24T17:00,0.265,0.735,0.29,0.76,Ethereum price on December 24?,,12235.133
+7882169,"Will the price of Ethereum be between $1,500 and $1,600 on December 24?",ETH,between,1500.0,1600.0,2026-12-24T17:00,0.34,0.66,0.37,0.69,Ethereum price on December 24?,20.845068,14066.1564
+7882171,"Will the price of Ethereum be between $1,600 and $1,700 on December 24?",ETH,between,1600.0,1700.0,2026-12-24T17:00,0.16,0.84,0.19,0.87,Ethereum price on December 24?,,12636.7784
+7882173,"Will the price of Ethereum be between $1,700 and $1,800 on December 24?",ETH,between,1700.0,1800.0,2026-12-24T17:00,0.0515,0.9485,0.069,0.966,Ethereum price on December 24?,,12320.97488
+7882175,"Will the price of Ethereum be between $1,800 and $1,900 on December 24?",ETH,between,1800.0,1900.0,2026-12-24T17:00,0.022,0.978,0.034,0.99,Ethereum price on December 24?,,1780.36983
+7882177,"Will the price of Ethereum be greater than $1,900 on December 24?",ETH,above_on,1900.0,1900.0,2026-12-24T17:00,0.0195,0.9805,0.029,0.99,Ethereum price on December 24?,,1819.07307
+7882160,"Will the price of Bitcoin be above $36,000 on December 24?",BTC,above_on,36000.0,36000.0,2026-12-24T17:00,0.9775,0.0225,0.987,0.03200000000000003,Bitcoin above ___ on December 24?,113.869034,22737.93833
+7882162,"Will the price of Bitcoin be above $38,000 on December 24?",BTC,above_on,38000.0,38000.0,2026-12-24T17:00,0.961,0.039,0.974,0.052000000000000046,Bitcoin above ___ on December 24?,378.67091,21727.60891
+7882164,"Will the price of Bitcoin be above $40,000 on December 24?",BTC,above_on,40000.0,40000.0,2026-12-24T17:00,0.94,0.06,0.95,0.06999999999999995,Bitcoin above ___ on December 24?,322.65829,18967.7557
+7882166,"Will the price of Bitcoin be above $42,000 on December 24?",BTC,above_on,42000.0,42000.0,2026-12-24T17:00,0.865,0.135,0.87,0.14,Bitcoin above ___ on December 24?,7682.675639,32190.3053
+7882168,"Will the price of Bitcoin be above $44,000 on December 24?",BTC,above_on,44000.0,44000.0,2026-12-24T17:00,0.725,0.275,0.74,0.29000000000000004,Bitcoin above ___ on December 24?,357.408928,21082.4964
+7882170,"Will the price of Bitcoin be above $46,000 on December 24?",BTC,above_on,46000.0,46000.0,2026-12-24T17:00,0.485,0.515,0.49,0.52,Bitcoin above ___ on December 24?,7611.301034,25125.0774
+7882172,"Will the price of Bitcoin be above $48,000 on December 24?",BTC,above_on,48000.0,48000.0,2026-12-24T17:00,0.255,0.745,0.26,0.75,Bitcoin above ___ on December 24?,37.169317,21017.1108
+7882174,"Will the price of Bitcoin be above $50,000 on December 24?",BTC,above_on,50000.0,50000.0,2026-12-24T17:00,0.105,0.895,0.11,0.9,Bitcoin above ___ on December 24?,320.114305,22369.504
+7882176,"Will the price of Bitcoin be above $52,000 on December 24?",BTC,above_on,52000.0,52000.0,2026-12-24T17:00,0.039,0.961,0.042,0.964,Bitcoin above ___ on December 24?,4755.66,22483.80065
+7882178,"Will the price of Bitcoin be above $54,000 on December 24?",BTC,above_on,54000.0,54000.0,2026-12-24T17:00,0.0135,0.9865,0.017,0.99,Bitcoin above ___ on December 24?,91.411765,20945.68274
+7882179,"Will the price of Bitcoin be above $56,000 on December 24?",BTC,above_on,56000.0,56000.0,2026-12-24T17:00,0.0035,0.9965,0.006,0.999,Bitcoin above ___ on December 24?,7.0,21049.77701
+7882180,Will the price of Solana be less than $10 on December 24?,SOL,below_on,10.0,10.0,2026-12-24T17:00,0.0135,0.9865,0.025,0.998,Solana price on December 24?,,4918.459
+7882181,Will the price of Solana be between $10 and $20 on December 24?,SOL,between,10.0,20.0,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 24?,,4842.35541
+7882182,Will the price of Solana be between $20 and $30 on December 24?,SOL,between,20.0,30.0,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 24?,,4891.29699
+7882184,Will the price of Solana be between $30 and $40 on December 24?,SOL,between,30.0,40.0,2026-12-24T17:00,0.015,0.985,0.028,0.998,Solana price on December 24?,,5054.44804
+7882186,Will the price of Solana be between $40 and $50 on December 24?,SOL,between,40.0,50.0,2026-12-24T17:00,0.055,0.945,0.07,0.96,Solana price on December 24?,11.88,6910.1635
+7882188,Will the price of Solana be between $50 and $60 on December 24?,SOL,between,50.0,60.0,2026-12-24T17:00,0.605,0.395,0.63,0.42000000000000004,Solana price on December 24?,209.56946,4481.8227
+7882189,Will the price of Solana be between $60 and $70 on December 24?,SOL,between,60.0,70.0,2026-12-24T17:00,0.315,0.685,0.34,0.71,Solana price on December 24?,,5802.8139
+7882191,Will the price of Solana be between $70 and $80 on December 24?,SOL,between,70.0,80.0,2026-12-24T17:00,0.025,0.975,0.045,0.995,Solana price on December 24?,,6513.81073
+7882193,Will the price of Solana be between $80 and $90 on December 24?,SOL,between,80.0,90.0,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 24?,,4851.89537
+7882195,Will the price of Solana be between $90 and $100 on December 24?,SOL,between,90.0,100.0,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 24?,,4655.77536
+7882197,Will the price of Solana be greater than $100 on December 24?,SOL,above_on,100.0,100.0,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,Solana price on December 24?,,4801.43511
+7882183,Will the price of Solana be above $35 on December 24?,SOL,above_on,35.0,35.0,2026-12-24T17:00,0.99,0.01,0.999,0.019000000000000017,Solana above ___ on December 24?,,13596.58998
+7882185,Will the price of Solana be above $40 on December 24?,SOL,above_on,40.0,40.0,2026-12-24T17:00,0.9835,0.0165,0.989,0.02200000000000002,Solana above ___ on December 24?,300.0,13563.95637
+7882187,Will the price of Solana be above $45 on December 24?,SOL,above_on,45.0,45.0,2026-12-24T17:00,0.977,0.023,0.984,0.030000000000000027,Solana above ___ on December 24?,1137.413057,14108.43708
+7882190,Will the price of Solana be above $50 on December 24?,SOL,above_on,50.0,50.0,2026-12-24T17:00,0.93,0.07,0.95,0.08999999999999997,Solana above ___ on December 24?,1000.0,12397.0937
+7882192,Will the price of Solana be above $55 on December 24?,SOL,above_on,55.0,55.0,2026-12-24T17:00,0.715,0.285,0.74,0.31000000000000005,Solana above ___ on December 24?,342.08,11320.0312
+7882194,Will the price of Solana be above $60 on December 24?,SOL,above_on,60.0,60.0,2026-12-24T17:00,0.33,0.67,0.36,0.7,Solana above ___ on December 24?,156.25,11058.58
+7882196,Will the price of Solana be above $65 on December 24?,SOL,above_on,65.0,65.0,2026-12-24T17:00,0.09,0.91,0.104,0.924,Solana above ___ on December 24?,,10156.85424
+7882198,Will the price of Solana be above $70 on December 24?,SOL,above_on,70.0,70.0,2026-12-24T17:00,0.024,0.976,0.043,0.995,Solana above ___ on December 24?,,10755.25435
+7882199,Will the price of Solana be above $75 on December 24?,SOL,above_on,75.0,75.0,2026-12-24T17:00,0.015,0.985,0.028,0.998,Solana above ___ on December 24?,,12326.21464
+7882200,Will the price of Solana be above $80 on December 24?,SOL,above_on,80.0,80.0,2026-12-24T17:00,0.0115,0.9885,0.021,0.998,Solana above ___ on December 24?,,13063.40889
+7882201,Will the price of Solana be above $85 on December 24?,SOL,above_on,85.0,85.0,2026-12-24T17:00,0.0115,0.9885,0.021,0.998,Solana above ___ on December 24?,,12855.56959
+7882217,Will the price of XRP be less than $0.30 on December 24?,XRP,below_on,0.3,0.3,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 24?,,1843.92865
+7882223,Will the price of XRP be between $0.30 and $0.40 on December 24?,XRP,between,0.3,0.4,2026-12-24T17:00,0.015,0.985,0.028,0.998,XRP price on December 24?,,1843.12502
+7882226,Will the price of XRP be between $0.40 and $0.50 on December 24?,XRP,between,0.4,0.5,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 24?,,1843.92904
+7882233,Will the price of XRP be between $0.50 and $0.60 on December 24?,XRP,between,0.5,0.6,2026-12-24T17:00,0.0165,0.9835,0.03,0.997,XRP price on December 24?,,1606.51945
+7882237,Will the price of XRP be between $0.60 and $0.70 on December 24?,XRP,between,0.6,0.7,2026-12-24T17:00,0.105,0.895,0.13,0.92,XRP price on December 24?,,1664.5589
+7882243,Will the price of XRP be between $0.70 and $0.80 on December 24?,XRP,between,0.7,0.8,2026-12-24T17:00,0.59,0.41,0.61,0.43000000000000005,XRP price on December 24?,796.0,1764.9299
+7882251,Will the price of XRP be between $0.80 and $0.90 on December 24?,XRP,between,0.8,0.9,2026-12-24T17:00,0.285,0.715,0.32,0.75,XRP price on December 24?,,1471.4654
+7882255,Will the price of XRP be between $0.90 and $1.00 on December 24?,XRP,between,0.9,1.0,2026-12-24T17:00,0.0355,0.9645,0.057,0.986,XRP price on December 24?,,1590.62988
+7882262,Will the price of XRP be between $1.00 and $1.10 on December 24?,XRP,between,1.0,1.1,2026-12-24T17:00,0.0155,0.9845,0.029,0.998,XRP price on December 24?,,1842.31684
+7882268,Will the price of XRP be between $1.10 and $1.20 on December 24?,XRP,between,1.1,1.2,2026-12-24T17:00,0.015,0.985,0.028,0.998,XRP price on December 24?,,1844.22228
+7882273,Will the price of XRP be greater than $1.20 on December 24?,XRP,above_on,1.2,1.2,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,XRP price on December 24?,,1843.92103
+7882236,Will the price of XRP be above $0.30 on December 24?,XRP,above_on,0.3,0.3,2026-12-24T17:00,0.9895,0.0105,0.999,0.020000000000000018,XRP above ___ on December 24?,,9515.70935
+7882240,Will the price of XRP be above $0.40 on December 24?,XRP,above_on,0.4,0.4,2026-12-24T17:00,0.9895,0.0105,0.999,0.020000000000000018,XRP above ___ on December 24?,,9808.67843
+7882249,Will the price of XRP be above $0.50 on December 24?,XRP,above_on,0.5,0.5,2026-12-24T17:00,0.9885,0.0115,0.999,0.02200000000000002,XRP above ___ on December 24?,,9829.87939
+7882253,Will the price of XRP be above $0.60 on December 24?,XRP,above_on,0.6,0.6,2026-12-24T17:00,0.9825,0.0175,0.995,0.030000000000000027,XRP above ___ on December 24?,,10395.24338
+7882257,Will the price of XRP be above $0.70 on December 24?,XRP,above_on,0.7,0.7,2026-12-24T17:00,0.885,0.115,0.9,0.13,XRP above ___ on December 24?,,10176.5
+7882266,Will the price of XRP be above $0.80 on December 24?,XRP,above_on,0.8,0.8,2026-12-24T17:00,0.32,0.68,0.35,0.71,XRP above ___ on December 24?,3.0,10409.9505
+7882271,Will the price of XRP be above $0.90 on December 24?,XRP,above_on,0.9,0.9,2026-12-24T17:00,0.0355,0.9645,0.056,0.985,XRP above ___ on December 24?,,10451.1346
+7882278,Will the price of XRP be above $1.00 on December 24?,XRP,above_on,1.0,1.0,2026-12-24T17:00,0.016,0.984,0.03,0.998,XRP above ___ on December 24?,,10046.46613
+7882283,Will the price of XRP be above $1.10 on December 24?,XRP,above_on,1.1,1.1,2026-12-24T17:00,0.0145,0.9855,0.027,0.998,XRP above ___ on December 24?,,9766.31347
+7882285,Will the price of XRP be above $1.20 on December 24?,XRP,above_on,1.2,1.2,2026-12-24T17:00,0.012,0.988,0.022,0.998,XRP above ___ on December 24?,,9489.6001
+7882293,Will the price of XRP be above $1.30 on December 24?,XRP,above_on,1.3,1.3,2026-12-24T17:00,0.012,0.988,0.022,0.998,XRP above ___ on December 24?,,9900.64911
+7895386,"Will Bitcoin reach $52,000 on December 18?",BTC,reach,52000.0,52000.0,2026-12-19T05:00,0.001,0.999,0.002,,What price will Bitcoin hit on December 18?,761.772001,27689.398029003
+7895387,"Will Bitcoin reach $51,000 on December 18?",BTC,reach,51000.0,51000.0,2026-12-19T05:00,0.002,0.998,0.004,,What price will Bitcoin hit on December 18?,4300.054,30255.76127
+7895388,"Will Bitcoin reach $50,000 on December 18?",BTC,reach,50000.0,50000.0,2026-12-19T05:00,0.003,0.997,0.005,0.999,What price will Bitcoin hit on December 18?,6090.628962,28133.69657
+7895389,"Will Bitcoin reach $49,000 on December 18?",BTC,reach,49000.0,49000.0,2026-12-19T05:00,0.0115,0.9885,0.016,0.993,What price will Bitcoin hit on December 18?,18942.817912,29798.34783
+7895390,"Will Bitcoin reach $48,000 on December 18?",BTC,reach,48000.0,48000.0,2026-12-19T05:00,0.025,0.975,0.026,0.976,What price will Bitcoin hit on December 18?,62800.268186,37474.63828
+7895391,"Will Bitcoin reach $47,000 on December 18?",BTC,reach,47000.0,47000.0,2026-12-19T05:00,0.113,0.887,0.121,0.895,What price will Bitcoin hit on December 18?,45725.293763,33547.743889033
+7895395,"Will Bitcoin dip to $43,000 on December 18?",BTC,dip,43000.0,43000.0,2026-12-19T05:00,0.0205,0.9795,0.023,0.982,What price will Bitcoin hit on December 18?,104771.539149,34399.91971
+7895396,"Will Bitcoin dip to $42,000 on December 18?",BTC,dip,42000.0,42000.0,2026-12-19T05:00,0.011,0.989,0.012,0.99,What price will Bitcoin hit on December 18?,82770.786387,33295.03018
+7895397,"Will Bitcoin dip to $41,000 on December 18?",BTC,dip,41000.0,41000.0,2026-12-19T05:00,0.0045,0.9955,0.006,0.997,What price will Bitcoin hit on December 18?,53077.559475,34270.81322
+7895398,"Will Bitcoin dip to $40,000 on December 18?",BTC,dip,40000.0,40000.0,2026-12-19T05:00,0.0055,0.9945,0.008,0.997,What price will Bitcoin hit on December 18?,65478.087207,31264.92101
+7895399,"Will Bitcoin dip to $39,000 on December 18?",BTC,dip,39000.0,39000.0,2026-12-19T05:00,0.0005,0.9995,0.001,,What price will Bitcoin hit on December 18?,37887.217748,32157.624129001
+7895400,"Will Bitcoin dip to $38,000 on December 18?",BTC,dip,38000.0,38000.0,2026-12-19T05:00,0.0015,0.9985,0.003,,What price will Bitcoin hit on December 18?,19184.354438,32074.75508
+7895401,"Will Bitcoin dip to $37,000 on December 18?",BTC,dip,37000.0,37000.0,2026-12-19T05:00,0.0015,0.9985,0.003,,What price will Bitcoin hit on December 18?,1258.871333,29272.60193
+7895402,"Will Ethereum reach $1,750 on December 18?",ETH,reach,1750.0,1750.0,2026-12-19T05:00,0.002,0.998,0.004,,What price will Ethereum hit on December 18?,10.0,19546.78109
+7895403,"Will Ethereum reach $1,700 on December 18?",ETH,reach,1700.0,1700.0,2026-12-19T05:00,0.0025,0.9975,0.004,0.999,What price will Ethereum hit on December 18?,2800.0,19416.44532
+7895404,"Will Ethereum reach $1,650 on December 18?",ETH,reach,1650.0,1650.0,2026-12-19T05:00,0.017,0.983,0.025,0.991,What price will Ethereum hit on December 18?,1887.077556,19303.24756
+7895405,"Will Ethereum reach $1,600 on December 18?",ETH,reach,1600.0,1600.0,2026-12-19T05:00,0.047,0.953,0.062,0.968,What price will Ethereum hit on December 18?,23375.208783,38418.82651
+7895406,"Will Ethereum reach $1,550 on December 18?",ETH,reach,1550.0,1550.0,2026-12-19T05:00,0.221,0.779,0.232,0.79,What price will Ethereum hit on December 18?,24663.166754,25665.28273
+7895409,"Will Ethereum dip to $1,400 on December 18?",ETH,dip,1400.0,1400.0,2026-12-19T05:00,0.0155,0.9845,0.023,0.992,What price will Ethereum hit on December 18?,8260.108496,24936.73309
+7895410,"Will Ethereum dip to $1,350 on December 18?",ETH,dip,1350.0,1350.0,2026-12-19T05:00,0.0065,0.9935,0.008,0.995,What price will Ethereum hit on December 18?,7524.571956,23375.33813
+7895411,"Will Ethereum dip to $1,300 on December 18?",ETH,dip,1300.0,1300.0,2026-12-19T05:00,0.002,0.998,0.003,0.999,What price will Ethereum hit on December 18?,8369.470767,19859.07005
+7895412,"Will Ethereum dip to $1,250 on December 18?",ETH,dip,1250.0,1250.0,2026-12-19T05:00,0.002,0.998,0.003,0.999,What price will Ethereum hit on December 18?,1754.626261,20172.02038
+7895413,"Will Ethereum dip to $1,200 on December 18?",ETH,dip,1200.0,1200.0,2026-12-19T05:00,0.004,0.996,0.008,,What price will Ethereum hit on December 18?,66.0,19445.83601
+7895414,"Will Ethereum dip to $1,150 on December 18?",ETH,dip,1150.0,1150.0,2026-12-19T05:00,0.002,0.998,0.004,,What price will Ethereum hit on December 18?,441.831667,20203.27339
+7895415,"Will Ethereum dip to $1,100 on December 18?",ETH,dip,1100.0,1100.0,2026-12-19T05:00,0.003,0.997,0.006,,What price will Ethereum hit on December 18?,10.0,20414.55361
+7895416,Will Solana reach $80 on December 18?,SOL,reach,80.0,80.0,2026-12-19T05:00,0.007,0.993,0.014,,What price will Solana hit on December 18?,10.0,7793.99071
+7895417,Will Solana reach $75 on December 18?,SOL,reach,75.0,75.0,2026-12-19T05:00,0.0075,0.9925,0.015,,What price will Solana hit on December 18?,10.0,7846.72802
+7895418,Will Solana reach $70 on December 18?,SOL,reach,70.0,70.0,2026-12-19T05:00,0.0075,0.9925,0.014,0.999,What price will Solana hit on December 18?,,7783.65041
+7895419,Will Solana reach $65 on December 18?,SOL,reach,65.0,65.0,2026-12-19T05:00,0.0105,0.9895,0.019,0.998,What price will Solana hit on December 18?,,7909.65378
+7895420,Will Solana reach $60 on December 18?,SOL,reach,60.0,60.0,2026-12-19T05:00,0.097,0.903,0.112,0.918,What price will Solana hit on December 18?,1201.361282,7818.522607068
+7895422,Will Solana dip to $50 on December 18?,SOL,dip,50.0,50.0,2026-12-19T05:00,0.012,0.988,0.023,0.999,What price will Solana hit on December 18?,584.419554,7711.20874
+7895423,Will Solana dip to $45 on December 18?,SOL,dip,45.0,45.0,2026-12-19T05:00,0.007,0.993,0.013,0.999,What price will Solana hit on December 18?,,7948.57615
+7895424,Will Solana dip to $40 on December 18?,SOL,dip,40.0,40.0,2026-12-19T05:00,0.007,0.993,0.014,,What price will Solana hit on December 18?,10.0,7901.66109
+7895425,Will Solana dip to $35 on December 18?,SOL,dip,35.0,35.0,2026-12-19T05:00,0.007,0.993,0.014,,What price will Solana hit on December 18?,10.0,8044.41915
+7895446,Will XRP reach $1.00 on December 18?,XRP,reach,1.0,1.0,2026-12-19T05:00,0.014,0.986,0.028,,What price will XRP hit on December 18?,62.631579,7189.192
+7895447,Will XRP reach $0.95 on December 18?,XRP,reach,0.95,0.95,2026-12-19T05:00,0.014,0.986,0.028,,What price will XRP hit on December 18?,62.631579,7163.59444
+7895448,Will XRP reach $0.90 on December 18?,XRP,reach,0.9,0.9,2026-12-19T05:00,0.013,0.987,0.025,0.999,What price will XRP hit on December 18?,51.0,7234.95871
+7895459,Will XRP reach $0.85 on December 18?,XRP,reach,0.85,0.85,2026-12-19T05:00,0.01,0.99,0.019,0.999,What price will XRP hit on December 18?,,7159.70223
+7895460,Will XRP reach $0.80 on December 18?,XRP,reach,0.8,0.8,2026-12-19T05:00,0.071,0.929,0.096,0.954,What price will XRP hit on December 18?,416.518797,6662.94794
+7895463,Will XRP dip to $0.70 on December 18?,XRP,dip,0.7,0.7,2026-12-19T05:00,0.014,0.986,0.027,0.999,What price will XRP hit on December 18?,,7251.55595
+7895464,Will XRP dip to $0.65 on December 18?,XRP,dip,0.65,0.65,2026-12-19T05:00,0.009,0.991,0.017,0.999,What price will XRP hit on December 18?,,7134.23501
+7895465,Will XRP dip to $0.60 on December 18?,XRP,dip,0.6,0.6,2026-12-19T05:00,0.0095,0.9905,0.019,,What price will XRP hit on December 18?,10.0,7142.79999
+7895466,Will XRP dip to $0.55 on December 18?,XRP,dip,0.55,0.55,2026-12-19T05:00,0.0095,0.9905,0.019,,What price will XRP hit on December 18?,10.0,7300.67522

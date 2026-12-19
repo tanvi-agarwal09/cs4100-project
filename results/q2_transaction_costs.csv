@@ -1,0 +1,11 @@
+price_mode,cost_per_position,profitable_portfolios,mean_net_profit
+mid,0.0,258,0.003
+mid,0.005,3,0.006
+mid,0.01,0,0.0
+mid,0.02,0,0.0
+mid,0.05,0,0.0
+ask,0.0,6,0.0017
+ask,0.005,0,0.0
+ask,0.01,0,0.0
+ask,0.02,0,0.0
+ask,0.05,0,0.0

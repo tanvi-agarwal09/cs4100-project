@@ -1,0 +1,9 @@
+test,passed
+T1 mispriced implication found with profit 0.05,True
+T1b same portfolio with f=0.01 gives 0.03,True
+T2 consistent ladder has no arbitrage,True
+T3 exclusive buckets: NO+NO earns 0.10,True
+T4 unrelated markets never produce arbitrage,True
+T5 break-even portfolio rejected,True
+T6 missing edge loses an opportunity; transitive closure recovers it,True
+T7 full-graph search finds exactly the exhaustive opportunities,True

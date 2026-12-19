@@ -1,0 +1,603 @@
+{
+  "correctness_tests": [
+    {
+      "test": "T1 mispriced implication found with profit 0.05",
+      "passed": true
+    },
+    {
+      "test": "T1b same portfolio with f=0.01 gives 0.03",
+      "passed": true
+    },
+    {
+      "test": "T2 consistent ladder has no arbitrage",
+      "passed": true
+    },
+    {
+      "test": "T3 exclusive buckets: NO+NO earns 0.10",
+      "passed": true
+    },
+    {
+      "test": "T4 unrelated markets never produce arbitrage",
+      "passed": true
+    },
+    {
+      "test": "T5 break-even portfolio rejected",
+      "passed": true
+    },
+    {
+      "test": "T6 missing edge loses an opportunity; transitive closure recovers it",
+      "passed": true
+    },
+    {
+      "test": "T7 full-graph search finds exactly the exhaustive opportunities",
+      "passed": true
+    }
+  ],
+  "q1_scaling_synthetic": [
+    {
+      "n": 10,
+      "edges(unique pairs)": 12,
+      "graph_density": 0.2667,
+      "exhaustive_portfolios": 180,
+      "graph_portfolios": 48,
+      "candidate_reduction": 0.7333,
+      "opps_exhaustive": 1,
+      "opps_graph": 1,
+      "recall": 1.0,
+      "exhaustive_ms": 0.2,
+      "graph_search_ms": 0.07,
+      "graph_build_ms": 0.04
+    },
+    {
+      "n": 25,
+      "edges(unique pairs)": 52,
+      "graph_density": 0.1733,
+      "exhaustive_portfolios": 1200,
+      "graph_portfolios": 208,
+      "candidate_reduction": 0.8267,
+      "opps_exhaustive": 1,
+      "opps_graph": 1,
+      "recall": 1.0,
+      "exhaustive_ms": 1.29,
+      "graph_search_ms": 0.27,
+      "graph_build_ms": 0.17
+    },
+    {
+      "n": 50,
+      "edges(unique pairs)": 172,
+      "graph_density": 0.1404,
+      "exhaustive_portfolios": 4900,
+      "graph_portfolios": 688,
+      "candidate_reduction": 0.8596,
+      "opps_exhaustive": 14,
+      "opps_graph": 14,
+      "recall": 1.0,
+      "exhaustive_ms": 5.28,
+      "graph_search_ms": 0.9,
+      "graph_build_ms": 0.5
+    },
+    {
+      "n": 100,
+      "edges(unique pairs)": 316,
+      "graph_density": 0.0638,
+      "exhaustive_portfolios": 19800,
+      "graph_portfolios": 1264,
+      "candidate_reduction": 0.9362,
+      "opps_exhaustive": 30,
+      "opps_graph": 30,
+      "recall": 1.0,
+      "exhaustive_ms": 21.29,
+      "graph_search_ms": 1.66,
+      "graph_build_ms": 1.54
+    },
+    {
+      "n": 200,
+      "edges(unique pairs)": 1126,
+      "graph_density": 0.0566,
+      "exhaustive_portfolios": 79600,
+      "graph_portfolios": 4504,
+      "candidate_reduction": 0.9434,
+      "opps_exhaustive": 162,
+      "opps_graph": 162,
+      "recall": 1.0,
+      "exhaustive_ms": 85.36,
+      "graph_search_ms": 6.05,
+      "graph_build_ms": 5.7
+    },
+    {
+      "n": 400,
+      "edges(unique pairs)": 3652,
+      "graph_density": 0.0458,
+      "exhaustive_portfolios": 319200,
+      "graph_portfolios": 14608,
+      "candidate_reduction": 0.9542,
+      "opps_exhaustive": 672,
+      "opps_graph": 672,
+      "recall": 1.0,
+      "exhaustive_ms": 344.98,
+      "graph_search_ms": 20.61,
+      "graph_build_ms": 23.14
+    }
+  ],
+  "data_collection": {
+    "endpoint": "https://gamma-api.polymarket.com/events?tag_slug=crypto&active=true&closed=false",
+    "collected_at_utc": "2026-12-18T22-30Z",
+    "raw_markets": 4587,
+    "snapshot_file": "results/raw_snapshot_2026-12-18T22-30Z.json"
+  },
+  "dataset": {
+    "markets_after_parsing": 845,
+    "by_asset": {
+      "BTC": 222,
+      "ETH": 215,
+      "SOL": 200,
+      "XRP": 193,
+      "DOGE": 15
+    },
+    "by_kind": {
+      "above_on": 288,
+      "reach": 223,
+      "between": 216,
+      "dip": 94,
+      "below_on": 24
+    },
+    "markets_with_ask_prices": 845
+  },
+  "embedding_backend": "sentence-transformers/all-MiniLM-L6-v2",
+  "q3_retrieval": {
+    "n_markets": 845,
+    "total_pairs": 356590,
+    "true_related_pairs": 6585,
+    "label_counts": {
+      "implies": 3779,
+      "excl": 2788,
+      "equiv": 18
+    },
+    "rows": [
+      {
+        "method": "keyword (Jaccard)",
+        "k": 1,
+        "pairs_retained": 764,
+        "true_pairs_found": 459,
+        "precision": 0.6008,
+        "recall": 0.0697,
+        "f1": 0.1249,
+        "candidate_reduction": 0.9979
+      },
+      {
+        "method": "keyword (Jaccard)",
+        "k": 3,
+        "pairs_retained": 2008,
+        "true_pairs_found": 1182,
+        "precision": 0.5886,
+        "recall": 0.1795,
+        "f1": 0.2751,
+        "candidate_reduction": 0.9944
+      },
+      {
+        "method": "keyword (Jaccard)",
+        "k": 5,
+        "pairs_retained": 3004,
+        "true_pairs_found": 1806,
+        "precision": 0.6012,
+        "recall": 0.2743,
+        "f1": 0.3767,
+        "candidate_reduction": 0.9916
+      },
+      {
+        "method": "keyword (Jaccard)",
+        "k": 10,
+        "pairs_retained": 5414,
+        "true_pairs_found": 2914,
+        "precision": 0.5382,
+        "recall": 0.4425,
+        "f1": 0.4857,
+        "candidate_reduction": 0.9848
+      },
+      {
+        "method": "keyword (Jaccard)",
+        "k": 20,
+        "pairs_retained": 10271,
+        "true_pairs_found": 4109,
+        "precision": 0.4001,
+        "recall": 0.624,
+        "f1": 0.4875,
+        "candidate_reduction": 0.9712
+      },
+      {
+        "method": "embeddings",
+        "k": 1,
+        "pairs_retained": 623,
+        "true_pairs_found": 319,
+        "precision": 0.512,
+        "recall": 0.0484,
+        "f1": 0.0885,
+        "candidate_reduction": 0.9983
+      },
+      {
+        "method": "embeddings",
+        "k": 3,
+        "pairs_retained": 1622,
+        "true_pairs_found": 782,
+        "precision": 0.4821,
+        "recall": 0.1188,
+        "f1": 0.1906,
+        "candidate_reduction": 0.9955
+      },
+      {
+        "method": "embeddings",
+        "k": 5,
+        "pairs_retained": 2478,
+        "true_pairs_found": 1215,
+        "precision": 0.4903,
+        "recall": 0.1845,
+        "f1": 0.2681,
+        "candidate_reduction": 0.9931
+      },
+      {
+        "method": "embeddings",
+        "k": 10,
+        "pairs_retained": 5040,
+        "true_pairs_found": 2266,
+        "precision": 0.4496,
+        "recall": 0.3441,
+        "f1": 0.3898,
+        "candidate_reduction": 0.9859
+      },
+      {
+        "method": "embeddings",
+        "k": 20,
+        "pairs_retained": 10029,
+        "true_pairs_found": 3367,
+        "precision": 0.3357,
+        "recall": 0.5113,
+        "f1": 0.4053,
+        "candidate_reduction": 0.9719
+      },
+      {
+        "method": "embeddings + same-asset filter",
+        "k": 1,
+        "pairs_retained": 623,
+        "true_pairs_found": 319,
+        "precision": 0.512,
+        "recall": 0.0484,
+        "f1": 0.0885,
+        "candidate_reduction": 0.9983
+      },
+      {
+        "method": "embeddings + same-asset filter",
+        "k": 3,
+        "pairs_retained": 1622,
+        "true_pairs_found": 782,
+        "precision": 0.4821,
+        "recall": 0.1188,
+        "f1": 0.1906,
+        "candidate_reduction": 0.9955
+      },
+      {
+        "method": "embeddings + same-asset filter",
+        "k": 5,
+        "pairs_retained": 2478,
+        "true_pairs_found": 1215,
+        "precision": 0.4903,
+        "recall": 0.1845,
+        "f1": 0.2681,
+        "candidate_reduction": 0.9931
+      },
+      {
+        "method": "embeddings + same-asset filter",
+        "k": 10,
+        "pairs_retained": 5040,
+        "true_pairs_found": 2266,
+        "precision": 0.4496,
+        "recall": 0.3441,
+        "f1": 0.3898,
+        "candidate_reduction": 0.9859
+      },
+      {
+        "method": "embeddings + same-asset filter",
+        "k": 20,
+        "pairs_retained": 9936,
+        "true_pairs_found": 3368,
+        "precision": 0.339,
+        "recall": 0.5115,
+        "f1": 0.4077,
+        "candidate_reduction": 0.9721
+      }
+    ],
+    "error_examples_k5": {
+      "false_positives": [
+        {
+          "a": "Will Ethereum hit $6k by December 31, 2026?",
+          "b": "Will Ethereum hit $6k by December 31, 2027?",
+          "cos": 0.999
+        },
+        {
+          "a": "Will Ethereum hit $3k by December 31, 2026?",
+          "b": "Will Ethereum hit $3k by December 31, 2027?",
+          "cos": 0.998
+        },
+        {
+          "a": "Will Ethereum hit $4k by December 31, 2026?",
+          "b": "Will Ethereum hit $4k by December 31, 2027?",
+          "cos": 0.998
+        },
+        {
+          "a": "Will Solana hit $300 by December 31, 2026?",
+          "b": "Will Solana hit $300 by December 31, 2027?",
+          "cos": 0.998
+        },
+        {
+          "a": "Will Bitcoin hit $150k by December 31, 2026?",
+          "b": "Will Bitcoin hit $150k by December 31, 2027?",
+          "cos": 0.998
+        },
+        {
+          "a": "Will Bitcoin hit $100k by December 31, 2027?",
+          "b": "Will Bitcoin hit $100k by December 31, 2026?",
+          "cos": 0.998
+        },
+        {
+          "a": "Will XRP hit $2 by December 31, 2026?",
+          "b": "Will XRP hit $2 by December 31, 2027?",
+          "cos": 0.998
+        },
+        {
+          "a": "Will Solana hit $150 by December 31, 2026?",
+          "b": "Will Solana hit $150 by December 31, 2027?",
+          "cos": 0.997
+        }
+      ],
+      "false_negatives": [
+        {
+          "a": "Will the price of Ethereum be above $2,000 on December 19?",
+          "b": "Will the price of Ethereum be between $1,700 and $1,800 on December 19?",
+          "cos": 0.853,
+          "label": "excl"
+        },
+        {
+          "a": "Will Bitcoin reach $70,000 in December?",
+          "b": "Will Bitcoin reach $52,500 in December?",
+          "cos": 0.857,
+          "label": "implies"
+        },
+        {
+          "a": "Will the price of Ethereum be above $1,100 on December 19?",
+          "b": "Will the price of Ethereum be between $1,700 and $1,800 on December 19?",
+          "cos": 0.858,
+          "label": "implies"
+        },
+        {
+          "a": "Will the price of Ethereum be above $900 on December 21?",
+          "b": "Will the price of Ethereum be between $1,200 and $1,300 on December 21?",
+          "cos": 0.86,
+          "label": "implies"
+        },
+        {
+          "a": "Will the price of Ethereum be above $1,100 on December 23?",
+          "b": "Will the price of Ethereum be between $1,700 and $1,800 on December 23?",
+          "cos": 0.863,
+          "label": "implies"
+        },
+        {
+          "a": "Will Ethereum reach $8,000 by December 31, 2026?",
+          "b": "Will Ethereum reach $2,250 by December 31, 2026?",
+          "cos": 0.864,
+          "label": "implies"
+        },
+        {
+          "a": "Will the price of Ethereum be above $900 on December 23?",
+          "b": "Will the price of Ethereum be between $1,200 and $1,300 on December 23?",
+          "cos": 0.864,
+          "label": "implies"
+        },
+        {
+          "a": "Will the price of Ethereum be above $2,000 on December 19?",
+          "b": "Will the price of Ethereum be between $1,600 and $1,700 on December 19?",
+          "cos": 0.864,
+          "label": "excl"
+        }
+      ]
+    }
+  },
+  "q1_real": {
+    "mid": {
+      "exhaustive_portfolios": 1426360,
+      "graph_portfolios": 26340,
+      "candidate_reduction": 0.9815,
+      "opps_exhaustive": 258,
+      "opps_graph": 258,
+      "recall": 1.0,
+      "exhaustive_ms": 1528.77,
+      "graph_ms": 34.5,
+      "graph_unique_pairs": 6585,
+      "breakeven_quantiles": {
+        "0.1": 0.0003,
+        "0.25": 0.0005,
+        "0.5": 0.0012,
+        "0.75": 0.0022,
+        "0.9": 0.003
+      }
+    },
+    "ask": {
+      "exhaustive_portfolios": 1426360,
+      "graph_portfolios": 26340,
+      "candidate_reduction": 0.9815,
+      "opps_exhaustive": 6,
+      "opps_graph": 6,
+      "recall": 1.0,
+      "exhaustive_ms": 1771.05,
+      "graph_ms": 36.78,
+      "graph_unique_pairs": 6585,
+      "breakeven_quantiles": {
+        "0.1": 0.0005,
+        "0.25": 0.0005,
+        "0.5": 0.0005,
+        "0.75": 0.0009,
+        "0.9": 0.0015
+      }
+    }
+  },
+  "q2_transaction_costs": [
+    {
+      "price_mode": "mid",
+      "cost_per_position": 0.0,
+      "profitable_portfolios": 258,
+      "mean_net_profit": 0.003
+    },
+    {
+      "price_mode": "mid",
+      "cost_per_position": 0.005,
+      "profitable_portfolios": 3,
+      "mean_net_profit": 0.006
+    },
+    {
+      "price_mode": "mid",
+      "cost_per_position": 0.01,
+      "profitable_portfolios": 0,
+      "mean_net_profit": 0.0
+    },
+    {
+      "price_mode": "mid",
+      "cost_per_position": 0.02,
+      "profitable_portfolios": 0,
+      "mean_net_profit": 0.0
+    },
+    {
+      "price_mode": "mid",
+      "cost_per_position": 0.05,
+      "profitable_portfolios": 0,
+      "mean_net_profit": 0.0
+    },
+    {
+      "price_mode": "ask",
+      "cost_per_position": 0.0,
+      "profitable_portfolios": 6,
+      "mean_net_profit": 0.0017
+    },
+    {
+      "price_mode": "ask",
+      "cost_per_position": 0.005,
+      "profitable_portfolios": 0,
+      "mean_net_profit": 0.0
+    },
+    {
+      "price_mode": "ask",
+      "cost_per_position": 0.01,
+      "profitable_portfolios": 0,
+      "mean_net_profit": 0.0
+    },
+    {
+      "price_mode": "ask",
+      "cost_per_position": 0.02,
+      "profitable_portfolios": 0,
+      "mean_net_profit": 0.0
+    },
+    {
+      "price_mode": "ask",
+      "cost_per_position": 0.05,
+      "profitable_portfolios": 0,
+      "mean_net_profit": 0.0
+    }
+  ],
+  "integration": [
+    {
+      "pipeline": "exhaustive search",
+      "portfolios": 1426360,
+      "opps": 258,
+      "recall": 1.0,
+      "candidate_reduction": 0.0
+    },
+    {
+      "pipeline": "graph-guided (all verified relationships)",
+      "portfolios": 26340,
+      "opps": 258,
+      "recall": 1.0,
+      "candidate_reduction": 0.9815
+    },
+    {
+      "pipeline": "keyword (Jaccard), k=5",
+      "portfolios": 7224,
+      "opps": 77,
+      "recall": 0.29844961240310075,
+      "candidate_reduction": 0.9949
+    },
+    {
+      "pipeline": "keyword (Jaccard), k=5 + transitive closure",
+      "portfolios": 8580,
+      "opps": 81,
+      "recall": 0.313953488372093,
+      "candidate_reduction": 0.994
+    },
+    {
+      "pipeline": "keyword (Jaccard), k=10",
+      "portfolios": 11656,
+      "opps": 114,
+      "recall": 0.4418604651162791,
+      "candidate_reduction": 0.9918
+    },
+    {
+      "pipeline": "keyword (Jaccard), k=10 + transitive closure",
+      "portfolios": 12660,
+      "opps": 123,
+      "recall": 0.47674418604651164,
+      "candidate_reduction": 0.9911
+    },
+    {
+      "pipeline": "embeddings, k=5",
+      "portfolios": 4860,
+      "opps": 105,
+      "recall": 0.4069767441860465,
+      "candidate_reduction": 0.9966
+    },
+    {
+      "pipeline": "embeddings, k=5 + transitive closure",
+      "portfolios": 7724,
+      "opps": 128,
+      "recall": 0.49612403100775193,
+      "candidate_reduction": 0.9946
+    },
+    {
+      "pipeline": "embeddings, k=10",
+      "portfolios": 9064,
+      "opps": 153,
+      "recall": 0.5930232558139535,
+      "candidate_reduction": 0.9936
+    },
+    {
+      "pipeline": "embeddings, k=10 + transitive closure",
+      "portfolios": 12592,
+      "opps": 167,
+      "recall": 0.6472868217054264,
+      "candidate_reduction": 0.9912
+    },
+    {
+      "pipeline": "embeddings + same-asset filter, k=5",
+      "portfolios": 4860,
+      "opps": 105,
+      "recall": 0.4069767441860465,
+      "candidate_reduction": 0.9966
+    },
+    {
+      "pipeline": "embeddings + same-asset filter, k=5 + transitive closure",
+      "portfolios": 7724,
+      "opps": 128,
+      "recall": 0.49612403100775193,
+      "candidate_reduction": 0.9946
+    },
+    {
+      "pipeline": "embeddings + same-asset filter, k=10",
+      "portfolios": 9064,
+      "opps": 153,
+      "recall": 0.5930232558139535,
+      "candidate_reduction": 0.9936
+    },
+    {
+      "pipeline": "embeddings + same-asset filter, k=10 + transitive closure",
+      "portfolios": 12592,
+      "opps": 167,
+      "recall": 0.6472868217054264,
+      "candidate_reduction": 0.9912
+    }
+  ]
+}

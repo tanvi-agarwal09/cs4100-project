@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# course handout, not our work
+project (2).pdf
