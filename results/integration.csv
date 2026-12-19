@@ -1,15 +1,15 @@
-pipeline,portfolios,opps,recall,candidate_reduction
-exhaustive search,1426360,258,1.0,0.0
-graph-guided (all verified relationships),26340,258,1.0,0.9815
-"keyword (Jaccard), k=5",7224,77,0.29844961240310075,0.9949
-"keyword (Jaccard), k=5 + transitive closure",8580,81,0.313953488372093,0.994
-"keyword (Jaccard), k=10",11656,114,0.4418604651162791,0.9918
-"keyword (Jaccard), k=10 + transitive closure",12660,123,0.47674418604651164,0.9911
-"embeddings, k=5",4860,105,0.4069767441860465,0.9966
-"embeddings, k=5 + transitive closure",7724,128,0.49612403100775193,0.9946
-"embeddings, k=10",9064,153,0.5930232558139535,0.9936
-"embeddings, k=10 + transitive closure",12592,167,0.6472868217054264,0.9912
-"embeddings + same-asset filter, k=5",4860,105,0.4069767441860465,0.9966
-"embeddings + same-asset filter, k=5 + transitive closure",7724,128,0.49612403100775193,0.9946
-"embeddings + same-asset filter, k=10",9064,153,0.5930232558139535,0.9936
-"embeddings + same-asset filter, k=10 + transitive closure",12592,167,0.6472868217054264,0.9912
+pipeline,portfolios,opps,recall,build_ms,search_ms,candidate_reduction
+exhaustive search,1426360,258,1.0,0.0,1506.99,0.0
+graph-guided (all verified relationships),26340,258,1.0,70.49,33.44,0.9815
+"keyword (Jaccard), k=5",7224,77,0.29844961240310075,4.07,8.87,0.9949
+"keyword (Jaccard), k=5 + transitive closure",8580,81,0.313953488372093,20.74,10.67,0.994
+"keyword (Jaccard), k=10",11656,114,0.4418604651162791,6.6,14.75,0.9918
+"keyword (Jaccard), k=10 + transitive closure",12660,123,0.47674418604651164,29.89,15.98,0.9911
+"embeddings, k=5",4860,105,0.4069767441860465,3.31,6.25,0.9966
+"embeddings, k=5 + transitive closure",7724,128,0.49612403100775193,17.56,9.8,0.9946
+"embeddings, k=10",9064,153,0.5930232558139535,6.23,11.54,0.9936
+"embeddings, k=10 + transitive closure",12592,167,0.6472868217054264,28.01,16.14,0.9912
+"embeddings + same-asset filter, k=5",4860,105,0.4069767441860465,3.07,6.18,0.9966
+"embeddings + same-asset filter, k=5 + transitive closure",7724,128,0.49612403100775193,17.28,9.8,0.9946
+"embeddings + same-asset filter, k=10",9064,153,0.5930232558139535,5.87,11.45,0.9936
+"embeddings + same-asset filter, k=10 + transitive closure",12592,167,0.6472868217054264,27.48,15.81,0.9912

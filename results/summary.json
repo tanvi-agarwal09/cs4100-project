@@ -59,8 +59,8 @@
       "opps_graph": 1,
       "recall": 1.0,
       "exhaustive_ms": 1.29,
-      "graph_search_ms": 0.27,
-      "graph_build_ms": 0.17
+      "graph_search_ms": 0.26,
+      "graph_build_ms": 0.16
     },
     {
       "n": 50,
@@ -72,9 +72,9 @@
       "opps_exhaustive": 14,
       "opps_graph": 14,
       "recall": 1.0,
-      "exhaustive_ms": 5.28,
-      "graph_search_ms": 0.9,
-      "graph_build_ms": 0.5
+      "exhaustive_ms": 5.27,
+      "graph_search_ms": 0.88,
+      "graph_build_ms": 0.49
     },
     {
       "n": 100,
@@ -86,8 +86,8 @@
       "opps_exhaustive": 30,
       "opps_graph": 30,
       "recall": 1.0,
-      "exhaustive_ms": 21.29,
-      "graph_search_ms": 1.66,
+      "exhaustive_ms": 21.72,
+      "graph_search_ms": 1.64,
       "graph_build_ms": 1.54
     },
     {
@@ -100,9 +100,9 @@
       "opps_exhaustive": 162,
       "opps_graph": 162,
       "recall": 1.0,
-      "exhaustive_ms": 85.36,
-      "graph_search_ms": 6.05,
-      "graph_build_ms": 5.7
+      "exhaustive_ms": 85.01,
+      "graph_search_ms": 6.01,
+      "graph_build_ms": 5.68
     },
     {
       "n": 400,
@@ -114,9 +114,9 @@
       "opps_exhaustive": 672,
       "opps_graph": 672,
       "recall": 1.0,
-      "exhaustive_ms": 344.98,
-      "graph_search_ms": 20.61,
-      "graph_build_ms": 23.14
+      "exhaustive_ms": 342.54,
+      "graph_search_ms": 20.33,
+      "graph_build_ms": 22.81
     }
   ],
   "data_collection": {
@@ -141,7 +141,22 @@
       "dip": 94,
       "below_on": 24
     },
-    "markets_with_ask_prices": 845
+    "markets_with_ask_prices": 845,
+    "dropped_by_reason": {
+      "no supported asset (BTC, ETH, SOL, XRP, DOGE)": 1780,
+      "15-minute / hourly up-or-down market (excluded by design)": 1589,
+      "no price threshold in question": 215,
+      "YES price not strictly between 0 and 1 (already settled)": 151,
+      "question wording not a supported threshold type": 6,
+      "missing price or settlement time": 1
+    }
+  },
+  "similarity_ms": {
+    "keyword (Jaccard): all pairs": 15.52,
+    "embeddings: one-time model load": 1440.57,
+    "embeddings: encode all questions": 734.88,
+    "embeddings: all-pairs cosine": 1.53,
+    "top-k selection (k=5)": 47.8
   },
   "embedding_backend": "sentence-transformers/all-MiniLM-L6-v2",
   "q3_retrieval": {
@@ -408,8 +423,9 @@
       "opps_exhaustive": 258,
       "opps_graph": 258,
       "recall": 1.0,
-      "exhaustive_ms": 1528.77,
-      "graph_ms": 34.5,
+      "exhaustive_ms": 1506.99,
+      "graph_search_ms": 33.44,
+      "graph_build_ms": 70.49,
       "graph_unique_pairs": 6585,
       "breakeven_quantiles": {
         "0.1": 0.0003,
@@ -426,8 +442,9 @@
       "opps_exhaustive": 6,
       "opps_graph": 6,
       "recall": 1.0,
-      "exhaustive_ms": 1771.05,
-      "graph_ms": 36.78,
+      "exhaustive_ms": 1564.23,
+      "graph_search_ms": 34.54,
+      "graph_build_ms": 70.49,
       "graph_unique_pairs": 6585,
       "breakeven_quantiles": {
         "0.1": 0.0005,
@@ -506,6 +523,8 @@
       "portfolios": 1426360,
       "opps": 258,
       "recall": 1.0,
+      "build_ms": 0.0,
+      "search_ms": 1506.99,
       "candidate_reduction": 0.0
     },
     {
@@ -513,6 +532,8 @@
       "portfolios": 26340,
       "opps": 258,
       "recall": 1.0,
+      "build_ms": 70.49,
+      "search_ms": 33.44,
       "candidate_reduction": 0.9815
     },
     {
@@ -520,6 +541,8 @@
       "portfolios": 7224,
       "opps": 77,
       "recall": 0.29844961240310075,
+      "build_ms": 4.07,
+      "search_ms": 8.87,
       "candidate_reduction": 0.9949
     },
     {
@@ -527,6 +550,8 @@
       "portfolios": 8580,
       "opps": 81,
       "recall": 0.313953488372093,
+      "build_ms": 20.74,
+      "search_ms": 10.67,
       "candidate_reduction": 0.994
     },
     {
@@ -534,6 +559,8 @@
       "portfolios": 11656,
       "opps": 114,
       "recall": 0.4418604651162791,
+      "build_ms": 6.6,
+      "search_ms": 14.75,
       "candidate_reduction": 0.9918
     },
     {
@@ -541,6 +568,8 @@
       "portfolios": 12660,
       "opps": 123,
       "recall": 0.47674418604651164,
+      "build_ms": 29.89,
+      "search_ms": 15.98,
       "candidate_reduction": 0.9911
     },
     {
@@ -548,6 +577,8 @@
       "portfolios": 4860,
       "opps": 105,
       "recall": 0.4069767441860465,
+      "build_ms": 3.31,
+      "search_ms": 6.25,
       "candidate_reduction": 0.9966
     },
     {
@@ -555,6 +586,8 @@
       "portfolios": 7724,
       "opps": 128,
       "recall": 0.49612403100775193,
+      "build_ms": 17.56,
+      "search_ms": 9.8,
       "candidate_reduction": 0.9946
     },
     {
@@ -562,6 +595,8 @@
       "portfolios": 9064,
       "opps": 153,
       "recall": 0.5930232558139535,
+      "build_ms": 6.23,
+      "search_ms": 11.54,
       "candidate_reduction": 0.9936
     },
     {
@@ -569,6 +604,8 @@
       "portfolios": 12592,
       "opps": 167,
       "recall": 0.6472868217054264,
+      "build_ms": 28.01,
+      "search_ms": 16.14,
       "candidate_reduction": 0.9912
     },
     {
@@ -576,6 +613,8 @@
       "portfolios": 4860,
       "opps": 105,
       "recall": 0.4069767441860465,
+      "build_ms": 3.07,
+      "search_ms": 6.18,
       "candidate_reduction": 0.9966
     },
     {
@@ -583,6 +622,8 @@
       "portfolios": 7724,
       "opps": 128,
       "recall": 0.49612403100775193,
+      "build_ms": 17.28,
+      "search_ms": 9.8,
       "candidate_reduction": 0.9946
     },
     {
@@ -590,6 +631,8 @@
       "portfolios": 9064,
       "opps": 153,
       "recall": 0.5930232558139535,
+      "build_ms": 5.87,
+      "search_ms": 11.45,
       "candidate_reduction": 0.9936
     },
     {
@@ -597,6 +640,8 @@
       "portfolios": 12592,
       "opps": 167,
       "recall": 0.6472868217054264,
+      "build_ms": 27.48,
+      "search_ms": 15.81,
       "candidate_reduction": 0.9912
     }
   ]

@@ -20,11 +20,11 @@ which two-position portfolios are priced inconsistently (theoretical arbitrage) 
 ```bash
 pip install -r requirements.txt
 python arb_project.py --fetch          # fetch a fresh Polymarket snapshot and run everything
-python arb_project.py --data FILE.json # reuse a saved snapshot (Gamma JSON list or CSV)
+python arb_project.py --data results/raw_snapshot_2026-12-18T22-30Z.json  # rerun our exact snapshot
 python arb_project.py                  # synthetic experiments only
 ```
 
-All outputs go to `./results/`. The first run downloads the `sentence-transformers/all-MiniLM-L6-v2` model
+A full run takes under a minute. All outputs go to `./results/`. The first run downloads the `sentence-transformers/all-MiniLM-L6-v2` model
 . The script prints `PASS`/`FAIL` for 8 correctness tests (T1 to T7, with T1 checked at two cost levels).
 
 ## Outputs in `results/`
@@ -39,8 +39,15 @@ All outputs go to `./results/`. The first run downloads the `sentence-transforme
 | `integration.csv` | Retrieval, verification, graph, and search pipeline compared with exhaustive search |
 | `q2_transaction_costs.csv` | Profitable portfolios and mean net profit at each cost, for mid and ask prices |
 | `opportunities_mid.csv`, `opportunities_ask.csv` | Every profitable portfolio found by exhaustive search at each price type |
-| `summary.json` | All summary numbers, the embedding backend used, and false-positive/false-negative examples |
-| `fig_q1_scaling.png`, `fig_q2_tx.png`, `fig_q3_retrieval.png` | Figures used in the report |
+| `summary.json` | All summary numbers: filter counts, timings, embedding backend, retrieval error examples |
+| `fig_pipeline.png` | Diagram of the pipeline with the counts from the run |
+| `fig_data_overview.png` | Markets by asset and by question type |
+| `fig_example_ladder.png` | Real prices for one group of markets (the one with the largest opportunity) |
+| `fig_graph_example.png` | Relationship graph for that group, profitable pairs in red |
+| `fig_q1_scaling.png` | Portfolios evaluated vs. number of markets (synthetic) |
+| `fig_q2_tx.png`, `fig_q2_breakeven.png` | Profitable portfolios vs. cost, and break-even cost per opportunity |
+| `fig_q3_retrieval.png` | Retrieval precision and recall vs. k |
+| `fig_integration.png` | Portfolios checked vs. opportunities kept for each pipeline |
 
 ## Method notes
 
@@ -54,6 +61,6 @@ All outputs go to `./results/`. The first run downloads the `sentence-transforme
 
 - The opportunities are theoretical pricing inconsistencies. Only 6 survive ask prices at zero cost, and none survive a $0.005 cost per position.
 - Embeddings are computed from the market question text only.
-- The `RuntimeWarning` about `matmul` printed during the embedding step is from the floating-point flags of the
-  BLAS multiply on macOS. We checked the similarity matrix and found no NaN or inf values.
+- macOS's math library can raise harmless floating-point warnings during the embedding similarity step. The code
+  silences them and checks that every similarity score is a real number.
 - The raw snapshot is about 17 MB and is kept so that the results can be reproduced without refetching.
