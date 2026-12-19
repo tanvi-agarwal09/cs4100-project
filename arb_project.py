@@ -14,7 +14,7 @@ are not, buying one position in each market can guarantee a profit. This script:
   6. compares keyword matching and sentence embeddings for finding related pairs,
   7. saves all tables, numbers and figures to results/.
 
-SETUP (Python 3.10 or newer, run on your own machine)
+SETUP (Python 3.10 or newer)
     pip install -r requirements.txt
 The first run downloads the all-MiniLM-L6-v2 embedding model from Hugging Face.
 
@@ -108,6 +108,7 @@ def load_raw(path):
 
 
 def _float(x):
+    """Convert x to a float. Returns None for missing, non-numeric, NaN or infinite values."""
     try:
         v = float(x)
         return v if math.isfinite(v) else None
@@ -123,6 +124,7 @@ DROPPED = Counter()  # why each raw market was filtered out (reported in summary
 
 
 def _drop(reason):
+    """Count one filtered-out market under the given reason, then return None (so parse_market can 'return _drop(...)')."""
     DROPPED[reason] += 1
     return None
 
@@ -206,6 +208,10 @@ def parse_market(m):
 
 
 def build_dataset(raw):
+    """Parse every raw market, drop duplicates and already-settled markets, and save the clean table.
+
+    Input: list of raw market dicts from the API.  Returns: pandas DataFrame, one row per kept market
+    (also written to results/markets_clean.csv)."""
     rows, seen = [], set()
     for m in raw:
         p = parse_market(m)
@@ -227,8 +233,10 @@ def build_dataset(raw):
 # Decide if two markets are logically linked. Uses parsed fields only, never text similarity,
 # so these labels are our ground truth for judging retrieval.
 def verify(a, b):
-    """Return (label, direction) where label is 'implies', 'excl', 'equiv' or None.
-    direction = +1 means a implies b, -1 means b implies a."""
+    """Decide how two parsed markets a and b are logically linked.
+
+    Returns (label, direction). label is 'implies', 'excl' (mutually exclusive), 'equiv' or None.
+    direction = +1 means a implies b, -1 means b implies a, 0 otherwise."""
     if a["asset"] != b["asset"] or a["date"] != b["date"]:
         return None, 0
     ka, kb = a["kind"], b["kind"]
@@ -269,7 +277,7 @@ def verify(a, b):
 
 
 def admissible(label, direction):
-    """Joint outcomes (yA, yB) still possible given the relationship."""
+    """Joint outcomes (yA, yB) that are still possible given the relationship. 1 = YES, 0 = NO."""
     s = {(0, 0), (0, 1), (1, 0), (1, 1)}
     if label == "implies":
         s.discard((1, 0) if direction == 1 else (0, 1))  # premise YES with conclusion NO is impossible
@@ -312,7 +320,10 @@ def evaluate_pair(a, b, label, direction, mode="mid", f=0.0):
 
 
 def exhaustive_search(markets, mode="mid", f=0.0):
-    """Baseline: check every pair of markets (4 portfolios per pair)."""
+    """Baseline: check every pair of markets (4 portfolios per pair).
+
+    Input: list of market dicts, price mode ('mid' or 'ask'), cost per position f.
+    Returns: (list of profitable portfolios, number of portfolios evaluated)."""
     found, evaluated = [], 0
     for i, j in itertools.combinations(range(len(markets)), 2):
         label, d = verify(markets[i], markets[j])
@@ -347,7 +358,10 @@ def build_graph(markets, pairs=None, closure=False):
 
 
 def graph_search(markets, G, mode="mid", f=0.0):
-    """Graph-guided search: only check pairs joined by an edge."""
+    """Graph-guided search: only check pairs joined by an edge in G.
+
+    Input: list of market dicts, graph from build_graph, price mode, cost per position f.
+    Returns: (list of profitable portfolios, number of portfolios evaluated)."""
     found, evaluated, done = [], 0, set()
     for u, v in G.edges():
         i, j = min(u, v), max(u, v)
@@ -361,11 +375,12 @@ def graph_search(markets, G, mode="mid", f=0.0):
 
 
 def opp_keys(found):
+    """Turn a list of opportunities into a set of (market A, market B, position A, position B) so lists can be compared."""
     return {(o["a"], o["b"], o["pos_a"], o["pos_b"]) for o in found}
 
 
 def recall(found, ref):
-    """Share of the reference opportunities that were also found (None if there are none)."""
+    """Share of the reference opportunities (ref) that were also found. None if ref is empty."""
     r = opp_keys(ref)
     return None if not r else len(opp_keys(found) & r) / len(r)
 
@@ -373,15 +388,20 @@ def recall(found, ref):
 # SYNTHETIC DATA AND TESTS
 # Small hand-made cases where we know the right answer, plus a scaling experiment.
 def mk(id_, asset, kind, lo, yes, date="2026-12-31", hi=None, ask_spread=0.01):
+    """Make one synthetic market dict for tests. ask prices are the mid price plus a small spread."""
     return {"id": id_, "question": f"{asset} {kind} {lo}", "asset": asset, "kind": kind, "lo": lo,
             "hi": hi if hi is not None else lo, "date": date, "yes_mid": yes, "no_mid": round(1 - yes, 4),
             "yes_ask": min(yes + ask_spread, 1), "no_ask": min(1 - yes + ask_spread, 1)}
 
 
 def correctness_tests():
+    """Run small hand-made cases where we know the right answer (T1 to T7).
+
+    Returns a list of {test, passed} and saves results/correctness_tests.csv."""
     results = []
 
     def check(name, cond):
+        """Record one test result."""
         results.append({"test": name, "passed": bool(cond)})
 
     # T1: the illustrative example from Section 2.3 (B implies A, mispriced)
@@ -461,7 +481,9 @@ def synthetic_markets(n, seed=0, violation_rate=0.15):
 
 
 def scaling_experiment(sizes=(10, 25, 50, 100, 200, 400), reps=3):
-    """Q1 on synthetic data: portfolios evaluated and runtime as the number of markets grows."""
+    """Q1 on synthetic data: portfolios evaluated and runtime as the number of markets grows.
+
+    Returns a table (also saved as results/q1_scaling_synthetic.csv)."""
     rows = []
     for n in sizes:
         mkts = synthetic_markets(n, seed=n)
@@ -482,7 +504,9 @@ def scaling_experiment(sizes=(10, 25, 50, 100, 200, 400), reps=3):
 # SEMANTIC RETRIEVAL
 # Find likely-related pairs from question text: keyword overlap vs. sentence embeddings.
 def jaccard_sim(texts):
-    """Keyword baseline: |words in common| / |words in either| for every pair of questions."""
+    """Keyword baseline: |words in common| / |words in either| for every pair of questions.
+
+    Input: list of question strings.  Returns: n x n similarity matrix."""
     from sklearn.feature_extraction.text import CountVectorizer
     X = CountVectorizer(token_pattern=r"[a-z0-9$,.]+", binary=True).fit_transform(texts)  # 1 if word in question
     inter = (X @ X.T).toarray()                       # words in common
@@ -492,7 +516,9 @@ def jaccard_sim(texts):
 
 
 def embedding_sim(texts):
-    """Cosine similarity of all-MiniLM-L6-v2 sentence embeddings."""
+    """Cosine similarity of all-MiniLM-L6-v2 sentence embeddings for every pair of questions.
+
+    Input: list of question strings.  Returns: n x n similarity matrix."""
     try:
         from sentence_transformers import SentenceTransformer
         t0 = time.perf_counter()
@@ -532,7 +558,10 @@ def topk_pairs(S, k, allowed=None):
 
 
 def retrieval_experiment(df):
-    """Q3: how well does each retrieval method find the verified pairs?"""
+    """Q3: score each retrieval method against the rule-based labels for every k.
+
+    Input: clean DataFrame.  Returns: (results table, {(method, k): set of retrieved pairs}).
+    Saves results/q3_retrieval.csv."""
     mk_list = df.to_dict("records")
     n = len(mk_list)
     texts = df["question"].tolist()
@@ -582,6 +611,11 @@ def retrieval_experiment(df):
 # REAL-DATA EXPERIMENTS
 # Q1 (search), Q2 (transaction costs) and the full retrieval -> search pipeline.
 def real_experiments(df, cand_sets):
+    """Q1, Q2 and integration on the real markets.
+
+    Input: clean DataFrame and the candidate pairs from retrieval_experiment.
+    Returns: (full verified graph, {'mid'/'ask': opportunities found by exhaustive search}, integration rows).
+    Saves opportunities_mid/ask.csv, q2_transaction_costs.csv and integration.csv."""
     mkts = df.to_dict("records")
     G, t_build = time_it(build_graph, mkts)  # full verified graph: checks every pair once
     res, opps = {}, {}
@@ -640,6 +674,7 @@ KIND_NAMES = {"above_on": "Closes above", "below_on": "Closes below", "between":
 
 
 def _setup_matplotlib():
+    """Load matplotlib without a screen and set one clean style shared by every figure."""
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -794,6 +829,7 @@ def fig_graph_example(plt, mkts, opps_mid):
 
 
 def fig_scaling(plt, scal):
+    """Q1 figure: portfolios evaluated by exhaustive vs. graph-guided search as the synthetic data grows."""
     fig, ax = plt.subplots(figsize=(6.5, 4))
     ax.plot(scal["n"], scal["exhaustive_portfolios"], "o-", color=BLUE)
     ax.plot(scal["n"], scal["graph_portfolios"], "s-", color=ORANGE)
@@ -810,6 +846,7 @@ def fig_scaling(plt, scal):
 
 
 def fig_tx(plt, tx):
+    """Q2 figure: number of profitable portfolios at each transaction cost, for mid and ask prices."""
     fig, ax = plt.subplots(figsize=(6.5, 4))
     for (mode, g), color, marker in zip(tx.groupby("price_mode", sort=False), (BLUE, ORANGE), ("o", "s")):
         ax.plot(g["cost_per_position"], g["profitable_portfolios"], marker=marker, color=color,
@@ -849,6 +886,7 @@ def fig_breakeven(plt, opps):
 
 
 def fig_retrieval(plt, retr):
+    """Q3 figure: precision and recall of each retrieval method for every k."""
     fig, axes = plt.subplots(1, 2, figsize=(10, 4))
     styles = {"keyword (Jaccard)": (BLUE, "-", "o"), "embeddings": (ORANGE, "-", "s"),
               "embeddings + same-asset filter": (AQUA, "--", "^")}
@@ -913,6 +951,7 @@ def fig_integration(plt, integ):
 
 
 def make_figures(scal, df=None, retr=None, opps=None, integ=None):
+    """Draw every figure. Only the synthetic scaling figure is drawn if there is no real data."""
     plt = _setup_matplotlib()
     fig_scaling(plt, scal)
     if df is None or retr is None:
@@ -931,6 +970,7 @@ def make_figures(scal, df=None, retr=None, opps=None, integ=None):
 # MAIN
 # Runs everything in order and prints a summary.
 def main():
+    """Read the command-line options, run all experiments in order, draw figures and save summary.json."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--fetch", action="store_true", help="pull a fresh Polymarket snapshot")
     ap.add_argument("--data", help="path to a saved snapshot (Gamma JSON list or CSV)")
